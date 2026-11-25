@@ -179,7 +179,7 @@ class _GrammarScreenState extends State<GrammarScreen> {
             ),
             const SizedBox(height: 6),
             Text(
-              '新编印尼语（语法）· 按主题看规则和例句，看完可以直接练习。',
+              '按主题看规则和例句，看完可以直接练习。',
               style: TextStyle(fontSize: 13.5, height: 1.6, color: p.muted),
             ),
             const SizedBox(height: 16),

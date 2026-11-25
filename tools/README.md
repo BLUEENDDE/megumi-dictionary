@@ -1,0 +1,30 @@
+# tools
+
+生成 `assets/` 里数据的脚本。跑之前先看这一页，比翻历史脚本快。
+
+## 语法书：《新编基础印尼语二（语法）》
+
+```powershell
+python tools/build_grammar_book2.py            # 生成，写回 assets/grammar.json
+python tools/build_grammar_book2.py --check    # 只统计、校验，不写文件
+```
+
+- 输入：`tools/source/新编基础印尼语二_扩充分类学习数据库.xlsx`（六个工作表：教材内容整理 / 模型补充语法 / 介词完整数据库 / 词缀与固定搭配 / 易混语法对比 / 介词例句练习库）。
+- 输出：只替换 `grammar.json` 里 `book = 新编基础印尼语二（语法）` 的条目，其它语法书原样保留。
+- 分类：句型 20 / 连词与从句 27 / 词缀 22 / 介词 40 / 否定与时态 9 / 比较与程度 4 / 词汇与搭配 12 / 辨析 15。
+- 「教材内容整理」与「词缀与固定搭配」里重复的词缀，在 `MERGE_MAP` 里合并成一条，词缀表的例词补进教材那条。
+- 练习题：介词的 24 道来自「介词例句练习库」原句挖空，干扰项取其它介词；辨析的 30 道来自「易混语法对比」的两个对比例句。其余条目暂无练习。
+- 改了 xlsx 就重跑这个脚本，再 `flutter test`、`flutter build apk`。
+
+## 依赖
+
+需要 `openpyxl`。这台机器上 DSH 自带的 Python 就有：
+
+```powershell
+C:\Users\1\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe tools\build_grammar_book2.py
+```
+
+## 注意
+
+- 脚本会整段重写 `grammar.json`，但保留其它书；`id` 按表内顺序重新编号（`b2-s001` / `b2-m001` / `b2-p001` / `b2-v001` / `b2-d001`），所以**替换后旧的浏览历史会指向不存在的 id**（界面会自动跳过）。
+- 词库、词族、词缀（`dictionary.json` / `families.json` / `affixes.json`）的生成脚本还没搬进来，仍散在 `D:\dev` 顶层。

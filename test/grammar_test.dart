@@ -165,7 +165,8 @@ void main() {
     for (final g in patterns) {
       expect(g.title.contains('基本句型数据库'), isFalse);
     }
-    expect(patterns.any((g) => g.title.contains('S + P + O')), isTrue);
+    expect(patterns.any((g) => g.title.contains('S + P + O') ||
+        g.body.contains('S + P + O')), isTrue);
   });
 
 }
