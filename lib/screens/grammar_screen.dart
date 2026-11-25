@@ -33,6 +33,9 @@ class _GrammarScreenState extends State<GrammarScreen> {
 
   Future<void> _loadHistory() async {
     await GrammarHistory.load();
+    if (GrammarStore.isLoaded) {
+      await GrammarHistory.prune((id) => GrammarStore.byId(id) != null);
+    }
     if (mounted) setState(() => _history = GrammarHistory.ids.toList());
   }
 

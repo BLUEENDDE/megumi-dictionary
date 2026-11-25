@@ -26,5 +26,13 @@ C:\Users\1\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe 
 
 ## 注意
 
-- 脚本会整段重写 `grammar.json`，但保留其它书；`id` 按表内顺序重新编号（`b2-s001` / `b2-m001` / `b2-p001` / `b2-v001` / `b2-d001`），所以**替换后旧的浏览历史会指向不存在的 id**（界面会自动跳过）。
+- 脚本会整段重写 `grammar.json`，但保留其它书；`id` 按表内顺序重新编号（`b2-s001` / `b2-m001` / `b2-p001` / `b2-v001` / `b2-d001`），所以**替换后旧的浏览历史会指向不存在的 id**——App 打开语法页时会自动把这些失效记录清掉。
 - 词库、词族、词缀（`dictionary.json` / `families.json` / `affixes.json`）的生成脚本还没搬进来，仍散在 `D:\dev` 顶层。
+
+## CHANGELOG
+
+```powershell
+python tools/gen_changelog.py   # 从 git log 重写 CHANGELOG.md，按日期倒序
+```
+
+发布说明放在 `docs/releases/v<版本>.md`，发 Release 时直接贴。

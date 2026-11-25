@@ -38,6 +38,21 @@ class GrammarHistory {
     await _save();
   }
 
+  /// 丢掉已经不存在的语法条目。
+  ///
+  /// 换语法书、删条目之后，旧 id 会留在历史里：列表里看不到，数量却还算着，
+  /// 严重时整页显示空白。翻历史之前先过一遍这个。
+  static Future<void> prune(bool Function(String id) exists) async {
+    await load();
+    final kept = _ids.where(exists).toList();
+    if (kept.length == _ids.length) return;
+    _ids
+      ..clear()
+      ..addAll(kept);
+    revision.value++;
+    await _save();
+  }
+
   static Future<void> clear() async {
     _ids.clear();
     _loaded = true;

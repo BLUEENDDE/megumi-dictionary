@@ -25,6 +25,10 @@ class _GrammarHistoryScreenState extends State<GrammarHistoryScreen> {
 
   Future<void> _load() async {
     await GrammarHistory.load();
+    // 换过语法书之后旧 id 会失效，先清掉再显示，免得出现「有数量但全空白」
+    if (GrammarStore.isLoaded) {
+      await GrammarHistory.prune((id) => GrammarStore.byId(id) != null);
+    }
     if (mounted) setState(() => _ids = GrammarHistory.ids.toList());
   }
 
@@ -55,7 +59,7 @@ class _GrammarHistoryScreenState extends State<GrammarHistoryScreen> {
           style: TextStyle(fontSize: 15, color: p.ink),
         ),
         actions: [
-          if (_ids.isNotEmpty)
+          if (grouped.isNotEmpty)
             TextButton(
               onPressed: () async {
                 await GrammarHistory.clear();
@@ -69,7 +73,7 @@ class _GrammarHistoryScreenState extends State<GrammarHistoryScreen> {
         ],
       ),
       body: SafeArea(
-        child: _ids.isEmpty
+        child: grouped.isEmpty
             ? Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,

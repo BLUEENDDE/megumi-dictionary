@@ -169,4 +169,37 @@ void main() {
         g.body.contains('S + P + O')), isTrue);
   });
 
+  test('换过语法书后失效的浏览记录会被清掉', () async {
+    SharedPreferences.setMockInitialValues({});
+    await GrammarHistory.clear();
+    await GrammarStore.load();
+
+    final live = GrammarStore.points.first.id;
+    await GrammarHistory.add('scan-0000-000'); // 旧书里已经没有这条了
+    await GrammarHistory.add(live);
+    expect(GrammarHistory.ids.length, 2);
+
+    await GrammarHistory.prune((id) => GrammarStore.byId(id) != null);
+    expect(GrammarHistory.ids, [live]);
+  });
+
+  testWidgets('历史里只剩失效 id 时显示空状态，不是空白页', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    await GrammarHistory.clear();
+    await GrammarStore.load();
+    await GrammarHistory.add('scan-0000-000');
+
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: buildTheme(Palette.light, Brightness.light),
+        home: const GrammarHistoryScreen(),
+      ),
+    );
+    await tester.pump(const Duration(milliseconds: 200));
+
+    expect(find.text('还没有看过语法'), findsOneWidget);
+    expect(find.text('清空'), findsNothing);
+    expect(GrammarHistory.ids, isEmpty);
+  });
+
 }
