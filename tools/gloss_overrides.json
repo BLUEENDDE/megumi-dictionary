@@ -1,0 +1,15 @@
+{
+  "说明": "对完整词库 assets/dictionary.json 的人工修正。仓库里的 dictionary.json 只是 40 条示例数据，完整词库在本机开发副本里（skip-worktree），所以单条释义的修正记在这里，改完跑 tools/apply_gloss_overrides.py。",
+  "fixes": [
+    {
+      "w": "merupakan",
+      "g": "是",
+      "why": "OCR 把例句误当成释义（原值：那个女人的出现是家庭的毒瘤小粒）"
+    },
+    {
+      "w": "bekerja",
+      "g": "工作",
+      "why": "OCR 把例句片段当成释义（原值：begini,nanti kau akan jatuh saki）"
+    }
+  ]
+}

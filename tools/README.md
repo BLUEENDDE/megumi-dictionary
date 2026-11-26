@@ -36,3 +36,17 @@ python tools/gen_changelog.py   # 从 git log 重写 CHANGELOG.md，按日期倒
 ```
 
 发布说明放在 `docs/releases/v<版本>.md`，发 Release 时直接贴。
+
+## 释义修正（dictionary.json）
+
+完整词库不进仓库（本地 skip-worktree 挂着），所以单条释义的改动记在 `gloss_overrides.json`：
+
+```powershell
+python tools/apply_gloss_overrides.py --check   # 只看会改什么
+python tools/apply_gloss_overrides.py           # 改并写回（原文件留 .bak）
+```
+
+- 文件格式：`{"fixes": [{"w": "词", "g": "新释义", "why": "为什么改"}]}`
+- 换机器或重装数据之后跑一遍即可复原，脚本按词条匹配、幂等。
+- 词库 OCR 的已知问题：254 条释义里一个汉字都没有（多为把例句、页码、符号错收进释义），
+  可以拿这个脚本逐条修。

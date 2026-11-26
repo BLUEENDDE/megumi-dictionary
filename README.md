@@ -25,19 +25,23 @@ flutter build apk --release
 
 ## 数据
 
-仓库里的 `assets/` 就是 App 用的全量数据，不是示例：
+仓库里的 `assets/` 只放了**示例数据**，够把项目跑起来：
 
-| 文件 | 内容 |
-| --- | --- |
-| `dictionary.json` | 49,255 词：`w` 单词、`g` 释义、`lvl` 级别（0 初 / 1 中 / 2 高）、`p` 页码，18,065 条带词性 `pos`；其中 8,516 条带例句 `ex` 和翻译 `exc` |
-| `dictionary_raw.json.gz` | 51,120 条 OCR 原文，词条详情里「扫描原文」用的就是它 |
-| `families.json` | 1,122 个词族 |
-| `affixes.json` | 16,456 个可拆词的语素拆解 |
-| `newbase1.json` / `newbase2.json` | 教材词表 460 / 953 词 |
-| `grammar.json` | 语法两本书共 193 条 |
+| 文件 | 仓库里 | 完整数据 |
+| --- | --- | --- |
+| `dictionary.json` | 40 条示例词 | 49,255 词（`w` 单词、`g` 释义、`lvl` 0 初 / 1 中 / 2 高、`p` 页码，18,065 条带 `pos`，8,516 条带例句 `ex` / `exc`） |
+| `families.json` | 空数组 | 1,122 个词族 |
+| `affixes.json` | 空数组 | 16,456 个可拆词的语素拆解 |
+| `dictionary_raw.json.gz` | 51,120 条 OCR 原文 | 同左 |
+| `newbase1.json` / `newbase2.json` | 教材词表 460 / 953 词 | 同左 |
+| `grammar.json` | 两本语法书 193 条 | 同左 |
 
-词库来自自行扫描的《印度尼西亚语汉语大词典》，OCR 后逐页解析，仅供个人学习使用。
-数据相关的那些手工修补（释义清理、拼写校正、例句补译）都写在提交记录里。
+完整词库来自自行扫描的《印度尼西亚语汉语大词典》，OCR 后逐页解析，仅供个人学习使用；
+它只在本机的开发副本里，用 `git update-index --skip-worktree` 挂着，所以 `git status` 看不到改动、也不会被误提交。
+
+改单条释义别直接改 JSON：写进 `tools/gloss_overrides.json`，再跑 `python tools/apply_gloss_overrides.py`，
+这样换机器、重装数据之后还能复原。
+
 
 ## 语法书
 
