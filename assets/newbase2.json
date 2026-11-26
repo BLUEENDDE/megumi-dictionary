@@ -140,13 +140,6 @@
   "exc": "那里有日惹或梭罗苏丹赐予县。"
  },
  {
-  "w": "ks",
-  "pos": "名",
-  "g": "建筑群长级的官员称号",
-  "ex": "Di sana ada ks.",
-  "exc": "那里有建筑群长级的官员称号。"
- },
- {
   "w": "pelantikan",
   "pos": "名",
   "g": "任命；就职典礼 kyai=",
@@ -203,9 +196,9 @@
   "exc": "他正在合影。"
  },
  {
-  "w": "istanakuno",
+  "w": "istana kuno",
   "pos": "词组",
-  "g": "紫禁城",
+  "g": "古老王宫；紫禁城",
   "ex": "Itu istanakuno.",
   "exc": "那是紫禁城。"
  },
@@ -281,8 +274,8 @@
  },
  {
   "w": "berkat",
-  "pos": "名",
-  "g": "恩赐（介词）因为 Kesatuan Republik Indonesia 缩写)",
+  "pos": "介词",
+  "g": "恩赐；多亏，由于",
   "ex": "Di sana ada berkat.",
   "exc": "那里有恩赐（介词）因为 Kes。"
  },
@@ -651,9 +644,9 @@
   "exc": "这是我的路。"
  },
  {
-  "w": "kantorpos",
+  "w": "kantor pos",
   "pos": "词组",
-  "g": "邮局 边的，街头的",
+  "g": "邮局",
   "ex": "Kami membicarakan kantorpos itu.",
   "exc": "我们在谈那个邮局 边的。"
  },
@@ -777,13 +770,6 @@
   "exc": "他是个慢慢的的人。"
  },
  {
-  "w": "sembilan bahan persimpangan",
-  "pos": "名",
-  "g": "分岔路口",
-  "ex": "Ini sembilan bahan persimpangan saya.",
-  "exc": "这是我的分岔路口。"
- },
- {
   "w": "nol",
   "pos": "数",
   "g": "零",
@@ -882,13 +868,6 @@
   "exc": "那里有朝代。"
  },
  {
-  "w": "ntik",
-  "pos": "形",
-  "g": "等同的",
-  "ex": "Buku ini ntik.",
-  "exc": "这本书很等同的。"
- },
- {
   "w": "bersejarah",
   "pos": "动",
   "g": "有历史",
@@ -971,13 +950,6 @@
   "g": "县长 topé",
   "ex": "Di sana ada bupati.",
   "exc": "那里有县长 topé。"
- },
- {
-  "w": "ng",
-  "pos": "名",
-  "g": "面具；食用油；爪哇野牛；铃",
-  "ex": "Di sana ada ng.",
-  "exc": "那里有面具。"
  },
  {
   "w": "gubernur",
@@ -2044,13 +2016,6 @@
   "exc": "那里有肚子求。"
  },
  {
-  "w": "d   a      s   persis",
-  "pos": "形",
-  "g": "准确的，确切的；正好的，整的；正（中）的；很像的",
-  "ex": "Dia orang yang d   a      s   persis.",
-  "exc": "他是个准确的的人。"
- },
- {
   "w": "durian",
   "pos": "词组",
   "g": "榴莲糕",
@@ -2080,8 +2045,8 @@
  },
  {
   "w": "jadah",
-  "pos": "名",
-  "g": "米糕 bika ambon黄金糕",
+  "pos": "名词",
+  "g": "一种米糕",
   "ex": "Ini jadah saya.",
   "exc": "这是我的米糕 bika ambo。"
  },
@@ -2108,8 +2073,8 @@
  },
  {
   "w": "bertamu",
-  "pos": "动",
-  "g": "做客的；拥挤的；易怒的",
+  "pos": "不及物动词",
+  "g": "做客",
   "ex": "Saya bertamu buku itu.",
   "exc": "我做客的那本书。"
  },
@@ -2436,7 +2401,7 @@
   "exc": "我打破那本书。"
  },
  {
-  "w": "baikhati",
+  "w": "baik hati",
   "pos": "词组",
   "g": "心地善良",
   "ex": "Buku ini baikhati.",
@@ -2646,13 +2611,6 @@
   "exc": "这是我的出租车 bé。"
  },
  {
-  "w": "nsin",
-  "pos": "名",
-  "g": "汽油",
-  "ex": "Di sana ada nsin.",
-  "exc": "那里有汽油。"
- },
- {
   "w": "bus",
   "pos": "名",
   "g": "公交车",
@@ -2668,8 +2626,8 @@
  },
  {
   "w": "keberatan",
-  "pos": "名",
-  "g": "重量（形容词）太重 rie herkuniung ke kampung halamanku.你们要去我家",
+  "pos": "形容词",
+  "g": "重量；负担；反对",
   "ex": "Ini keberatan saya.",
   "exc": "这是我的重量（形容词）太重 ri。"
  },
@@ -2679,13 +2637,6 @@
   "g": "返回（副词）又,再",
   "ex": "Saya kembali buku itu.",
   "exc": "我返回（副词）又那本书。"
- },
- {
-  "w": "skan",
-  "pos": "动",
-  "g": "办妥，定",
-  "ex": "Dia skan pekerjaan itu.",
-  "exc": "他办妥那项工作。"
  },
  {
   "w": "ibu kota",
@@ -2954,13 +2905,6 @@
   "exc": "这是我的大河 musé。"
  },
  {
-  "w": "um",
-  "pos": "名",
-  "g": "博物馆",
-  "ex": "Di sana ada um.",
-  "exc": "那里有博物馆。"
- },
- {
   "w": "stasiun",
   "pos": "名",
   "g": "火车站",
@@ -3003,13 +2947,6 @@
   "exc": "这是我的寺庙。"
  },
  {
-  "w": "publik indonesia patut",
-  "pos": "形",
-  "g": "合适的，恰当的，合理的",
-  "ex": "Buku ini publik indonesia patut.",
-  "exc": "这本书很合适的。"
- },
- {
   "w": "mendatangi",
   "pos": "动",
   "g": "到（某地），光临 lé",
@@ -3040,7 +2977,7 @@
  {
   "w": "kampung halaman",
   "pos": "词组",
-  "g": "家乡了，超过（介词）使用中介",
+  "g": "家乡",
   "ex": "Kami membicarakan kampung halaman itu.",
   "exc": "我们在谈那个家乡了。"
  },
@@ -3297,13 +3234,6 @@
   "exc": "这本书很受够了。"
  },
  {
-  "w": "mat",
-  "pos": "动",
-  "g": "节省，节约；节约的，节省的 goréng-goré",
-  "ex": "Saya mat buku itu.",
-  "exc": "我节省那本书。"
- },
- {
   "w": "menjamin",
   "pos": "动",
   "g": "保证，保障",
@@ -3330,13 +3260,6 @@
   "g": "受影响",
   "ex": "Dia sedang terpengaruh.",
   "exc": "他正在受影响。"
- },
- {
-  "w": "ngkel",
-  "pos": "形",
-  "g": "恼火的",
-  "ex": "Dia orang yang ngkel.",
-  "exc": "他是个恼火的的人。"
  },
  {
   "w": "biaya",
@@ -3481,7 +3404,7 @@
  {
   "w": "juru masak",
   "pos": "词组",
-  "g": "厨师 提拔；收养",
+  "g": "厨师",
   "ex": "Kami membicarakan juru masak itu.",
   "exc": "我们在谈那个厨师 提拔。"
  },
@@ -3941,13 +3864,6 @@
   "exc": "我们在市场分。"
  },
  {
-  "w": "dauin daun bawang",
-  "pos": "词组",
-  "g": "葱",
-  "ex": "Kami membicarakan dauin daun bawang itu.",
-  "exc": "我们在谈那个葱。"
- },
- {
   "w": "gula jawa",
   "pos": "词组",
   "g": "红糖",
@@ -4144,13 +4060,6 @@
   "exc": "这是我的蛋。"
  },
  {
-  "w": "sta",
-  "pos": "名",
-  "g": "宴会 térong-té",
-  "ex": "Ini sta saya.",
-  "exc": "这是我的宴会 térong-té。"
- },
- {
   "w": "rung",
   "pos": "名",
   "g": "茄子",
@@ -4200,13 +4109,6 @@
   "exc": "这是我的对真主的感恩（副词）庆幸。"
  },
  {
-  "w": "ra",
-  "pos": "名",
-  "g": "食欲；口味；旗帜",
-  "ex": "Ini ra saya.",
-  "exc": "这是我的食欲。"
- },
- {
   "w": "lobak",
   "pos": "名",
   "g": "白萝卜",
@@ -4223,7 +4125,7 @@
  {
   "w": "kacang panjang",
   "pos": "词组",
-  "g": "豇豆 区；城中村（形容词）土气的，落后的",
+  "g": "豇豆",
   "ex": "Kami membicarakan kacang panjang itu.",
   "exc": "我们在谈那个豇豆 区。"
  },
@@ -4233,13 +4135,6 @@
   "g": "橘子，橙子",
   "ex": "Di sana ada jeruk.",
   "exc": "那里有橘子。"
- },
- {
-  "w": "ngkeng",
-  "pos": "名",
-  "g": "龙眼",
-  "ex": "Di sana ada ngkeng.",
-  "exc": "那里有龙眼。"
  },
  {
   "w": "impor",
@@ -4268,13 +4163,6 @@
   "g": "小面包车（",
   "ex": "Kami membicarakan angkot itu.",
   "exc": "我们在谈那个小面包车（。"
- },
- {
-  "w": "angkutan manis",
-  "pos": "形",
-  "g": "甜的；甜美的，可爱的",
-  "ex": "Buku ini angkutan manis.",
-  "exc": "这本书很甜的。"
  },
  {
   "w": "kilo",
@@ -4600,8 +4488,8 @@
  },
  {
   "w": "kakaktua",
-  "pos": "名",
-  "g": "鹦鹉 Apa yang paling banyak kalian lakukan di luar kelas? Maksudnva untk memhunuh wolti cencrana2 Va12.",
+  "pos": "名词",
+  "g": "鹦鹉",
   "ex": "Ini kakaktua saya.",
   "exc": "这是我的鹦鹉 Apa yang 。"
  },
@@ -5453,13 +5341,6 @@
   "exc": "那里有原因 selé。"
  },
  {
-  "w": "ndang",
-  "pos": "名",
-  "g": "围巾",
-  "ex": "Ini ndang saya.",
-  "exc": "这是我的围巾。"
- },
- {
   "w": "kelinci",
   "pos": "名",
   "g": "兔子",
@@ -5768,13 +5649,6 @@
   "exc": "这是他。"
  },
  {
-  "w": "ahlawan seniman",
-  "pos": "名",
-  "g": "艺术家",
-  "ex": "Ini ahlawan seniman saya.",
-  "exc": "这是我的艺术家。"
- },
- {
   "w": "menyimbolkan",
   "pos": "动",
   "g": "象征",
@@ -5979,8 +5853,8 @@
  },
  {
   "w": "kayon",
-  "pos": "名",
-  "g": "卡雍有趣的",
+  "pos": "名词",
+  "g": "卡雍（皮影戏里的树形道具）",
   "ex": "Ini kayon saya.",
   "exc": "这是我的卡雍有趣的。"
  },
@@ -5990,13 +5864,6 @@
   "g": "一起 melé",
   "ex": "Coba bersama-sama dulu.",
   "exc": "先一起 melé看看。"
- },
- {
-  "w": "watkan",
-  "pos": "动",
-  "g": "放过，错过；度过",
-  "ex": "Dia watkan pekerjaan itu.",
-  "exc": "他放过那项工作。"
  },
  {
   "w": "mampu",
@@ -6329,17 +6196,10 @@
  },
  {
   "w": "menurut",
-  "pos": "动",
-  "g": "仿照；服从；跟着（介",
+  "pos": "介词",
+  "g": "根据；按照；服从",
   "ex": "Dia sedang menurut.",
   "exc": "他正在仿照。"
- },
- {
-  "w": "daan",
-  "pos": "名",
-  "g": "区别",
-  "ex": "Ini daan saya.",
-  "exc": "这是我的区别。"
  },
  {
   "w": "jumlah",
@@ -6616,8 +6476,8 @@
  },
  {
   "w": "jago",
-  "pos": "名",
-  "g": "公鸡；高手 karaoké（名词）卡拉OK",
+  "pos": "名词",
+  "g": "公鸡；能手，高手",
   "ex": "Ini jago saya.",
   "exc": "这是我的公鸡。"
  },
