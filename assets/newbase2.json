@@ -49,13 +49,6 @@
   "exc": "那些志愿者在帮助洪水灾民。"
  },
  {
-  "w": "pérak",
-  "pos": "名",
-  "g": "银",
-  "ex": "Cincin ini terbuat dari pérak.",
-  "exc": "这枚戒指是银制的。"
- },
- {
   "w": "rakyat kecil",
   "pos": "词组",
   "g": "老百姓",
@@ -6709,8 +6702,8 @@
   "w": "perak",
   "pos": "名",
   "g": "银；银器",
-  "ex": "Ia memakai cincin perak di jari manisnya.",
-  "exc": "他无名指上戴着银戒指。"
+  "ex": "Cincin ini terbuat dari perak.",
+  "exc": "这枚戒指是银制的。"
  },
  {
   "w": "perbedaan",
@@ -6795,5 +6788,584 @@
   "g": "多嘴的；啰嗦的",
   "ex": "Tetanggaku sangat cerewet.",
   "exc": "我的邻居特别爱唠叨。"
+ },
+ {
+  "w": "umum",
+  "pos": "形容词",
+  "g": "全部的，普通的，公共的",
+  "ex": "",
+  "exc": "",
+  "lesson": "13"
+ },
+ {
+  "w": "tiga bersaudara",
+  "pos": "词组",
+  "g": "三兄妹",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "timun",
+  "pos": "名词",
+  "g": "黄瓜",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "topeng",
+  "pos": "名词",
+  "g": "面具",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "Surabaya",
+  "pos": "地名",
+  "g": "泗水",
+  "ex": "",
+  "exc": "",
+  "lesson": "4"
+ },
+ {
+  "w": "tak terlupakan",
+  "pos": "词组",
+  "g": "无法忘记",
+  "ex": "",
+  "exc": "",
+  "lesson": "7"
+ },
+ {
+  "w": "tenis",
+  "pos": "名词",
+  "g": "网球",
+  "ex": "",
+  "exc": "",
+  "lesson": "4"
+ },
+ {
+  "w": "terlalu",
+  "pos": "副词",
+  "g": "太",
+  "ex": "",
+  "exc": "",
+  "lesson": "3"
+ },
+ {
+  "w": "terong",
+  "pos": "名词",
+  "g": "茄子",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "semalam",
+  "pos": "名词",
+  "g": "一晚，整晚；昨晚",
+  "ex": "",
+  "exc": "",
+  "lesson": "9"
+ },
+ {
+  "w": "sembako",
+  "pos": "名词",
+  "g": "九种生活必需品",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "seniman",
+  "pos": "名词",
+  "g": "艺术家",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "serba",
+  "pos": "前缀",
+  "g": "全，都",
+  "ex": "",
+  "exc": "",
+  "lesson": "9"
+ },
+ {
+  "w": "sesi",
+  "pos": "名词",
+  "g": "环节",
+  "ex": "",
+  "exc": "",
+  "lesson": "7"
+ },
+ {
+  "w": "profesi",
+  "pos": "名词",
+  "g": "职业",
+  "ex": "",
+  "exc": "",
+  "lesson": "10"
+ },
+ {
+  "w": "rekreasi",
+  "pos": "名词",
+  "g": "娱乐",
+  "ex": "",
+  "exc": "",
+  "lesson": "9"
+ },
+ {
+  "w": "pengantar makanan",
+  "pos": "复合名词",
+  "g": "外卖骑手",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "permen",
+  "pos": "名词",
+  "g": "口香糖",
+  "ex": "",
+  "exc": "",
+  "lesson": "11"
+ },
+ {
+  "w": "persis",
+  "pos": "形容词",
+  "g": "准确的，确切的；正好的；很像的",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "pesawat terbang",
+  "pos": "复合名词",
+  "g": "飞机",
+  "ex": "",
+  "exc": "",
+  "lesson": "9"
+ },
+ {
+  "w": "pesta ulang tahun",
+  "pos": "词组",
+  "g": "生日宴",
+  "ex": "",
+  "exc": "",
+  "lesson": "7"
+ },
+ {
+  "w": "pesta",
+  "pos": "名词",
+  "g": "宴会",
+  "ex": "",
+  "exc": "",
+  "lesson": "6"
+ },
+ {
+  "w": "pohon",
+  "pos": "名词",
+  "g": "树",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "populer",
+  "pos": "形容词",
+  "g": "流行的",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "nenek",
+  "pos": "名词",
+  "g": "奶奶",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "pameran",
+  "pos": "名词",
+  "g": "展览，展示（会）",
+  "ex": "",
+  "exc": "",
+  "lesson": "14"
+ },
+ {
+  "w": "merekomendasikan",
+  "pos": "及物动词",
+  "g": "推荐",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "minyak goreng",
+  "pos": "复合名词",
+  "g": "食用油",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "minyak wijen",
+  "pos": "复合名词",
+  "g": "麻油",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "mimpi",
+  "pos": "名词",
+  "g": "梦",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "menyanyi",
+  "pos": "不及物动词",
+  "g": "唱歌",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "museum",
+  "pos": "名词",
+  "g": "博物馆",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "monyet",
+  "pos": "名词",
+  "g": "猴子",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "menghemat",
+  "pos": "及物动词",
+  "g": "节省，节约",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "meleset",
+  "pos": "不及物动词",
+  "g": "未中",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "makanan cepat saji",
+  "pos": "词组",
+  "g": "快餐",
+  "ex": "",
+  "exc": "",
+  "lesson": "8"
+ },
+ {
+  "w": "melewati",
+  "pos": "及物动词",
+  "g": "超过；经过",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "melewatkan",
+  "pos": "及物动词",
+  "g": "放过，错过；度过",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "malu-malu kucing",
+  "pos": "习语",
+  "g": "假害羞，假客气",
+  "ex": "",
+  "exc": "",
+  "lesson": "7"
+ },
+ {
+  "w": "manis",
+  "pos": "形容词",
+  "g": "甜的；甜美的，可爱的",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "kompleks",
+  "pos": "名词",
+  "g": "建筑群",
+  "ex": "",
+  "exc": "",
+  "lesson": "14"
+ },
+ {
+  "w": "krim pelindung kulit",
+  "pos": "词组",
+  "g": "防晒霜",
+  "ex": "",
+  "exc": "",
+  "lesson": "12"
+ },
+ {
+  "w": "kue durian",
+  "pos": "复合名词",
+  "g": "榴莲糕",
+  "ex": "",
+  "exc": "",
+  "lesson": "11"
+ },
+ {
+  "w": "kue leker",
+  "pos": "复合名词",
+  "g": "甜薄饼",
+  "ex": "",
+  "exc": "",
+  "lesson": "11"
+ },
+ {
+  "w": "kue tar",
+  "pos": "复合名词",
+  "g": "蛋糕",
+  "ex": "",
+  "exc": "",
+  "lesson": "7"
+ },
+ {
+  "w": "kuliner",
+  "pos": "名词",
+  "g": "美食",
+  "ex": "",
+  "exc": "",
+  "lesson": "9"
+ },
+ {
+  "w": "lampu bangjo",
+  "pos": "词组",
+  "g": "红绿灯",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "lengkeng",
+  "pos": "名词",
+  "g": "龙眼",
+  "ex": "",
+  "exc": "",
+  "lesson": "6"
+ },
+ {
+  "w": "lewat",
+  "pos": "动词",
+  "g": "经过，路过；过了，超过",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "lonceng",
+  "pos": "名词",
+  "g": "铃",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "goreng-gorengan",
+  "pos": "名词重叠",
+  "g": "油炸食品",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "hai",
+  "pos": "叹词",
+  "g": "嗨",
+  "ex": "",
+  "exc": "",
+  "lesson": "4"
+ },
+ {
+  "w": "harga pas",
+  "pos": "复合名词",
+  "g": "固定价格",
+  "ex": "",
+  "exc": "",
+  "lesson": "6"
+ },
+ {
+  "w": "hari ulang tahun",
+  "pos": "词组",
+  "g": "生日",
+  "ex": "",
+  "exc": "",
+  "lesson": "7"
+ },
+ {
+  "w": "hemat",
+  "pos": "形容词",
+  "g": "节约的，节省的",
+  "ex": "",
+  "exc": "",
+  "lesson": "6"
+ },
+ {
+  "w": "hewan",
+  "pos": "名词",
+  "g": "动物",
+  "ex": "",
+  "exc": "",
+  "lesson": "5"
+ },
+ {
+  "w": "ideal",
+  "pos": "形容词",
+  "g": "理想的",
+  "ex": "",
+  "exc": "",
+  "lesson": "11"
+ },
+ {
+  "w": "buta huruf",
+  "pos": "习语",
+  "g": "文盲",
+  "ex": "",
+  "exc": "",
+  "lesson": "10"
+ },
+ {
+  "w": "cuci mata",
+  "pos": "习语",
+  "g": "看风景",
+  "ex": "",
+  "exc": "",
+  "lesson": "9"
+ },
+ {
+  "w": "daerah",
+  "pos": "名词",
+  "g": "地区",
+  "ex": "",
+  "exc": "",
+  "lesson": "7"
+ },
+ {
+  "w": "daun bawang",
+  "pos": "复合名词",
+  "g": "葱",
+  "ex": "",
+  "exc": "",
+  "lesson": "6"
+ },
+ {
+  "w": "deh",
+  "pos": "语气词",
+  "g": "嘛，好了",
+  "ex": "",
+  "exc": "",
+  "lesson": "2"
+ },
+ {
+  "w": "eh",
+  "pos": "叹词",
+  "g": "咦",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "es",
+  "pos": "名词",
+  "g": "冰",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "esok",
+  "pos": "名词",
+  "g": "第二天",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "bermimpi di siang bolong",
+  "pos": "习语",
+  "g": "白日做梦",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "bernyanyi",
+  "pos": "不及物动词",
+  "g": "唱歌",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "biro perjalanan wisata",
+  "pos": "词组",
+  "g": "旅行社",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "bika ambon",
+  "pos": "名词",
+  "g": "黄金糕",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "beruntung",
+  "pos": "动词",
+  "g": "有盈利；有好运",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "banteng",
+  "pos": "名词",
+  "g": "爪哇野牛",
+  "ex": "",
+  "exc": "",
+  "lesson": "5"
+ },
+ {
+  "w": "becak",
+  "pos": "名词",
+  "g": "人力三轮车",
+  "ex": "",
+  "exc": "",
+  "lesson": "10"
+ },
+ {
+  "w": "bendera",
+  "pos": "名词",
+  "g": "旗帜",
+  "ex": "",
+  "exc": "",
+  "lesson": "5"
+ },
+ {
+  "w": "bensin",
+  "pos": "名词",
+  "g": "汽油",
+  "ex": "",
+  "exc": "",
+  "lesson": "10"
+ },
+ {
+  "w": "berdebat",
+  "pos": "不及物动词",
+  "g": "争论，辩论",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "antara",
+  "pos": "介词",
+  "g": "在……与……之间",
+  "ex": "",
+  "exc": ""
+ },
+ {
+  "w": "asisten",
+  "pos": "名词",
+  "g": "助理",
+  "ex": "",
+  "exc": "",
+  "lesson": "7"
  }
 ]
