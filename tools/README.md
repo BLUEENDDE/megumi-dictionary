@@ -42,11 +42,14 @@ python tools/gen_changelog.py   # 从 git log 重写 CHANGELOG.md，按日期倒
 完整词库不进仓库（本地 skip-worktree 挂着），所以单条释义的改动记在 `gloss_overrides.json`：
 
 ```powershell
+# 评审表（xlsx，列里有「词」「建议释义」）→ 并入 overrides
+python tools/apply_gloss_overrides.py --import-xlsx tools\source\词汇释义修订-20261126.xlsx
+
 python tools/apply_gloss_overrides.py --check   # 只看会改什么
 python tools/apply_gloss_overrides.py           # 改并写回（原文件留 .bak）
 ```
 
-- 文件格式：`{"fixes": [{"w": "词", "g": "新释义", "why": "为什么改"}]}`
-- 换机器或重装数据之后跑一遍即可复原，脚本按词条匹配、幂等。
-- 词库 OCR 的已知问题：254 条释义里一个汉字都没有（多为把例句、页码、符号错收进释义），
-  可以拿这个脚本逐条修。
+- 评审表里「建议释义」为空的跳过；写「删」的只统计不执行——删条目要单独确认。
+- `gloss_overrides.json` 每条记 `w` / `g` / `why` / `old`，换了机器重装数据后跑一遍即可复原。
+- 词库 OCR 的已知问题：253 条释义里一个汉字都没有（多为把例句、页码、符号错收进释义），
+  2026-11-26 已按评审表全部补上；另有 708 条「释义是例句译文」，等评审表。

@@ -10,6 +10,1524 @@
       "w": "bekerja",
       "g": "工作",
       "why": "OCR 把例句片段当成释义（原值：begini,nanti kau akan jatuh saki）"
+    },
+    {
+      "w": "adpis",
+      "g": "劝告；建议；忠告",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "> advis adpokat →→ advokat adré"
+    },
+    {
+      "w": "ancul",
+      "g": "角；海角；地角",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ ancol ancur → hancur andaI"
+    },
+    {
+      "w": "bercarut",
+      "g": "说脏话；讲粗话",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= mencarut"
+    },
+    {
+      "w": "dekung",
+      "g": "大锣声（拟声词）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "> degung dekus，berdekus，mendeku"
+    },
+    {
+      "w": "dempit",
+      "g": "紧挤；紧压",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ dempet dempok → dempuk dempuk"
+    },
+    {
+      "w": "gelabah",
+      "g": "慌乱；不安；忧郁",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ gelebah gelabir →"
+    },
+    {
+      "w": "tergelibir",
+      "g": "（皮肉等）松垂",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= menggelibir gelicik ,tergelic"
+    },
+    {
+      "w": "memperhambat",
+      "g": "阻碍；妨碍；拖延",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= menghambat hambatII,menghambat"
+    },
+    {
+      "w": "menghisabkan",
+      "g": "计算；核算",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=menghisab①"
+    },
+    {
+      "w": "mengintroduksikan",
+      "g": "介绍；引进",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= mengintroduksi introdusir"
+    },
+    {
+      "w": "menginventarisasikan",
+      "g": "编制清单；登记财产",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= menginventarisasi inventarisir"
+    },
+    {
+      "w": "jibilat",
+      "g": "本性；性格；天性",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ jibilah Jibrail → Jibril Jibr"
+    },
+    {
+      "w": "jingkau",
+      "g": "伸及范围；射程",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "> jangkau jingkik，berjingkik（）"
+    },
+    {
+      "w": "jinjangan",
+      "g": "头领；首领",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=jinjang①"
+    },
+    {
+      "w": "kacau-balau",
+      "g": "混乱；杂乱",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=kacau）"
+    },
+    {
+      "w": "kaitan",
+      "g": "联系；关联；钩挂物",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=kait①"
+    },
+    {
+      "w": "kelintung",
+      "g": "丁当声；叮咚声",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ kelentung kelintungan →"
+    },
+    {
+      "w": "kelupak",
+      "g": "花瓣；外皮；薄层",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ kelopak kelupas,mengelupas ①（）"
+    },
+    {
+      "w": "kerepak",
+      "g": "咔嚓声；树枝折断声",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ kerpak kerepas →"
+    },
+    {
+      "w": "keriat-keriut",
+      "g": "吱呀声；门窗开合声",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ keriang-keriut keriau，berkeri"
+    },
+    {
+      "w": "kerobak-kerobek",
+      "g": "破烂不堪；到处有破洞",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=kerobak）"
+    },
+    {
+      "w": "ketah",
+      "g": "似乎；仿佛",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ kutaha ketaiI，berketai-ketai（）"
+    },
+    {
+      "w": "landut",
+      "g": "下垂；拖垂",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ landung lang → elang lang"
+    },
+    {
+      "w": "lansing",
+      "g": "苗条；修长",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ langsing lansir 1→"
+    },
+    {
+      "w": "macam-macam",
+      "g": "各种各样；多种多样",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=bermacam"
+    },
+    {
+      "w": "bermesra",
+      "g": "亲近；亲密相处",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=mesra①"
+    },
+    {
+      "w": "muka-muka",
+      "g": "露面；露脸",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=bermuka"
+    },
+    {
+      "w": "rangsuk",
+      "g": "横木；固定地板的横档",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ rasuk 11 rangsum → ransum ran"
+    },
+    {
+      "w": "merasuki",
+      "g": "附体；侵入；控制",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=merasuk①"
+    },
+    {
+      "w": "runtuk",
+      "g": "废墟；残垣断壁",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ reruntuk runtun ,meruntun(ka)"
+    },
+    {
+      "w": "persalin",
+      "g": "替换用的衣服；换洗衣物",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=persalinan①"
+    },
+    {
+      "w": "sekatan",
+      "g": "隔开；隔断；限制",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=sekat①"
+    },
+    {
+      "w": "semprot",
+      "g": "喷射；喷雾",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=semprotan①"
+    },
+    {
+      "w": "menyesalkan",
+      "g": "使后悔；感到遗憾",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=menyesal①"
+    },
+    {
+      "w": "setengun",
+      "g": "冲锋枪",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ stengun setensil ~> stensil s"
+    },
+    {
+      "w": "silaf",
+      "g": "错误；疏忽；过失",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "> khilaf silah → sila 1 silah"
+    },
+    {
+      "w": "menyimpulkan",
+      "g": "总结；概括；打结",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=menyimpul①"
+    },
+    {
+      "w": "siur",
+      "g": "交错；纷乱；分岔",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ simpang siur siur Ⅱ,berkesiur"
+    },
+    {
+      "w": "sudayah",
+      "g": "欧洲夹竹桃",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ suduayah sudera →sudra sudet"
+    },
+    {
+      "w": "bersuka-sukaan",
+      "g": "嬉戏；高兴地玩耍",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=bersuka-suka①"
+    },
+    {
+      "w": "ternang",
+      "g": "陶制长颈水罐",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ terenang terobong →"
+    },
+    {
+      "w": "tihang",
+      "g": "犁的犁柱／犁铧部件",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ tiang tijak → pijak Tijaniah（）"
+    },
+    {
+      "w": "dia",
+      "g": "他；她；它",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "menerima suratmu"
+    },
+    {
+      "w": "hendaknya",
+      "g": "应该；最好；但愿",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "pd kebutuhan praktis masyarakat"
+    },
+    {
+      "w": "adang",
+      "g": "挡住；阻拦",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "(=sungguhpun bambu diraut)"
+    },
+    {
+      "w": "raja",
+      "g": "国王；君主",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "raja disembah"
+    },
+    {
+      "w": "bunyi",
+      "g": "声音；声响",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "berkumandang ketika pesawat musuh da"
+    },
+    {
+      "w": "mengalasi",
+      "g": "垫在下面；作…的衬垫",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "memperamat",
+      "g": "尊敬；敬重",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（= memperamat kan）"
+    },
+    {
+      "w": "mengamang",
+      "g": "威胁；恐吓",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "kan"
+    },
+    {
+      "w": "kata",
+      "g": "话；词；说",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": ">"
+    },
+    {
+      "w": "memberi",
+      "g": "给予；给；提供",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "kepadanya maka dia berani berbuat be"
+    },
+    {
+      "w": "peranginan",
+      "g": "通风处；休息处",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "mengantarkan",
+      "g": "送去；护送；带到",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "laksana",
+      "g": "像；如同；方式",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "ditengahlaut"
+    },
+    {
+      "w": "pengarakan",
+      "g": "游行；列队行进",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "telah",
+      "g": "已经；曾经",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "organisasinya utk kepentingan diriny"
+    },
+    {
+      "w": "liar",
+      "g": "野生的；自由的；不受约束的",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ ~"
+    },
+    {
+      "w": "hancur",
+      "g": "破碎；毁坏；崩溃",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "dikandungtanah"
+    },
+    {
+      "w": "bahwasanya",
+      "g": "因为；由于；确实",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "keputusannya",
+      "g": "决定；结论",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "ia tidak akan ikut lomba nyanyi"
+    },
+    {
+      "w": "mulut",
+      "g": "嘴；口",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "boleh ditutup,mulut manusia tida"
+    },
+    {
+      "w": "kalau",
+      "g": "如果；假如",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "nya bergendang"
+    },
+    {
+      "w": "umpama",
+      "g": "比喻；好比；例如",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "lasum，makin dibasuh makin berbau"
+    },
+    {
+      "w": "semakin",
+      "g": "越来越；愈加",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "krn besarnya rencana pembangunan"
+    },
+    {
+      "w": "sering",
+      "g": "经常；常常",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "dng kepentingan negara berkemban"
+    },
+    {
+      "w": "sangat",
+      "g": "非常；很；十分",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "nasib penduduk yg tertimpa bencana b"
+    },
+    {
+      "w": "membingkaikan",
+      "g": "装框；镶框",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "pornografi",
+      "g": "色情作品；色情内容",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "bagi pertumbuhan sehat anak-anak"
+    },
+    {
+      "w": "bagikan",
+      "g": "分发；分享；分给",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "nya utk mempromosi bisnis pariwisata"
+    },
+    {
+      "w": "tengkuk",
+      "g": "颈背；后颈",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ ~"
+    },
+    {
+      "w": "bertugas",
+      "g": "执行任务；任职",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "naskah perjanjian telah dibentuk"
+    },
+    {
+      "w": "cakep",
+      "g": "漂亮；英俊；好看（口语）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→"
+    },
+    {
+      "w": "silap",
+      "g": "错误；失误；疏忽",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "kena radak"
+    },
+    {
+      "w": "dphidup",
+      "g": "在生活中；活着（疑为 OCR 拼写）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "bangkai"
+    },
+    {
+      "w": "berciut-ciut",
+      "g": "吱吱作响；细微鸣叫",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "bercocok",
+      "g": "耕种；种植",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "(=)"
+    },
+    {
+      "w": "mencobakan",
+      "g": "尝试；试用",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "mencontohkan",
+      "g": "举例说明；示范",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "dabus",
+      "g": "传统武术／仪式性表演（Dabus）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "stran",
+      "g": "外国人；外来者（疑为 stran）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "mobil yg sedang pakir di pinggir jal"
+    },
+    {
+      "w": "memulai",
+      "g": "开始；着手",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "nya sbg penyanyi pd tahun 70-an"
+    },
+    {
+      "w": "usaha",
+      "g": "努力；事业；生意",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "telah dilakukan tapi tak berhasi"
+    },
+    {
+      "w": "berdengung",
+      "g": "嗡嗡作响；发出轰鸣声",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "mendengung①"
+    },
+    {
+      "w": "kami",
+      "g": "我们；咱们",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "juga bhw dia sudah dipindahkan ke te"
+    },
+    {
+      "w": "dom",
+      "g": "圆顶；穹顶",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": ">"
+    },
+    {
+      "w": "memperduakan",
+      "g": "使成为第二选择；冷落",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "mempunyai",
+      "g": "拥有；具有",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "yaitu sbg ibu rumah tangga dan"
+    },
+    {
+      "w": "empang",
+      "g": "鱼塘；堤坝；拦水坝",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "selama",
+      "g": "在…期间；只要；整个",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "hitam,selama airhilir→air"
+    },
+    {
+      "w": "penggait",
+      "g": "钩子；钩具；牵引工具",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "①"
+    },
+    {
+      "w": "banyakmakan",
+      "g": "贪吃；吃得多",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "wati",
+      "g": "女性（人名后缀／女性称谓，需结合语境）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "tengah masuk ke daerah penjaga gawan"
+    },
+    {
+      "w": "gelagak",
+      "g": "喧闹；骚动；吵嚷",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→"
+    },
+    {
+      "w": "gelaran",
+      "g": "称号；头衔；称呼",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= gelar ①"
+    },
+    {
+      "w": "gelentar",
+      "g": "颤动；发抖",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ geletar gelenting，menggelenti"
+    },
+    {
+      "w": "bukunya",
+      "g": "他的书／笔记本",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "saja uang masuk dan uang keluar"
+    },
+    {
+      "w": "menggenang",
+      "g": "积水；汇聚",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "menggerilya",
+      "g": "进行游击活动；游击袭击",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "godam",
+      "g": "大锤；铁锤",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "gapah",
+      "g": "匆忙；急急忙忙",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "gorong-gorong",
+      "g": "地下排水沟；涵洞",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "①"
+    },
+    {
+      "w": "mengguncangkan",
+      "g": "使震动；使震撼；使动荡",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "harapan",
+      "g": "希望；期望",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "dilangit"
+    },
+    {
+      "w": "sebagaimana",
+      "g": "如同；按照；应有的",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "nya,（sptnya）"
+    },
+    {
+      "w": "barus",
+      "g": "樟脑",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "dl spiritus tapi tidak dapatdl a"
+    },
+    {
+      "w": "menghargakan",
+      "g": "给…定价；要价；估价",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "him",
+      "g": "节省；节俭（疑为 hemat）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "ah →"
+    },
+    {
+      "w": "hinaan",
+      "g": "侮辱；羞辱；贬低",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "[]"
+    },
+    {
+      "w": "siden",
+      "g": "总统",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "seluruh rakyat bersatu membangun mas"
+    },
+    {
+      "w": "rusakkan",
+      "g": "使损坏；破坏",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "setajau"
+    },
+    {
+      "w": "sama",
+      "g": "相同；一起；共同",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "kekurangan dan memajukan kelebih"
+    },
+    {
+      "w": "jadinya",
+      "g": "结果；因此；结局",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=jadi ①"
+    },
+    {
+      "w": "murid",
+      "g": "学生；弟子",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "di sepanjang jalan sambil melamb"
+    },
+    {
+      "w": "memperjalinkan",
+      "g": "使连接；使编织在一起；建立关系",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "dijaga",
+      "g": "被看守；被照看；被保护",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "sampai kejadian itu terulanglagi"
+    },
+    {
+      "w": "jamjam",
+      "g": "渗渗泉水；赞姆赞姆泉",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→"
+    },
+    {
+      "w": "ngunan",
+      "g": "意图；目的；愿望",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "pertama gedung itu selesai menurut r"
+    },
+    {
+      "w": "kasur",
+      "g": "床垫；褥子",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "menjelempah",
+      "g": "散落；倾倒；洒落",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=berjelempahan jelengar"
+    },
+    {
+      "w": "jempalik",
+      "g": "翻筋斗；倒立；散乱",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "> jempalit jempalit，berjempalit"
+    },
+    {
+      "w": "menjengkek",
+      "g": "蹦跳；跳跃",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=berjengkek"
+    },
+    {
+      "w": "memperjualbelikan",
+      "g": "买卖；进行交易",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（）"
+    },
+    {
+      "w": "hijau",
+      "g": "绿色；青色",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（ijo）"
+    },
+    {
+      "w": "memiliki",
+      "g": "拥有；具有；占有",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "yg kecil dng sektor tradisional"
+    },
+    {
+      "w": "jing",
+      "g": "袖珍照相机；小型相机",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（）"
+    },
+    {
+      "w": "penempur",
+      "g": "战士；战斗人员",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "kara",
+      "g": "扁豆",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=kara）"
+    },
+    {
+      "w": "kasah",
+      "g": "藤席",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": ">"
+    },
+    {
+      "w": "mengasih",
+      "g": "爱；疼爱；怜爱",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "kat",
+      "g": "家具；家具套件（疑为 kat）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→>"
+    },
+    {
+      "w": "akanlicin",
+      "g": "短胖；矮胖（疑为 katak）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "puru"
+    },
+    {
+      "w": "keduduk",
+      "g": "野牡丹",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "kelelep",
+      "g": "沉入水中；淹没",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→"
+    },
+    {
+      "w": "keliaran",
+      "g": "四处游荡；到处活动",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= berkeliaran keliat,menggeliat"
+    },
+    {
+      "w": "berkeluk",
+      "g": "弯曲；转弯",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=berkeluk）"
+    },
+    {
+      "w": "pancingnya",
+      "g": "他的鱼钩／钓竿（pancing 的所属形式）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "lalu ditariknya jorannya kuat-ku"
+    },
+    {
+      "w": "terkendali",
+      "g": "受控制；被控制",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= terkendalikan terkendalikan,ta"
+    },
+    {
+      "w": "berkeokan",
+      "g": "接连失败；纷纷败下阵来",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=berkeok"
+    },
+    {
+      "w": "kenup",
+      "g": "旋钮；把手",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ kenop 1 kenup 1 →"
+    },
+    {
+      "w": "kerap",
+      "g": "经常；频繁；密集",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "①（=）"
+    },
+    {
+      "w": "medan",
+      "g": "场地；战场；领域",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "kerkap",
+      "g": "鸟类或植物名称（原文不足，需核对）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ kerkah kerkap HI →"
+    },
+    {
+      "w": "berkilau",
+      "g": "闪闪发光；闪耀",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "an (= kilau)"
+    },
+    {
+      "w": "sekilas",
+      "g": "一瞬间；乍一看",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "kinangan",
+      "g": "嚼槟榔用具／槟榔盒",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "kingking",
+      "g": "臭桔（一种柑橘植物）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "mengobok",
+      "g": "用手抓食；搅动",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "malu-malu",
+      "g": "害羞；不好意思",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→"
+    },
+    {
+      "w": "kukuran",
+      "g": "椰肉刨；刨椰器",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "kukut",
+      "g": "养子；收摊（依词义语境）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→"
+    },
+    {
+      "w": "kekuningan",
+      "g": "发黄；淡黄色；偏黄",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=kekuning"
+    },
+    {
+      "w": "pantang",
+      "g": "禁忌；忌讳；禁止",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "dicukur，pantangmanusiadihinakan[]"
+    },
+    {
+      "w": "punggung",
+      "g": "背部；后背",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "kalau diasah,lama-lama tajam jug"
+    },
+    {
+      "w": "bersilaju",
+      "g": "竞速；快速行驶",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（）"
+    },
+    {
+      "w": "gak",
+      "g": "不；没有（口语）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "menyelesaikan pekerjaannya"
+    },
+    {
+      "w": "melambak",
+      "g": "堆积；大量聚集；铺垫",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "berlanggaran",
+      "g": "互相冲撞；互相攻击",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "situ",
+      "g": "那里；那个地方",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "dijunjung（=di mana bumi dipijak）"
+    },
+    {
+      "w": "melapangkan",
+      "g": "腾出空间；使宽敞；使轻松",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "(= memperlapang, memperlapangkan)"
+    },
+    {
+      "w": "melapik",
+      "g": "垫底；铺垫；吃点东西垫肚子",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "enak",
+      "g": "好吃；美味；舒服",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "dikunyah-kunyah"
+    },
+    {
+      "w": "penyorong",
+      "g": "推动者；倡导者；推送工具",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "temberang",
+      "g": "船桅支索；夸口；吹牛",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "meleburkan",
+      "g": "熔化；融化；合并",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "terlebih",
+      "g": "超过；过多；尤其",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "( = ~)"
+    },
+    {
+      "w": "melecehkan",
+      "g": "嘲弄；贬低；骚扰",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "melemparkan",
+      "g": "投掷；扔；抛",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "pelengkung",
+      "g": "弯曲工具；弧形物",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "terlewat",
+      "g": "错过；经过；已过去",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "varicatum",
+      "g": "植物名（Turnera ulmifolia）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（）"
+    },
+    {
+      "w": "limbak",
+      "g": "成堆；一堆堆",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "> lémbak limbakI,berlimbak-limb"
+    },
+    {
+      "w": "terlongong-longong",
+      "g": "发愣；张口结舌；目瞪口呆",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= melongong longpong,melongpong"
+    },
+    {
+      "w": "makanya",
+      "g": "所以；因此",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "janabat",
+      "g": "精液；射精（宗教洁净语境）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "seluruh",
+      "g": "全部；全体；整个",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "di Indonesia Timur boleh dikata beru"
+    },
+    {
+      "w": "sepala-pala",
+      "g": "既然如此就…；干脆…",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "biar basah(= alang-alang)"
+    },
+    {
+      "w": "manzilah",
+      "g": "位置；职位；驻扎处",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "menak",
+      "g": "贵族；贵族的",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": ">"
+    },
+    {
+      "w": "sepasang",
+      "g": "一对；一双；一套",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "sedang duduk bermesraan di pinggir k"
+    },
+    {
+      "w": "meminta",
+      "g": "请求；索要；求婚",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "misa",
+      "g": "弥撒（天主教仪式）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "padam",
+      "g": "熄灭；熄火；停止",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "nya mendengar kata"
+    },
+    {
+      "w": "meraba",
+      "g": "触摸；摸索；探查",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "si sakit utkmengetahui denyutnya"
+    },
+    {
+      "w": "nar-benar",
+      "g": "真正地；确实；非常（疑为 benar-benar）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "dia hari ini"
+    },
+    {
+      "w": "mensenyawakan",
+      "g": "使化合；使合成；使结合",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "( = menyenyawakan, mempersenyawa)"
+    },
+    {
+      "w": "gedungbioskop",
+      "g": "电影院",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "ia kpd seorangbekas teman sekelas di"
+    },
+    {
+      "w": "pasungan",
+      "g": "枷锁；束缚；监禁",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "berpayah-payah",
+      "g": "费力；辛苦；千辛万苦",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "( =)"
+    },
+    {
+      "w": "memecatkan",
+      "g": "解雇；开除",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= memecat dapatdukungan drrakyat"
+    },
+    {
+      "w": "pedal",
+      "g": "踏板",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": ">"
+    },
+    {
+      "w": "pegar",
+      "g": "鹏鸡／冠雉类鸟（Lophura rufa）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "pelintat-pelintut",
+      "g": "扭转；拧；扭动",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ plintat-plintut pelinteng →"
+    },
+    {
+      "w": "peranan",
+      "g": "作用；角色；职能",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "percis",
+      "g": "恰好；正是；准确",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "[]"
+    },
+    {
+      "w": "perduli",
+      "g": "关心；在意",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "[]"
+    },
+    {
+      "w": "perimping",
+      "g": "边缘／周边（词形疑似 perimpin，需核对）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": ">"
+    },
+    {
+      "w": "plin-plan",
+      "g": "立场摇摆；态度暧昧；不坚定",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→ plintat-plintut plintat-plint"
+    },
+    {
+      "w": "pusar",
+      "g": "发旋；肚脐；中心",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "(=)"
+    },
+    {
+      "w": "berputusan",
+      "g": "断断续续；不连续",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（= berputus-putus,terputus-putus）"
+    },
+    {
+      "w": "rafidi",
+      "g": "什叶派相关宗教派别",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "rembus",
+      "g": "吹；呼出；散发",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "> embus 1 rembutI,terembut"
+    },
+    {
+      "w": "repuh",
+      "g": "幼树丛；小挂锁",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "bicarakan",
+      "g": "讨论；谈论；商议",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "dihalaman orang"
+    },
+    {
+      "w": "samun",
+      "g": "灌木丛；丛林",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "berdarah tangan→"
+    },
+    {
+      "w": "mempersamakan",
+      "g": "使相同；使一致；使等同",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=menyamakan①"
+    },
+    {
+      "w": "menyampingkan",
+      "g": "放在一旁；排除；并排放置",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "bersandarkan",
+      "g": "依靠；倚靠；以…为依据",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": ":sepedak"
+    },
+    {
+      "w": "berangi",
+      "g": "叛变；投敌",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "①"
+    },
+    {
+      "w": "sedan",
+      "g": "抽噎；哽咽；轿车（sedan）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（='）"
+    },
+    {
+      "w": "menyedangkan",
+      "g": "使合适；使够用；调整",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "sedikitnya",
+      "g": "至少；最少；起码",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（= sedikit）"
+    },
+    {
+      "w": "sekongkolan",
+      "g": "合谋者；同谋团伙",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "①"
+    },
+    {
+      "w": "menyematkan",
+      "g": "别上；附上；铭记",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "bersenda-senda",
+      "g": "开玩笑；戏谑",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= bersenda gurau bersenda gurau（）"
+    },
+    {
+      "w": "persendian",
+      "g": "关节；连接处；基础",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "= sendi ①"
+    },
+    {
+      "w": "sendi",
+      "g": "关节；连接处；基础",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "①（=）"
+    },
+    {
+      "w": "bersepah-sepah",
+      "g": "散乱；乱七八糟",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "serangguh",
+      "g": "手托下巴、肘撑膝盖地蹲坐",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "> seranggung seranggung"
+    },
+    {
+      "w": "setagi",
+      "g": "破碎；破破烂烂",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "> setagen setai，bersetai-setai"
+    },
+    {
+      "w": "menyihir",
+      "g": "施魔法；迷惑",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "siku-siku",
+      "g": "肘；直角尺；船龙骨（依语境）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "cepatlah",
+      "g": "快一点；赶快",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "kalau tidak bisa terlanggar mobi"
+    },
+    {
+      "w": "menyindirkan",
+      "g": "讽刺；挖苦；暗示",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "menyingsingkan",
+      "g": "卷起（袖子）；准备行动",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "=menyingsing①"
+    },
+    {
+      "w": "kesipu-",
+      "g": "羞怯；脸红；害羞",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "an"
+    },
+    {
+      "w": "lebihikankrn",
+      "g": "更多；较多；优势",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "lebih burungkrn sayap"
+    },
+    {
+      "w": "dikenaken",
+      "g": "被处罚；被停职／禁赛",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "krn terbukti menggunakan doping"
+    },
+    {
+      "w": "menyuapi",
+      "g": "喂食；用…喂；贿赂",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "①"
+    },
+    {
+      "w": "sugi",
+      "g": "牙签",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "①（=）"
+    },
+    {
+      "w": "ceritakan",
+      "g": "讲述；告诉；叙述",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "hatinya kpd ayahnya yg sedang sakit"
+    },
+    {
+      "w": "kalaumenyeberang",
+      "g": "过河；渡河",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "biarlahditelanolehbuaya tetapijangan"
+    },
+    {
+      "w": "suruk-surukkan",
+      "g": "捉迷藏",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "menyusukan",
+      "g": "哺乳；让…吃奶",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "tanganan",
+      "g": "作品；制作成果",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "tangan"
+    },
+    {
+      "w": "menanggungkan",
+      "g": "承担；忍受；遭受",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "telor",
+      "g": "鸡蛋（标准拼法 telur）；发音不准（telor）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "[]"
+    },
+    {
+      "w": "sanaan",
+      "g": "实施细则（原词疑似 pelaksanaan）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "biaya pembangunan proyek itu diserah"
+    },
+    {
+      "w": "ulahnya",
+      "g": "行为；举动；做法",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "urung mengundang kecaman masyarakat"
+    },
+    {
+      "w": "menojangkan",
+      "g": "伸直脚；把脚搭在某处",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（）"
+    },
+    {
+      "w": "toman",
+      "g": "toman 鱼（一种蛇头鱼）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "torne",
+      "g": "巡演；巡回演出（疑为 turne）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→"
+    },
+    {
+      "w": "toya",
+      "g": "棍棒；武术用棍",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（=）"
+    },
+    {
+      "w": "ngalami",
+      "g": "经历；体验；遭遇",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "politik dan sosial yg sangatbesa"
+    },
+    {
+      "w": "tuangku",
+      "g": "陛下；殿下；王爷",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "[]"
+    },
+    {
+      "w": "mempertubi-tubi",
+      "g": "连续不断地；一次比一次更甚",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "( =)"
+    },
+    {
+      "w": "bersetuju",
+      "g": "同意；赞成；一致",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "mempertukarkan",
+      "g": "交换；调换",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "menunjal",
+      "g": "用手指点触；用竹竿摘取／戳",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "memperturun",
+      "g": "念咒求雨；祈求降雨",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "（）"
+    },
+    {
+      "w": "ulik",
+      "g": "调查；调研（疑为 mengulik）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "→"
+    },
+    {
+      "w": "menguraikan",
+      "g": "分解；分析；阐述；解除",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "="
+    },
+    {
+      "w": "paspal",
+      "g": "数学与自然科学（缩写 paspal）",
+      "why": "按《坏释义清单-20261126》逐条确认",
+      "old": "pasti dan pengetahuan alam"
     }
   ]
 }

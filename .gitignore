@@ -52,3 +52,6 @@ app.*.map.json
 
 # \u7f51\u9875\u7248\u7684\u8bcd\u5e93\u6570\u636e
 /site/data/
+
+# 评审用的中间表格（成品与修正记录在 tools/source/ 和 gloss_overrides.json）
+/docs/*.xlsx
