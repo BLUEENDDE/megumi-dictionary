@@ -39,17 +39,23 @@ python tools/gen_changelog.py   # 从 git log 重写 CHANGELOG.md，按日期倒
 
 ## 释义修正（dictionary.json）
 
-完整词库不进仓库（本地 skip-worktree 挂着），所以单条释义的改动记在 `gloss_overrides.json`：
+完整词库不进仓库（本地 skip-worktree 挂着），所以逐条修正和删除都记在 `gloss_overrides.json`：
 
 ```powershell
-# 评审表（xlsx，列里有「词」「建议释义」）→ 并入 overrides
+# 评审表 → overrides（默认读「建议释义」列；修订表里若把新释义写在别的列，用 --gloss-column 指定）
 python tools/apply_gloss_overrides.py --import-xlsx tools\source\词汇释义修订-20261126.xlsx
+python tools/apply_gloss_overrides.py --import-xlsx tools\source\句子式释义修订-20261126.xlsx --gloss-column "当前释义"
 
-python tools/apply_gloss_overrides.py --check   # 只看会改什么
-python tools/apply_gloss_overrides.py           # 改并写回（原文件留 .bak）
+# 对照原表，原表里有、修订表里没有的 → 标记删除
+python tools/apply_gloss_overrides.py --delete-missing docs\句子式释义清单-20261126.xlsx
+
+python tools/apply_gloss_overrides.py --check    # 只看会改什么
+python tools/apply_gloss_overrides.py            # 应用：改释义 + 删词条
+python tools/apply_gloss_overrides.py --restore  # 误删了？从 deleted_entries.json 放回去
 ```
 
-- 评审表里「建议释义」为空的跳过；写「删」的只统计不执行——删条目要单独确认。
-- `gloss_overrides.json` 每条记 `w` / `g` / `why` / `old`，换了机器重装数据后跑一遍即可复原。
-- 词库 OCR 的已知问题：253 条释义里一个汉字都没有（多为把例句、页码、符号错收进释义），
-  2026-11-26 已按评审表全部补上；另有 708 条「释义是例句译文」，等评审表。
+- 表里「建议释义」为空跳过；写「删」的只统计不执行。
+- 「无法确认 / 疑似 OCR 残缺，无法确定」这类批注统一写成 **无法确定**。
+- 删掉的词条整条存进 `tools/deleted_entries.json`，随时可 `--restore`。
+- 每条修正记 `w` / `g` / `why` / `old`，换了机器重装数据后跑一遍即可复原。
+- 现状（2026-11-26）：无汉字释义 253 条已全部补齐；句子式释义 708 条里，121 条修订保留、587 条判为 OCR 例词/残词已删（词库 49,255 → 48,668）。

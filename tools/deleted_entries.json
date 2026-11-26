@@ -1,0 +1,3842 @@
+{
+  "adakankenduri": {
+    "w": "adakankenduri",
+    "g": "他已许愿，如果他的孩子痊愈了，他将举办宴席酬神",
+    "p": 723,
+    "lvl": 2
+  },
+  "airdingin": {
+    "w": "airdingin",
+    "g": "水太烫了，所以他掺了凉水",
+    "p": 186,
+    "lvl": 2
+  },
+  "akallain": {
+    "w": "akallain",
+    "g": "如果情况是这样，我们另找办法",
+    "p": 717,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "akanberangkatbesok": {
+    "w": "akanberangkatbesok",
+    "g": "如果没有障碍的话，他们将在明日启程",
+    "p": 294,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "akandigoreng": {
+    "w": "akandigoreng",
+    "g": "那厨师正在切将要炒的肉",
+    "p": 333,
+    "lvl": 2
+  },
+  "akandijadikanarsip": {
+    "w": "akandijadikanarsip",
+    "g": "她正在把重要信件捆扎归档",
+    "p": 172,
+    "lvl": 2,
+    "ex": "ia sedang  akandijadikanarsip majalah-majalah tahun lalu",
+    "exc": "他正在把去年"
+  },
+  "akanlebih": {
+    "w": "akanlebih",
+    "g": "我们等下一辆公共汽车吧，下一辆可能会宽松一些",
+    "p": 611,
+    "lvl": 2,
+    "ex": "sangat sibuk,tapi minggu depan agak akanlebih",
+    "exc": "这星期我们很忙"
+  },
+  "akhirnyabangkrut": {
+    "w": "akhirnyabangkrut",
+    "g": "他搞出租汽车这一行已一年，最后破产了",
+    "p": 655,
+    "lvl": 2,
+    "ex": "akhirnyabangkrut lotre a",
+    "exc": "）抓阉儿"
+  },
+  "akhirygtidak": {
+    "w": "akhirygtidak",
+    "g": "这是最后的期限，不能再延迟了",
+    "p": 1123,
+    "lvl": 2
+  },
+  "akujadi": {
+    "w": "akujadi",
+    "g": "看他吃烤肉串我也流口水了",
+    "p": 723,
+    "lvl": 2
+  },
+  "akumatilemas": {
+    "w": "akumatilemas",
+    "g": "多亏他来救命，否则我肯定淹死了",
+    "p": 939,
+    "lvl": 2
+  },
+  "alasan-alasanyg": {
+    "w": "alasan-alasanyg",
+    "g": "他提出了似乎科学的理由",
+    "p": 562,
+    "lvl": 2,
+    "ex": "itu alasan-alasanyg pengemis",
+    "exc": "那个人像个乞写"
+  },
+  "ambilolehpencuri": {
+    "w": "ambilolehpencuri",
+    "g": "她的包被小偷划破，钱被窃走了",
+    "p": 974,
+    "lvl": 2
+  },
+  "ambilorang": {
+    "w": "ambilorang",
+    "g": "他稍一疏忽，东西就被人拿走了",
+    "p": 619,
+    "lvl": 2
+  },
+  "anakituwaktuia": {
+    "w": "anakituwaktuia",
+    "g": "当那孩子从山上滚下来时，是我抓住了他",
+    "p": 313,
+    "lvl": 2
+  },
+  "anakkuitu": {
+    "w": "anakkuitu",
+    "g": "看了儿子的行为我气极了",
+    "p": 767,
+    "lvl": 2
+  },
+  "anakkunciituhilang": {
+    "w": "anakkunciituhilang",
+    "g": "如果钥匙丢失，我就糟糕了完全没有风",
+    "p": 676,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "anaksulungnya": {
+    "w": "anaksulungnya",
+    "g": "几乎所有财产权都交给了他的长子鞋跟",
+    "p": 348,
+    "lvl": 2,
+    "ex": "sepatu anaksulungnya tinggi",
+    "exc": "高跟儿鞋"
+  },
+  "anberbaris": {
+    "w": "anberbaris",
+    "g": "列队操练时他的脚被人踩了",
+    "p": 789,
+    "lvl": 2
+  },
+  "anginmulaimereda": {
+    "w": "anginmulaimereda",
+    "g": "在风开始减弱的时候，他们将船向上游驶去",
+    "p": 703,
+    "lvl": 2
+  },
+  "anjurannya": {
+    "w": "anjurannya",
+    "g": "正是这个原因我拒绝了他的建议",
+    "p": 447,
+    "lvl": 2,
+    "ex": "pencuri,  anjurannya  dia yg menangkap pelaku pencurian itu",
+    "pos": "名",
+    "exc": "他不"
+  },
+  "anlawannya": {
+    "w": "anlawannya",
+    "g": "那拳击手挡开了对手的拳击",
+    "p": 1071,
+    "lvl": 2
+  },
+  "anmobilitu": {
+    "w": "anmobilitu",
+    "g": "经他各处拨弄，最终找到了汽车的毛病",
+    "p": 558,
+    "lvl": 2
+  },
+  "anygkurang": {
+    "w": "anygkurang",
+    "g": "不要穿那些不雅观的衣服",
+    "p": 977,
+    "lvl": 2,
+    "ex": "perempuan yg tidak anygkurang",
+    "exc": "不正派的女人"
+  },
+  "apalagigurumu": {
+    "w": "apalagigurumu",
+    "g": "不要对任何人傲慢，更何况对你的老师",
+    "p": 976,
+    "lvl": 2
+  },
+  "argamu": {
+    "w": "argamu",
+    "g": "不要败坏你家的名声去下流场所鬼混",
+    "p": 199,
+    "lvl": 2,
+    "ex": "argamu kaki a",
+    "exc": "）去下流场所鬼混"
+  },
+  "arganyasaja": {
+    "w": "arganyasaja",
+    "g": "只邀请了他自己的亲属",
+    "p": 955,
+    "lvl": 2
+  },
+  "atautidak": {
+    "w": "atautidak",
+    "g": "请你说清楚，你到底要不要还清你的债",
+    "p": 1047,
+    "lvl": 2
+  },
+  "babakfinal": {
+    "w": "babakfinal",
+    "g": "没到决赛他就被淘汰了",
+    "p": 971,
+    "lvl": 2
+  },
+  "bacasuratitu": {
+    "w": "bacasuratitu",
+    "g": "看了那封信后，我感到宽慰",
+    "p": 366,
+    "lvl": 2
+  },
+  "bagaikenabuah": {
+    "w": "bagaikenabuah",
+    "g": "［成］由于受到意想不到的侮辱，他像挨了子弹似地吓了一跳",
+    "p": 661,
+    "lvl": 2
+  },
+  "bagidia": {
+    "w": "bagidia",
+    "g": "那顶帽子他戴太小了生气，不满，遗憾",
+    "p": 485,
+    "lvl": 2
+  },
+  "bagikuasalberair": {
+    "w": "bagikuasalberair",
+    "g": "对我来说只要有一些收人就行了",
+    "p": 521,
+    "lvl": 2,
+    "ex": "kering bagikuasalberair menasihatidia",
+    "exc": "费尽唇舌来劝导他；（"
+  },
+  "baginyabetiksudah": {
+    "w": "baginyabetiksudah",
+    "g": "他已成了老木瓜树喻年迈体已衰",
+    "p": 321,
+    "lvl": 2
+  },
+  "bahannyabelumdatang": {
+    "w": "bahannyabelumdatang",
+    "g": "我们只好窝工，因为材料还没有来",
+    "p": 49,
+    "lvl": 2
+  },
+  "baikannya": {
+    "w": "baikannya",
+    "g": "我们报答不了他给我们做的好事",
+    "p": 89,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "baikitu": {
+    "w": "baikitu",
+    "g": "听了那喜讯，他精神振奋",
+    "p": 408,
+    "lvl": 2
+  },
+  "baikkitamengalahsaja": {
+    "w": "baikkitamengalahsaja",
+    "g": "看来情况不够妙，与其争吵还不如我们让步算了",
+    "p": 714,
+    "lvl": 2
+  },
+  "bakbesar": {
+    "w": "bakbesar",
+    "g": "遭大浪的冲击那只板沉没了",
+    "p": 887,
+    "lvl": 2,
+    "ex": "ayam itu tidak luput dr bakbesar elang",
+    "exc": "那只小鸡逃躲不了老鹰的"
+  },
+  "balikbajunya": {
+    "w": "balikbajunya",
+    "g": "他的手枪顶端在他上衣后凸了出来医栓塞",
+    "p": 271,
+    "lvl": 2
+  },
+  "bangbiak": {
+    "w": "bangbiak",
+    "g": "他养羊真走运，很快就繁殖了",
+    "p": 66,
+    "lvl": 2,
+    "ex": "obat kampung ini  bangbiak  sama saya",
+    "exc": "这土药对我很有效"
+  },
+  "bangnya": {
+    "w": "bangnya",
+    "g": "他往称好了的水果糖再加上几粒",
+    "p": 388,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "bangunsurkimia": {
+    "w": "bangunsurkimia",
+    "g": "他正在背化学元素符号",
+    "p": 347,
+    "lvl": 2,
+    "ex": "lama-lama ingin bangunsurkimia raut mukanya",
+    "exc": "她久久地注视他"
+  },
+  "bankanutkkainlap": {
+    "w": "bankanutkkainlap",
+    "g": "他牺牲自已的新毛巾，拿去做抹布了",
+    "p": 555,
+    "lvl": 2
+  },
+  "barangbegitubanyak": {
+    "w": "barangbegitubanyak",
+    "g": "这仓库太小容纳不了那么多货物",
+    "p": 1023,
+    "lvl": 2
+  },
+  "barisankita": {
+    "w": "barisankita",
+    "g": "在城外我们的队伍分成两股气味散开了",
+    "p": 766,
+    "lvl": 2
+  },
+  "basahitu": {
+    "w": "basahitu",
+    "g": "他用拳头打了被当场抓获的那个扒手",
+    "p": 1095,
+    "lvl": 2
+  },
+  "bebanku": {
+    "w": "bebanku",
+    "g": "有了他的帮助大大减轻了我的负担",
+    "p": 860,
+    "lvl": 2
+  },
+  "begitukuat": {
+    "w": "begitukuat",
+    "g": "面对这样强的对手我是无能为力了",
+    "p": 562,
+    "lvl": 2
+  },
+  "bekerjaditambang": {
+    "w": "bekerjaditambang",
+    "g": "我已经尝到在矿井劳动的苦头",
+    "p": 678,
+    "lvl": 2
+  },
+  "belanyajuga": {
+    "w": "belanyajuga",
+    "g": "因为是亲戚，既使错了也要维护他",
+    "p": 882,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "belikarcis": {
+    "w": "belikarcis",
+    "g": "因挤着买票，他的衣服挤皱了",
+    "p": 865,
+    "lvl": 2
+  },
+  "belumdapatanak": {
+    "w": "belumdapatanak",
+    "g": "他们同居两年了，但还没有孩子",
+    "p": 186,
+    "lvl": 2,
+    "ex": "keduanyamengaku sudah belumdapatanak",
+    "exc": "双方承认同过"
+  },
+  "belumdikaruniaianak": {
+    "w": "belumdikaruniaianak",
+    "g": "至今老天爷还没有恩赐他们孩子",
+    "p": 473,
+    "lvl": 2
+  },
+  "belumdikemas": {
+    "w": "belumdikemas",
+    "g": "我的天，东西还没有整理",
+    "p": 34,
+    "lvl": 2
+  },
+  "belumjugadiairi": {
+    "w": "belumjugadiairi",
+    "g": "我的喉咙都干了，还没给水喝",
+    "p": 27,
+    "lvl": 2
+  },
+  "belummembelirumah": {
+    "w": "belummembelirumah",
+    "g": "由于财力不足，他还没有买房子[语]使用语言的能力",
+    "p": 663,
+    "lvl": 2
+  },
+  "bendakeras": {
+    "w": "bendakeras",
+    "g": "我的汽车车身被硬物砸了一个小坑",
+    "p": 613,
+    "lvl": 2
+  },
+  "berapiitu": {
+    "w": "berapiitu",
+    "g": "那座火山爆发，使那地区落满了火山灰",
+    "p": 377,
+    "lvl": 2
+  },
+  "berdarahkrndigarut": {
+    "w": "berdarahkrndigarut",
+    "g": "他的腿肚子被挠出血了",
+    "p": 303,
+    "lvl": 2
+  },
+  "berdusta": {
+    "w": "berdusta",
+    "g": "以真主的名义保证，我没有撒谎",
+    "p": 238,
+    "lvl": 1,
+    "ex": "satu berdusta satu",
+    "pos": "动",
+    "exc": "逐--地"
+  },
+  "bergolok": {
+    "w": "bergolok",
+    "g": "他没有佩带短剑而是带砍刀",
+    "p": 518,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "beritaitutelah": {
+    "w": "beritaitutelah",
+    "g": "那消息已经泄露出去了",
+    "p": 183,
+    "lvl": 2,
+    "ex": "semangatnya telah beritaitutelah",
+    "exc": "他已经泄气了"
+  },
+  "berlangsunglama": {
+    "w": "berlangsunglama",
+    "g": "把他们扣下作为人质已经很久了",
+    "p": 892,
+    "lvl": 2
+  },
+  "berlumpuritu": {
+    "w": "berlumpuritu",
+    "g": "他在泥泞的路上滑倒了",
+    "p": 312,
+    "lvl": 2
+  },
+  "bernafsu": {
+    "w": "bernafsu",
+    "g": "看着如此丰盛的饭莱我却没有胃口",
+    "p": 631,
+    "lvl": 1,
+    "ex": "barang-barang tiruan dan palsu  bernafsu di pasar",
+    "pos": "动",
+    "exc": "假冒商"
+  },
+  "bersembunyi-sembunyi": {
+    "w": "bersembunyi-sembunyi",
+    "g": "我们最好开门见山地说，不要闪烁其词",
+    "p": 427,
+    "lvl": 1,
+    "pos": "动"
+  },
+  "bersoleksptanakmuda": {
+    "w": "bersoleksptanakmuda",
+    "g": "虽然年纪很大了，却还像年青人那样喜欢打扮",
+    "p": 290,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "bertemudngsaya": {
+    "w": "bertemudngsaya",
+    "g": "自从他回乡后，尚未同我见面最先最早的时候",
+    "p": 705,
+    "lvl": 2
+  },
+  "bhwiasudah": {
+    "w": "bhwiasudah",
+    "g": "他尚未意识到自己上了当",
+    "p": 777,
+    "lvl": 2
+  },
+  "bicarapemerintah": {
+    "w": "bicarapemerintah",
+    "g": "政府发言人已证实了那条消息",
+    "p": 1047,
+    "lvl": 2
+  },
+  "bidangini": {
+    "w": "bidangini",
+    "g": "通过注意上述几个方面，可以看到这两个领域之间相互依存",
+    "p": 398,
+    "lvl": 2
+  },
+  "bingkisanitukpdibumu": {
+    "w": "bingkisanitukpdibumu",
+    "g": "我已把那件包裹转交给你的母亲了",
+    "p": 889,
+    "lvl": 2
+  },
+  "bintangnyamulai": {
+    "w": "bintangnyamulai",
+    "g": "自从那件事发生后，他开始不走运了",
+    "p": 811,
+    "lvl": 2,
+    "ex": "katanyamantra dukunitu sudah bintangnyamulai",
+    "exc": "听说那巫师的咒"
+  },
+  "bisabekerja": {
+    "w": "bisabekerja",
+    "g": "他刚病好，还不能全时工作",
+    "p": 817,
+    "lvl": 2
+  },
+  "bisaditumbuk": {
+    "w": "bisaditumbuk",
+    "g": "那种草根捣碎了可以做成药材",
+    "p": 407,
+    "lvl": 2,
+    "ex": "dia sudah bisaditumbuk kakek",
+    "exc": "他已经当爷爷了"
+  },
+  "biusini": {
+    "w": "biusini",
+    "g": "这麻醉药能维持两个小时吗卫冕冠军",
+    "p": 1008,
+    "lvl": 2,
+    "ex": "kata-kata arkais yg biusini  sampai sekarang",
+    "exc": "保留至今的古"
+  },
+  "bolehditolerirlagi": {
+    "w": "bolehditolerirlagi",
+    "g": "再也不能宽容那种罪行了",
+    "p": 1101,
+    "lvl": 2
+  },
+  "broldi": {
+    "w": "broldi",
+    "g": "他们正在宾馆的门廊聊天方向",
+    "p": 1070,
+    "lvl": 2,
+    "ex": "empat broldi dunia",
+    "exc": "四方（东、南、西、北)"
+  },
+  "buahkapalmusuh": {
+    "w": "buahkapalmusuh",
+    "g": "我们的大炮击沉了两只敌舰",
+    "p": 1066,
+    "lvl": 2
+  },
+  "buahkarang": {
+    "w": "buahkarang",
+    "g": "那条船在两块礁石间搁住了[口]滑冰淄冰",
+    "p": 913,
+    "lvl": 2
+  },
+  "bukititu": {
+    "w": "bukititu",
+    "g": "我们在山的斜坡上停了一会形式推理",
+    "p": 1128,
+    "lvl": 2
+  },
+  "buktibersalah": {
+    "w": "buktibersalah",
+    "g": "事实证明他犯了偷跑企业公款的罪行",
+    "p": 1075,
+    "lvl": 2
+  },
+  "bukuiniutkadikmu": {
+    "w": "bukuiniutkadikmu",
+    "g": "如果你去棉兰，我想托你把这本书带给你弟弟",
+    "p": 1120,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "bunyamenangis": {
+    "w": "bunyamenangis",
+    "g": "看到母亲正在哭，他愣楞地站着",
+    "p": 1046,
+    "lvl": 2
+  },
+  "burkannya": {
+    "w": "burkannya",
+    "g": "父亲留下的那笔遗产久而久之也被他挥霍光了",
+    "p": 587,
+    "lvl": 2
+  },
+  "butlahbaik-baik": {
+    "w": "butlahbaik-baik",
+    "g": "别无礼地怠慢他，好好地接待吧",
+    "p": 926,
+    "lvl": 2
+  },
+  "cahkankacajendelaitu": {
+    "w": "cahkankacajendelaitu",
+    "g": "他断定是我们打碎了窗玻璃",
+    "p": 1102,
+    "lvl": 2
+  },
+  "cahkanrekornasional": {
+    "w": "cahkanrekornasional",
+    "g": "他二米二五的的跳高成绩打破了全国纪录",
+    "p": 639,
+    "lvl": 2
+  },
+  "cakapannya": {
+    "w": "cakapannya",
+    "g": "得到了与他的才能相称的工作",
+    "p": 953,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "capaikata": {
+    "w": "capaikata",
+    "g": "他们在会谈中达成了协议",
+    "p": 940,
+    "lvl": 2
+  },
+  "capitkepiting": {
+    "w": "capitkepiting",
+    "g": "他的手指给螃蟹柑住了",
+    "p": 190,
+    "lvl": 2
+  },
+  "cepatkitaselesaikan": {
+    "w": "cepatkitaselesaikan",
+    "g": "趁天还没黑，我们赶紧把它做完吧",
+    "p": 708,
+    "lvl": 2
+  },
+  "cikan": {
+    "w": "cikan",
+    "g": "把衣服拿过来，我来洗吧",
+    "p": 499,
+    "lvl": 2
+  },
+  "cokandngtetangganya": {
+    "w": "cokandngtetangganya",
+    "g": "他孩子的行径引起了与邻居的争吵",
+    "p": 1075,
+    "lvl": 2
+  },
+  "cokanitu": {
+    "w": "cokanitu",
+    "g": "几个人卷人了这场争吵",
+    "p": 389,
+    "lvl": 2
+  },
+  "copetannya": {
+    "w": "copetannya",
+    "g": "那个扒手把偷到的钱藏了起来一种油印机",
+    "p": 864,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "cualiygsatuini": {
+    "w": "cualiygsatuini",
+    "g": "除了这一条，所有的要求我们都可以满足跟随老跟着",
+    "p": 1129,
+    "lvl": 2,
+    "ex": "anakitu cualiygsatuini kemana saja ia pergi",
+    "exc": "不管她走"
+  },
+  "cukupjelas": {
+    "w": "cukupjelas",
+    "g": "我认为你说的意思已经很清楚正义感",
+    "p": 837,
+    "lvl": 2,
+    "ex": "cukupjelas percaya diri",
+    "exc": "自信心"
+  },
+  "dahdapatdiakhiri": {
+    "w": "dahdapatdiakhiri",
+    "g": "没有人扇风点火，他们的争端早可以结束",
+    "p": 1098,
+    "lvl": 2
+  },
+  "dahdapathidup": {
+    "w": "dahdapathidup",
+    "g": "比其过去，他现在生活宽裕了心胸开阔",
+    "p": 598,
+    "lvl": 2
+  },
+  "dahdiluruskan": {
+    "w": "dahdiluruskan",
+    "g": "弯了的钢丝不容易把它弄直",
+    "p": 621,
+    "lvl": 2,
+    "ex": "bajabatangan ini tak dahdiluruskan olehnya",
+    "exc": "他无法弄弯这钢条"
+  },
+  "dahdimasyarakatkan": {
+    "w": "dahdimasyarakatkan",
+    "g": "那个犯人被释放后又重新犯罪了",
+    "p": 413,
+    "lvl": 2
+  },
+  "dahlanjut": {
+    "w": "dahlanjut",
+    "g": "虽然年纪大了，他行动还很麻利",
+    "p": 205,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "dahmenjadi": {
+    "w": "dahmenjadi",
+    "g": "他在那个城市里已成了二流子",
+    "p": 929,
+    "lvl": 2
+  },
+  "dahnaikdua": {
+    "w": "dahnaikdua",
+    "g": "十年中他的工资升了两级",
+    "p": 1028,
+    "lvl": 2,
+    "ex": "dahnaikdua dlsepuluh tahunini",
+    "exc": "十年中他的工资升了"
+  },
+  "dahnya": {
+    "w": "dahnya",
+    "g": "如果他的朋友做了错事，他碍着面子不便说",
+    "p": 330,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "dahtempat": {
+    "w": "dahtempat",
+    "g": "最后他打消了搬迁的念头",
+    "p": 1148,
+    "lvl": 2,
+    "ex": "berusaha,tak dahtempat gagal juga",
+    "exc": "无论如何努力"
+  },
+  "dalannya": {
+    "w": "dalannya",
+    "g": "他那常胜鸡这次彻底斗输了",
+    "p": 486,
+    "lvl": 2,
+    "pos": "名",
+    "ex": "dalannya betul sekaliini",
+    "exc": "他那常胜鸡这次彻底斗输了"
+  },
+  "dangjauh": {
+    "w": "dangjauh",
+    "g": "他突然站住了，眼睛凝视远方",
+    "p": 252,
+    "lvl": 2
+  },
+  "dani": {
+    "w": "dani",
+    "g": "那条坏了的马路正在加以翻修",
+    "p": 226,
+    "lvl": 1,
+    "ex": "dani isi majalah",
+    "exc": "完善杂志"
+  },
+  "daniapunmasuktidur": {
+    "w": "daniapunmasuktidur",
+    "g": "写完后，他就熄灯睡觉去了",
+    "p": 657,
+    "lvl": 2
+  },
+  "danmulai": {
+    "w": "danmulai",
+    "g": "那个国家度过了困难的时期开始向前迈进",
+    "p": 594,
+    "lvl": 2
+  },
+  "danorangtuanya": {
+    "w": "danorangtuanya",
+    "g": "脑子一闪他想起了老师和家长的教诲",
+    "p": 634,
+    "lvl": 2,
+    "ex": "meteor ituhanya tampak danorangtuanya",
+    "exc": "流星只一闪而过"
+  },
+  "dapatdiceraikan": {
+    "w": "dapatdiceraikan",
+    "g": "这个句子还可以再分解",
+    "p": 204,
+    "lvl": 2
+  },
+  "dapatkitaterima": {
+    "w": "dapatkitaterima",
+    "g": "一般地说那项建议我们可以接受",
+    "p": 1141,
+    "lvl": 2
+  },
+  "dapula": {
+    "w": "dapula",
+    "g": "我更倒霉，丢了东西又遭罚款",
+    "p": 197,
+    "lvl": 2
+  },
+  "daraterlalupanas": {
+    "w": "daraterlalupanas",
+    "g": "因天气太热，他冒了汗",
+    "p": 1075,
+    "lvl": 2,
+    "ex": "wabahkolerasudah tidak daraterlalupanas lagi didaerahitu",
+    "exc": "霍乱已在那"
+  },
+  "dasarkankenyataan": {
+    "w": "dasarkankenyataan",
+    "g": "那只不过是猜想，没有事实根据",
+    "p": 979,
+    "lvl": 2
+  },
+  "datangtergopoh-gopoh": {
+    "w": "datangtergopoh-gopoh",
+    "g": "看到他匆匆忙忙而来我吃了一惊",
+    "p": 969,
+    "lvl": 2
+  },
+  "delakami": {
+    "w": "delakami",
+    "g": "那炸弹的巨大响声把我们的窗玻璃震碎了",
+    "p": 307,
+    "lvl": 2
+  },
+  "demikianitu": {
+    "w": "demikianitu",
+    "g": "加迪听了巴赫迪雅尔那么说之后变得哑口无言",
+    "p": 476,
+    "lvl": 2,
+    "ex": "tak demikianitu marahnya",
+    "exc": "非常生"
+  },
+  "demikolom": {
+    "w": "demikolom",
+    "g": "我把报上的消息一栏一栏地浏览了一遍",
+    "p": 1055,
+    "lvl": 2
+  },
+  "depankamera": {
+    "w": "depankamera",
+    "g": "他正在照相机前摆姿势",
+    "p": 305,
+    "lvl": 2,
+    "ex": "depankamera menghadapi banjir yg dahsyat",
+    "exc": "那村子的居民对付不了严"
+  },
+  "dibanggakan": {
+    "w": "dibanggakan",
+    "g": "他没有什么值得骄傲的特殊才能",
+    "p": 643,
+    "lvl": 1,
+    "pos": "动"
+  },
+  "dibanjir": {
+    "w": "dibanjir",
+    "g": "如果水位只上涨到这个高度，一般不会发生水灾",
+    "p": 417,
+    "lvl": 2,
+    "ex": "kekuasaan yg tiada  dibanjir nya",
+    "pos": "动",
+    "exc": "无限的权力"
+  },
+  "dibawaair": {
+    "w": "dibawaair",
+    "g": "那些粗大的树也被水冲走了",
+    "p": 354,
+    "lvl": 2
+  },
+  "dibekuk": {
+    "w": "dibekuk",
+    "g": "发现那个人正在行窃，于是把他抓起来［罕］收人，收",
+    "p": 228,
+    "lvl": 2
+  },
+  "dibeliitu": {
+    "w": "dibeliitu",
+    "g": "这件新买的衣服，洗了以后就收缩",
+    "p": 516,
+    "lvl": 2
+  },
+  "dicelana": {
+    "w": "dicelana",
+    "g": "那孩子不住最后拉裤子了拟重物落地声",
+    "p": 160,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "dicurigainyaitu": {
+    "w": "dicurigainyaitu",
+    "g": "警察正在跟踪他所怀疑的那个人",
+    "p": 1034,
+    "lvl": 2
+  },
+  "didikananak-anak": {
+    "w": "didikananak-anak",
+    "g": "他们讨论了教育问题，特别是儿童教育间题",
+    "p": 531,
+    "lvl": 2
+  },
+  "didllaci": {
+    "w": "didllaci",
+    "g": "我在抽屉里找到了我的眼镜",
+    "p": 1062,
+    "lvl": 2
+  },
+  "diempapdngbatubeasr": {
+    "w": "diempapdngbatubeasr",
+    "g": "那条蛇被人用大石头砸死了",
+    "p": 272,
+    "lvl": 2
+  },
+  "digigitnyamuk": {
+    "w": "digigitnyamuk",
+    "g": "他的手脚被蚊子叮起了疙瘩儿",
+    "p": 149,
+    "lvl": 2
+  },
+  "digosokdngobatini": {
+    "w": "digosokdngobatini",
+    "g": "搽上这个药后，他的脚反而肿起来了",
+    "p": 127,
+    "lvl": 2
+  },
+  "dijinakkan": {
+    "w": "dijinakkan",
+    "g": "那匹野马终于被驯服了",
+    "p": 437,
+    "lvl": 2,
+    "ex": "pukul 12 tengah malam api sudah dapat dijinakkan",
+    "pos": "动",
+    "exc": "半夜十"
+  },
+  "dikomidikanorang": {
+    "w": "dikomidikanorang",
+    "g": "他才恍然大悟，原来他被人作弄了",
+    "p": 546,
+    "lvl": 2
+  },
+  "dileka": {
+    "w": "dileka",
+    "g": "被迷住（或被吸引）而忘了其他",
+    "p": 612,
+    "lvl": 2
+  },
+  "dimuntahkannyasemua": {
+    "w": "dimuntahkannyasemua",
+    "g": "他把刚才吃的都吐出来了",
+    "p": 709,
+    "lvl": 2
+  },
+  "dinaikkanpangkatnya": {
+    "w": "dinaikkanpangkatnya",
+    "g": "有消息说他将要被提升",
+    "p": 1148,
+    "lvl": 2
+  },
+  "diokan": {
+    "w": "diokan",
+    "g": "那出话剧已通过电台广播了",
+    "p": 825,
+    "lvl": 2
+  },
+  "dipejudian": {
+    "w": "dipejudian",
+    "g": "他在赌场上倾家荡产了",
+    "p": 885,
+    "lvl": 2
+  },
+  "diperamterlalulama": {
+    "w": "diperamterlalulama",
+    "g": "由于捂得太久，那香蕉已经过熟了",
+    "p": 653,
+    "lvl": 2
+  },
+  "diperdebatkanlagi": {
+    "w": "diperdebatkanlagi",
+    "g": "表决吧，对那个问题别再进行辩论了",
+    "p": 954,
+    "lvl": 2
+  },
+  "diperlabu": {
+    "w": "diperlabu",
+    "g": "我都这把年纪了，还来哄我",
+    "p": 579,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "dipersoalkanlagi": {
+    "w": "dipersoalkanlagi",
+    "g": "那老问题不需要再讨论了，应用题",
+    "p": 974,
+    "lvl": 2
+  },
+  "dipesanberkali-kali": {
+    "w": "dipesanberkali-kali",
+    "g": "尽管再三地叮瞩，他还是忘了",
+    "p": 785,
+    "lvl": 2
+  },
+  "dirajukinya": {
+    "w": "dirajukinya",
+    "g": "劝劝她吧，免得她埋怨你",
+    "p": 828,
+    "lvl": 2
+  },
+  "dirangkumdlnotulen": {
+    "w": "dirangkumdlnotulen",
+    "g": "那次会唔的要点已记录下来了",
+    "p": 986,
+    "lvl": 2,
+    "ex": "air adalah dirangkumdlnotulen ygcair",
+    "exc": "水是液体状物质"
+  },
+  "diri-sptini": {
+    "w": "diri-sptini",
+    "g": "你这样折磨自已没有好处净利润净利",
+    "p": 579,
+    "lvl": 2,
+    "ex": "kita perhitungkan dulu diri-sptini ruginya",
+    "exc": "这东西出手前，我们要"
+  },
+  "diserahkankpdsaya": {
+    "w": "diserahkankpdsaya",
+    "g": "那新闻采访报导的任务交给我了",
+    "p": 636,
+    "lvl": 2
+  },
+  "disifisiknya": {
+    "w": "disifisiknya",
+    "g": "打了三局后，他体力下降",
+    "p": 1128,
+    "lvl": 2
+  },
+  "diskriminasirasial": {
+    "w": "diskriminasirasial",
+    "g": "他成了种族歧视政策的受害者",
+    "p": 555,
+    "lvl": 2,
+    "ex": "kali ini banyakmeminta diskriminasirasial manusia",
+    "exc": "这次飞机失事使很多"
+  },
+  "disolberkali-kali": {
+    "w": "disolberkali-kali",
+    "g": "他的鞋底换过多次了[乐]长音阶的第音",
+    "p": 975,
+    "lvl": 2
+  },
+  "ditanganipolisi": {
+    "w": "ditanganipolisi",
+    "g": "警察正在调查那起投毒案件",
+    "p": 824,
+    "lvl": 2
+  },
+  "ditebangi": {
+    "w": "ditebangi",
+    "g": "除了草，而且把树叶茂盛的树砍掉之后，他的庭院显得亮",
+    "p": 1073,
+    "lvl": 2,
+    "ex": "ditebangi  sekali ia tidak tahu-menahu akan hal ini",
+    "exc": "很明"
+  },
+  "ditemukanjuga": {
+    "w": "ditemukanjuga",
+    "g": "最后那强盗的隐藏处终于被发现了",
+    "p": 927,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "ditipuorang": {
+    "w": "ditipuorang",
+    "g": "他感到受骗因而控告了这件事",
+    "p": 781,
+    "lvl": 2,
+    "ex": "orangitu suka ditipuorang urusankecil-kecil",
+    "exc": "那个人喜欢计较小"
+  },
+  "ditunasi": {
+    "w": "ditunasi",
+    "g": "是给那棵树剪枝的时候了",
+    "p": 1122,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "diuar-uarkannyaitu": {
+    "w": "diuar-uarkannyaitu",
+    "g": "他大肆宣场的理论早已听腻了",
+    "p": 1133,
+    "lvl": 2
+  },
+  "dngbantuantuan": {
+    "w": "dngbantuantuan",
+    "g": "我们的礼物不能同先生对我们的帮助相比",
+    "p": 356,
+    "lvl": 2
+  },
+  "dngbarang-baranglain": {
+    "w": "dngbarang-baranglain",
+    "g": "那些书应当单独包装，不要和别的东西混在一起",
+    "p": 933,
+    "lvl": 2
+  },
+  "dngpenumpang": {
+    "w": "dngpenumpang",
+    "g": "那辆公共汽车挤满了乘客",
+    "p": 775,
+    "lvl": 2,
+    "ex": "dia percaya dngpenumpang  kepadaku",
+    "exc": "他完全相信我"
+  },
+  "dngsikunya": {
+    "w": "dngsikunya",
+    "g": "他用胳膊肘捅了一下我的肚子",
+    "p": 966,
+    "lvl": 2
+  },
+  "dompetmuitu": {
+    "w": "dompetmuitu",
+    "g": "你的钱包可能丢在路上了",
+    "p": 422,
+    "lvl": 2,
+    "ex": "langkahnya tak sama  dompetmuitu  nya dng bunyi gendang",
+    "exc": "他的步子"
+  },
+  "dptditoleransi": {
+    "w": "dptditoleransi",
+    "g": "这种玩忽职守不能容忍，容忍",
+    "p": 1101,
+    "lvl": 2
+  },
+  "drpedagangitu": {
+    "w": "drpedagangitu",
+    "g": "那个骗子向那位商人诈骗了好几百万盾钱",
+    "p": 454,
+    "lvl": 2
+  },
+  "drteman-temannya": {
+    "w": "drteman-temannya",
+    "g": "由于朋友们的帮助，他获得了成功",
+    "p": 135,
+    "lvl": 2
+  },
+  "duapartaibaru": {
+    "w": "duapartaibaru",
+    "g": "那个政党已经分裂成两个新党了",
+    "p": 766,
+    "lvl": 2
+  },
+  "duapuluhcereksehari": {
+    "w": "duapuluhcereksehari",
+    "g": "那些手工业者每天可以生产二十把水壶",
+    "p": 1055,
+    "lvl": 2
+  },
+  "eksperimenkami": {
+    "w": "eksperimenkami",
+    "g": "专家们正在评估我们试验的成果估价的，评价的",
+    "p": 281,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "entahkemana": {
+    "w": "entahkemana",
+    "g": "起初他住在这里，后来不知搬到何处去了",
+    "p": 503,
+    "lvl": 2
+  },
+  "filman": {
+    "w": "filman",
+    "g": "他在电影界已经是老资格了",
+    "p": 479,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "gaduhkanlagi": {
+    "w": "gaduhkanlagi",
+    "g": "在这里不必再为衣食发愁了",
+    "p": 290,
+    "lvl": 2
+  },
+  "gaimana": {
+    "w": "gaimana",
+    "g": "我们这儿同意了，不知对方如何到处各处",
+    "p": 967,
+    "lvl": 2,
+    "ex": "ke sana gaimana",
+    "exc": "到处"
+  },
+  "galangdngbalok": {
+    "w": "galangdngbalok",
+    "g": "那只木船已用木头垫好了",
+    "p": 294,
+    "lvl": 2,
+    "ex": "galangdngbalok persatuan dankesatuan bangsa",
+    "exc": "实现"
+  },
+  "galkanruangrapat": {
+    "w": "galkanruangrapat",
+    "g": "他们一齐站了起来，离开会场",
+    "p": 947,
+    "lvl": 2
+  },
+  "garabaru": {
+    "w": "garabaru",
+    "g": "从那时起世界地图上又出现了一个新的国家",
+    "p": 786,
+    "lvl": 2
+  },
+  "gaslagi": {
+    "w": "gaslagi",
+    "g": "我已说明了我的观点，现在我再重申一次",
+    "p": 1047,
+    "lvl": 2
+  },
+  "gaspemerintah": {
+    "w": "gaspemerintah",
+    "g": "那块有争议的蔗田被政府人员用拖拉机推平了",
+    "p": 1106,
+    "lvl": 2
+  },
+  "gedungperkantoran": {
+    "w": "gedungperkantoran",
+    "g": "他们正在制订办公楼的建设蓝图暗淡黑暗",
+    "p": 175,
+    "lvl": 2
+  },
+  "gempayghebatitu": {
+    "w": "gempayghebatitu",
+    "g": "那强烈的地震把一些坚固的楼房也震塌了",
+    "p": 870,
+    "lvl": 2,
+    "ex": "kerajaan itu gempayghebatitu pd abadke-6",
+    "exc": "那个王朝于六世纪覆灭"
+  },
+  "gemuknya": {
+    "w": "gemuknya",
+    "g": "那人太胖，脖子上起了环形皱折",
+    "p": 309,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "gerkan": {
+    "w": "gerkan",
+    "g": "你不要把他的话庸俗化",
+    "p": 1156,
+    "lvl": 2
+  },
+  "guasanya": {
+    "w": "guasanya",
+    "g": "由于统治者的腐败那王朝终于被起义者推翻了",
+    "p": 600,
+    "lvl": 2
+  },
+  "gubuknya": {
+    "w": "gubuknya",
+    "g": "那棵大树倒下，压了他的茅屋",
+    "p": 1091,
+    "lvl": 2,
+    "ex": "bencanabanjir sedang gubuknya daerahitu",
+    "pos": "名",
+    "exc": "那个地区正在遭"
+  },
+  "haannyahampirbankrut": {
+    "w": "haannyahampirbankrut",
+    "g": "由于销售额一直下降他的企业快倒闭了",
+    "p": 735,
+    "lvl": 2
+  },
+  "halangi": {
+    "w": "halangi",
+    "g": "那柱子挡住了我们的视线",
+    "p": 629,
+    "lvl": 1,
+    "ex": "halangi yg picik",
+    "exc": "目光"
+  },
+  "harbi": {
+    "w": "harbi",
+    "g": "可以(向他)开战的可以攻击的",
+    "p": 355,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "hatanitu": {
+    "w": "hatanitu",
+    "g": "警察正在寻找那次犯罪活动的痕迹",
+    "p": 971,
+    "lvl": 2
+  },
+  "hatanku": {
+    "w": "hatanku",
+    "g": "我看东西突然感到模糊不清了",
+    "p": 73,
+    "lvl": 2
+  },
+  "hatinyapdgadisitu": {
+    "w": "hatinyapdgadisitu",
+    "g": "他早就倾心于那个姑娘了",
+    "p": 613,
+    "lvl": 2
+  },
+  "hatkesegala": {
+    "w": "hatkesegala",
+    "g": "他向四面八方看了一遍",
+    "p": 774,
+    "lvl": 2
+  },
+  "hendakkami": {
+    "w": "hendakkami",
+    "g": "父亲同意了我们的想法",
+    "p": 448,
+    "lvl": 2
+  },
+  "hidupankeluargatelah": {
+    "w": "hidupankeluargatelah",
+    "g": "我的收人够我一家的生活用了",
+    "p": 217,
+    "lvl": 2
+  },
+  "hidupdlhatikita": {
+    "w": "hidupdlhatikita",
+    "g": "他虽然牺牲了，但他的精神仍然活在我们的心中",
+    "p": 438,
+    "lvl": 2,
+    "ex": "orangygkuat hidupdlhatikita nya",
+    "exc": "意志坚强的人"
+  },
+  "hilanglah": {
+    "w": "hilanglah",
+    "g": "休息片刻并且喝了咖啡以后，我就不再瞌睡了",
+    "p": 466,
+    "lvl": 2
+  },
+  "hinggakeratkukumu": {
+    "w": "hinggakeratkukumu",
+    "g": "你不够小心把指甲剪出血来了银币声音不清脆",
+    "p": 124,
+    "lvl": 2
+  },
+  "hitunganku": {
+    "w": "hitunganku",
+    "g": "老师给我的算术打了四分",
+    "p": 145,
+    "lvl": 2
+  },
+  "hun-tahunitu": {
+    "w": "hun-tahunitu",
+    "g": "他们多年来的梦想终于成了现实",
+    "p": 1062,
+    "lvl": 2,
+    "ex": "pernah aku hun-tahunitu dngkasus serumit ini",
+    "exc": "我从未遇到过这么复"
+  },
+  "iamasihkecil": {
+    "w": "iamasihkecil",
+    "g": "我在万隆的时候，他还小",
+    "p": 1060,
+    "lvl": 2
+  },
+  "iamenikmati": {
+    "w": "iamenikmati",
+    "g": "现在他才尝到了生活的幸福",
+    "p": 932,
+    "lvl": 2,
+    "ex": "berenangmenjadi iamenikmati nya",
+    "exc": "游泳成了他的爱好"
+  },
+  "ibu-bapaknya": {
+    "w": "ibu-bapaknya",
+    "g": "听到那个孩子死去了父母，我心里怪可怜他的可怜，怜",
+    "p": 380,
+    "lvl": 1
+  },
+  "ibulagi": {
+    "w": "ibulagi",
+    "g": "我们这次来又让大妈忙坏了",
+    "p": 959,
+    "lvl": 2
+  },
+  "ijinkanpergi": {
+    "w": "ijinkanpergi",
+    "g": "如果有正当的理由，一定会批准你去",
+    "p": 877,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "ilya": {
+    "w": "ilya",
+    "g": "因为独立斗争立了功，他被授予游击队勋章",
+    "p": 149,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "inginmembelirumah": {
+    "w": "inginmembelirumah",
+    "g": "如果有钱，我要买住房",
+    "p": 457,
+    "lvl": 2,
+    "ex": "saya tidak menyangka, inginmembelirumah dia yg mencuri arlojiku",
+    "pos": "连",
+    "exc": "我没有"
+  },
+  "inidapatdijadikan": {
+    "w": "inidapatdijadikan",
+    "g": "这块石头可以用作柱子的依托",
+    "p": 1104,
+    "lvl": 2
+  },
+  "isterimu": {
+    "w": "isterimu",
+    "g": "不要另娶妻，使你妻子成为多妻中的一妻",
+    "p": 652,
+    "lvl": 2
+  },
+  "itil": {
+    "w": "itil",
+    "g": "阴核，阴蒂古[阿]产生的一种愿望，想了解或看到他",
+    "p": 405,
+    "lvl": 2
+  },
+  "itudibuang": {
+    "w": "itudibuang",
+    "g": "如果将剩下的菜肴扔掉、那太可惜了",
+    "p": 903,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "itudidirikanduabuah": {
+    "w": "itudidirikanduabuah",
+    "g": "在那块地附近搭了两个窝棚",
+    "p": 801,
+    "lvl": 2
+  },
+  "itudihentikan": {
+    "w": "itudihentikan",
+    "g": "那件工作才搞了一半便停下了",
+    "p": 412,
+    "lvl": 2
+  },
+  "itudisundutkeluar": {
+    "w": "itudisundutkeluar",
+    "g": "那重病人被拾了出去雅点（火），燃",
+    "p": 994,
+    "lvl": 2
+  },
+  "itujanganditundalagi": {
+    "w": "itujanganditundalagi",
+    "g": "催收那笔债的事不要再拖了",
+    "p": 1007,
+    "lvl": 2
+  },
+  "itujatuhterempas": {
+    "w": "itujatuhterempas",
+    "g": "那大箱子碎然一声摔了下来",
+    "p": 323,
+    "lvl": 2
+  },
+  "itumenjadiroboholeh": {
+    "w": "itumenjadiroboholeh",
+    "g": "由于水的浸润那堵墙倒塌了",
+    "p": 855,
+    "lvl": 2
+  },
+  "itusudah": {
+    "w": "itusudah",
+    "g": "幸好那些坏蛋已滚出这个地区了",
+    "p": 351,
+    "lvl": 2
+  },
+  "itutak": {
+    "w": "itutak",
+    "g": "因为知道得晚了，我们没能采访到那事件",
+    "p": 636,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "ituutkkuliahnya": {
+    "w": "ituutkkuliahnya",
+    "g": "他为讲课把那本书的内容概括了一下花",
+    "p": 899,
+    "lvl": 2
+  },
+  "jaanituutksaya": {
+    "w": "jaanituutksaya",
+    "g": "是舅舅给我谋了那个差事自荐",
+    "p": 588,
+    "lvl": 2
+  },
+  "jakanibu": {
+    "w": "jakanibu",
+    "g": "看到母亲宠爱她的妹妹，她嫉妒了",
+    "p": 401,
+    "lvl": 2
+  },
+  "jalannyajelek": {
+    "w": "jalannyajelek",
+    "g": "如果路不好走，由他驾驶着车",
+    "p": 768,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "jalanpdmalamhari": {
+    "w": "jalanpdmalamhari",
+    "g": "为了避开敌人他们夜行军",
+    "p": 370,
+    "lvl": 2,
+    "ex": "tirah ke Puncak utk jalanpdmalamhari kegerahan di kota",
+    "exc": "为了躲避城市的"
+  },
+  "jamnyapejahatitu": {
+    "w": "jamnyapejahatitu",
+    "g": "在他的长篇小说里描绘了那个列徒是何等残忍",
+    "p": 295,
+    "lvl": 2
+  },
+  "jangandiletakkan": {
+    "w": "jangandiletakkan",
+    "g": "不要把你的手表随便乱放",
+    "p": 926,
+    "lvl": 2
+  },
+  "janganditutup-tutupi": {
+    "w": "janganditutup-tutupi",
+    "g": "你就老老实实地说吧，不要遮遮掩掩",
+    "p": 442,
+    "lvl": 2
+  },
+  "jangankaujejalilagi": {
+    "w": "jangankaujejalilagi",
+    "g": "那孩子的嘴已满满的，别再塞他了",
+    "p": 426,
+    "lvl": 2
+  },
+  "jangpikirannya": {
+    "w": "jangpikirannya",
+    "g": "他挑拨不了有头脑的人",
+    "p": 1052,
+    "lvl": 2
+  },
+  "jantunghendak": {
+    "w": "jantunghendak",
+    "g": "他紧张得心都快要跳出来了",
+    "p": 639,
+    "lvl": 2
+  },
+  "jaringankulit": {
+    "w": "jaringankulit",
+    "g": "那个药可以恢复皮肤组织的反应能力",
+    "p": 841,
+    "lvl": 2
+  },
+  "jarlebihtekun": {
+    "w": "jarlebihtekun",
+    "g": "困难激励了他更加努力学习",
+    "p": 186,
+    "lvl": 2
+  },
+  "jarmenari": {
+    "w": "jarmenari",
+    "g": "我发现他正在学习舞蹈",
+    "p": 228,
+    "lvl": 2
+  },
+  "jashitam": {
+    "w": "jashitam",
+    "g": "今天晚上他穿了一套黑西服",
+    "p": 954,
+    "lvl": 2
+  },
+  "jatuhkedekatkakinya": {
+    "w": "jatuhkedekatkakinya",
+    "g": "他躬身把掉在脚边的钱包捡了起来",
+    "p": 815,
+    "lvl": 2
+  },
+  "jawabanimutidak": {
+    "w": "jawabanimutidak",
+    "g": "你的回答没有针对我的问题",
+    "p": 888,
+    "lvl": 2
+  },
+  "jicobakanpdpasien": {
+    "w": "jicobakanpdpasien",
+    "g": "那种药还没有在病人身上试用过",
+    "p": 1136,
+    "lvl": 2
+  },
+  "jilidkandipercetakan": {
+    "w": "jilidkandipercetakan",
+    "g": "那些杂志正在印刷厂装订",
+    "p": 437,
+    "lvl": 2
+  },
+  "jodohkandngkursiitu": {
+    "w": "jodohkandngkursiitu",
+    "g": "这张圆桌可以和那张椅子搭配起来",
+    "p": 439,
+    "lvl": 2
+  },
+  "juangnya": {
+    "w": "juangnya",
+    "g": "时间和艰难的生活不能削弱他的斗志",
+    "p": 648,
+    "lvl": 2,
+    "ex": "lakunya sendiri akhirnyg yg juangnya nama baiknya",
+    "pos": "名",
+    "exc": "最终是他的"
+  },
+  "juaradunia": {
+    "w": "juaradunia",
+    "g": "他轻轻地拍他朋友的肩膀并夸他击败了世界冠军[喻]拍胸",
+    "p": 1072,
+    "lvl": 2
+  },
+  "jugadngtemannyaitu": {
+    "w": "jugadngtemannyaitu",
+    "g": "即使这样，他还是和那位朋友和好了",
+    "p": 677,
+    "lvl": 2,
+    "ex": "jugadngtemannyaitu tak jugadngtemannyaitu diapergi",
+    "exc": "在去和不去的犹豫中他去了"
+  },
+  "jukulitini": {
+    "w": "jukulitini",
+    "g": "这件皮衣老晒太阳裂了许多缝",
+    "p": 766,
+    "lvl": 2,
+    "ex": "jukulitini krn selaludijemur",
+    "exc": "这件皮衣老晒太阳裂了许"
+  },
+  "jungranting": {
+    "w": "jungranting",
+    "g": "那风筝在树梢上挂住了",
+    "p": 895,
+    "lvl": 2,
+    "ex": "krn jungranting pdakar",
+    "exc": "钓钩钩住了树根，拉不出来"
+  },
+  "junya": {
+    "w": "junya",
+    "g": "他额头上的汗珠一滴滴地往下掉，弄湿了他的上衣",
+    "p": 178,
+    "lvl": 2
+  },
+  "kabaritusedang": {
+    "w": "kabaritusedang",
+    "g": "那两家报纸正在展开笔战",
+    "p": 184,
+    "lvl": 2
+  },
+  "kabul": {
+    "w": "kabul",
+    "g": "他的愿望实现了文化倾向",
+    "p": 359,
+    "lvl": 2
+  },
+  "kalanganburuh": {
+    "w": "kalanganburuh",
+    "g": "他的那番话引起了工人们的不安",
+    "p": 1118,
+    "lvl": 2
+  },
+  "kalanganpemuda": {
+    "w": "kalanganpemuda",
+    "g": "他的演说在青年中引起了强烈的反响",
+    "p": 841,
+    "lvl": 2,
+    "ex": "tidak memberikan  kalanganpemuda  apa-apa ketika ditegur",
+    "exc": "当被责间时"
+  },
+  "kamidl": {
+    "w": "kamidl",
+    "g": "他来时正碰上我们处于囊空如洗的时候",
+    "p": 517,
+    "lvl": 2
+  },
+  "kamilahyg": {
+    "w": "kamilahyg",
+    "g": "最终还是我们替他还清了债务",
+    "p": 623,
+    "lvl": 2
+  },
+  "kampunghalamannya": {
+    "w": "kampunghalamannya",
+    "g": "他为了返回家乡不得不走好几里路",
+    "p": 107,
+    "lvl": 2
+  },
+  "kampunglahaku": {
+    "w": "kampunglahaku",
+    "g": "如果我可以提出要求的话，就把我埋在老家吧",
+    "p": 564,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "kanitor": {
+    "w": "kanitor",
+    "g": "我把钥匙忘在办公桌上了",
+    "p": 649,
+    "lvl": 2
+  },
+  "kasihanorang": {
+    "w": "kasihanorang",
+    "g": "你不要靠别人的怜过日子",
+    "p": 892,
+    "lvl": 2
+  },
+  "kataannya": {
+    "w": "kataannya",
+    "g": "他说的话，人们都不再相信了",
+    "p": 778,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "kaubangkitlagi": {
+    "w": "kaubangkitlagi",
+    "g": "那问题已经了结，你不必旧事重提了",
+    "p": 672,
+    "lvl": 2
+  },
+  "kaukira": {
+    "w": "kaukira",
+    "g": "你不要认为打败他们是",
+    "p": 710,
+    "lvl": 2
+  },
+  "kawatlistrik": {
+    "w": "kawatlistrik",
+    "g": "他的风筝挂在电线上了",
+    "p": 895,
+    "lvl": 2
+  },
+  "kayuygsudah": {
+    "w": "kayuygsudah",
+    "g": "他正在把劈好的木柴堆起来",
+    "p": 117,
+    "lvl": 2
+  },
+  "keduapengeluaranitu": {
+    "w": "keduapengeluaranitu",
+    "g": "你把那两项开支加在一起吧",
+    "p": 444,
+    "lvl": 2
+  },
+  "kehidupankaumnelayan": {
+    "w": "kehidupankaumnelayan",
+    "g": "这部小说描写了渔民的生活",
+    "p": 295,
+    "lvl": 2
+  },
+  "keledaisekecilitu": {
+    "w": "keledaisekecilitu",
+    "g": "这个驮子给那么小的驴子去驮是太重了",
+    "p": 111,
+    "lvl": 2
+  },
+  "kelihatandr": {
+    "w": "kelihatandr",
+    "g": "从远处就可以看到那座山",
+    "p": 423,
+    "lvl": 2
+  },
+  "kemarahandlhatinya": {
+    "w": "kemarahandlhatinya",
+    "g": "从他的眼神里可以看出他内心的愤怒",
+    "p": 857,
+    "lvl": 2,
+    "ex": "mpak  kemarahandlhatinya - kemarahandlhatinya  nya bhw dia akan menolak",
+    "exc": "已有"
+  },
+  "kematiansuaminya": {
+    "w": "kematiansuaminya",
+    "g": "听到丈夫去世的消息她都瘫了",
+    "p": 626,
+    "lvl": 2
+  },
+  "kenaduri": {
+    "w": "kenaduri",
+    "g": "他的手被刺划出了道道伤痕",
+    "p": 303,
+    "lvl": 2
+  },
+  "kenalumpur": {
+    "w": "kenalumpur",
+    "g": "泥浆把他的白衣服溅出了一条一条的斑纹",
+    "p": 129,
+    "lvl": 2
+  },
+  "kencingmanis": {
+    "w": "kencingmanis",
+    "g": "因为得了糖尿病他禁吃糖",
+    "p": 755,
+    "lvl": 2,
+    "ex": "sembuh,namunia masihdl kencingmanis",
+    "pos": "连",
+    "exc": "他的病有所好转，但仍禁吃"
+  },
+  "kepalanyakenapukul": {
+    "w": "kepalanyakenapukul",
+    "g": "因为头挨了一拳，他的眼晴冒金星目眩眼花",
+    "p": 570,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "keringananhukuman": {
+    "w": "keringananhukuman",
+    "g": "老实地承认吧，这样可以从轻处罚",
+    "p": 1081,
+    "lvl": 2
+  },
+  "kerjaanitudng": {
+    "w": "kerjaanitudng",
+    "g": "他千辛万苦地完成了那件工作",
+    "p": 999,
+    "lvl": 2
+  },
+  "kerjaannya": {
+    "w": "kerjaannya",
+    "g": "他在工作中表现了高度的认真负责精神",
+    "p": 948,
+    "lvl": 2
+  },
+  "kerjakerasutkmencari": {
+    "w": "kerjakerasutkmencari",
+    "g": "为了给孩子添肚子他努力工作",
+    "p": 912,
+    "lvl": 2
+  },
+  "kesabarannya": {
+    "w": "kesabarannya",
+    "g": "看起来他已开始沉不住气了",
+    "p": 345,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "kiri-kanannya": {
+    "w": "kiri-kanannya",
+    "g": "以前那条路很宽，现在因为两边种了两排树而变窄了",
+    "p": 929,
+    "lvl": 1,
+    "ex": "yg berturut-turut itu telah  kiri-kanannya penghidupan rakyat",
+    "exc": "连续不"
+  },
+  "kongannyasakit": {
+    "w": "kongannyasakit",
+    "g": "他喉咙痛，声音都哑了",
+    "p": 943,
+    "lvl": 2,
+    "ex": "ia kongannyasakit krnmakan esbatu",
+    "exc": "他因为吃冰块而气不顺"
+  },
+  "konsorsium": {
+    "w": "konsorsium",
+    "g": "破了产的那家企业被一个财团收购",
+    "p": 159,
+    "lvl": 2
+  },
+  "koperitu": {
+    "w": "koperitu",
+    "g": "他把塞人那只皮箱内的东西全部拿出来了",
+    "p": 426,
+    "lvl": 2
+  },
+  "kpdanaknya": {
+    "w": "kpdanaknya",
+    "g": "他那懦弱的性格传给了他儿子",
+    "p": 631,
+    "lvl": 2
+  },
+  "kpdorangtuanya": {
+    "w": "kpdorangtuanya",
+    "g": "他已有好几个月没有给父母写信了",
+    "p": 169,
+    "lvl": 2,
+    "ex": "kpdorangtuanya ampun nakalnya anakini",
+    "exc": "这孩子淘气得要命"
+  },
+  "kpdsaya": {
+    "w": "kpdsaya",
+    "g": "到了家乡后，别忘了给我带口信",
+    "p": 474,
+    "lvl": 2
+  },
+  "kpdsiapapun": {
+    "w": "kpdsiapapun",
+    "g": "他被警告不要把这事告诉任何人",
+    "p": 629,
+    "lvl": 2
+  },
+  "krnkekurangtelitian": {
+    "w": "krnkekurangtelitian",
+    "g": "由于疏忽，把那正确的答案当作错的了",
+    "p": 882,
+    "lvl": 2
+  },
+  "kubanganitu": {
+    "w": "kubanganitu",
+    "g": "他一出溜，滑到泥塘里去了",
+    "p": 314,
+    "lvl": 2
+  },
+  "kuhantam": {
+    "w": "kuhantam",
+    "g": "我已经盘算好揍他的鼻子",
+    "p": 24,
+    "lvl": 2
+  },
+  "kuhnya": {
+    "w": "kuhnya",
+    "g": "他仗着自已是富家子弟，傲慢极了",
+    "p": 939,
+    "lvl": 2
+  },
+  "kuingatlagi": {
+    "w": "kuingatlagi",
+    "g": "他们的名字我不能一一记住",
+    "p": 901,
+    "lvl": 2,
+    "ex": "kuingatlagi demi kuingatlagi",
+    "exc": "他们的名字我不能一一记住"
+  },
+  "kun": {
+    "w": "kun",
+    "g": "阿，[宗]你有吧，他即有真主创造万物时说的",
+    "p": 570,
+    "lvl": 1,
+    "pos": "形"
+  },
+  "kuncinyahilang": {
+    "w": "kuncinyahilang",
+    "g": "钥匙丢了，他们不得不把那柜子撬开",
+    "p": 157,
+    "lvl": 2,
+    "ex": "kuncinyahilang kejahatan gerombolanbandit",
+    "exc": "揭露匪帮的罪"
+  },
+  "kuygtiba-tiba": {
+    "w": "kuygtiba-tiba",
+    "g": "一见我突然出现在眼前，奶奶愣住了",
+    "p": 708,
+    "lvl": 2
+  },
+  "ladanglagi": {
+    "w": "ladanglagi",
+    "g": "那位农民已没有耕地了",
+    "p": 902,
+    "lvl": 2
+  },
+  "ladinya": {
+    "w": "ladinya",
+    "g": "不错，他没有直接介人那罪恶活动，但他至少知道谁是罪魁祸首",
+    "p": 124,
+    "lvl": 2,
+    "ex": "jauh ladinya sekolahnya",
+    "pos": "名",
+    "exc": "他的学校"
+  },
+  "lagiolehrakyatnya": {
+    "w": "lagiolehrakyatnya",
+    "g": "老百姓再也忍受不了那暴君的暴虐行为",
+    "p": 52,
+    "lvl": 2
+  },
+  "lagisesudahdibekuk": {
+    "w": "lagisesudahdibekuk",
+    "g": "那个歹徒被揪住后，再也动弹不了了",
+    "p": 576,
+    "lvl": 2
+  },
+  "lagupopuleritu": {
+    "w": "lagupopuleritu",
+    "g": "马上就要重播那首流行歌曲了",
+    "p": 569,
+    "lvl": 2,
+    "ex": "jeritan itu sering lagupopuleritu di telingaku",
+    "exc": "那惨叫声经常在我耳"
+  },
+  "lahkamiberjumpalagi": {
+    "w": "lahkamiberjumpalagi",
+    "g": "隔了六年以后我们才又见了面",
+    "p": 917,
+    "lvl": 2
+  },
+  "lailahia": {
+    "w": "lailahia",
+    "g": "他毕业之后，就开始独立生活了",
+    "p": 252,
+    "lvl": 2
+  },
+  "lakangrumah": {
+    "w": "lakangrumah",
+    "g": "他父亲正在房后砌井口",
+    "p": 384,
+    "lvl": 2
+  },
+  "lakuananaknya": {
+    "w": "lakuananaknya",
+    "g": "看了他孩子的行为，他十分生气",
+    "p": 428,
+    "lvl": 2
+  },
+  "lalurendah": {
+    "w": "lalurendah",
+    "g": "你对这件古董的估价过低了",
+    "p": 356,
+    "lvl": 2
+  },
+  "lamatidak": {
+    "w": "lamatidak",
+    "g": "这辆汽车好久没有用了",
+    "p": 746,
+    "lvl": 2
+  },
+  "lamatkanhartaitu": {
+    "w": "lamatkanhartaitu",
+    "g": "已想不出办法去挽救那笔财产了",
+    "p": 29,
+    "lvl": 2,
+    "ex": "dia sudah tahu lamatkanhartaitu hal itu",
+    "exc": "他已经知道那桩事"
+  },
+  "lampui": {
+    "w": "lampui",
+    "g": "那条原来很暗的路现已装上路灯了",
+    "p": 590,
+    "lvl": 2
+  },
+  "lanair": {
+    "w": "lanair",
+    "g": "他们的房子给水淹没了",
+    "p": 1052,
+    "lvl": 2
+  },
+  "langsungdiluahkan": {
+    "w": "langsungdiluahkan",
+    "g": "刚吞下去的食物立即被他吐了出来[农]单位时间内通过",
+    "p": 642,
+    "lvl": 2
+  },
+  "larutmalam": {
+    "w": "larutmalam",
+    "g": "我的好宝贝，睡觉吧，天已很晚",
+    "p": 153,
+    "lvl": 2
+  },
+  "lasankitakalahdi": {
+    "w": "lasankitakalahdi",
+    "g": "我们的足球队在自家的场地(或在主场)输球了",
+    "p": 463,
+    "lvl": 2
+  },
+  "leluhurnya": {
+    "w": "leluhurnya",
+    "g": "他把祖传家业全部拿去了",
+    "p": 169,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "lemaribesi": {
+    "w": "lemaribesi",
+    "g": "那个小偷把铁柜里的东西全偷光了",
+    "p": 628,
+    "lvl": 2
+  },
+  "lihatan": {
+    "w": "lihatan",
+    "g": "为了不被人发觉，他毛着腰悄悄地进来",
+    "p": 683,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "loncatbangun": {
+    "w": "loncatbangun",
+    "g": "仿佛触了电似的，他地跳了起来",
+    "p": 934,
+    "lvl": 2
+  },
+  "longkarpolisi": {
+    "w": "longkarpolisi",
+    "g": "警察翻箱倒柜搜查了他的家",
+    "p": 921,
+    "lvl": 2
+  },
+  "luarkota": {
+    "w": "luarkota",
+    "g": "他拿到了外出旅差费出口报单",
+    "p": 237,
+    "lvl": 2
+  },
+  "luk-muluk": {
+    "w": "luk-muluk",
+    "g": "对那些哗众取宠的许诺人们早已听够了",
+    "p": 433,
+    "lvl": 2
+  },
+  "lukanitu": {
+    "w": "lukanitu",
+    "g": "哎呀，脏极了，别去碰那长满霉菌的食物",
+    "p": 436,
+    "lvl": 2
+  },
+  "lumdapatjuga": {
+    "w": "lumdapatjuga",
+    "g": "我已经到各处找过，但仍没有找到到这里来",
+    "p": 967,
+    "lvl": 2
+  },
+  "maafkepadanya": {
+    "w": "maafkepadanya",
+    "g": "如果是你错了，就应该向他道歉",
+    "p": 882,
+    "lvl": 2,
+    "ex": "maafkepadanya jalan a",
+    "pos": "连",
+    "exc": ")迷路"
+  },
+  "mabapakmu": {
+    "w": "mabapakmu",
+    "g": "那些传闻只是为了毁坏你父亲的名声",
+    "p": 405,
+    "lvl": 2,
+    "ex": "percaya akan  mabapakmu - mabapakmu negatif",
+    "exc": "不要相信消极的传闻"
+  },
+  "makanandimeja": {
+    "w": "makanandimeja",
+    "g": "他馋鬼似地把桌上所有的食物都吃光了［口］反复",
+    "p": 635,
+    "lvl": 2
+  },
+  "makanmanggamuda": {
+    "w": "makanmanggamuda",
+    "g": "那个孩子泻肚子，怨他生杞果吃得太多了",
+    "p": 301,
+    "lvl": 2
+  },
+  "maksudyglain": {
+    "w": "maksudyglain",
+    "g": "我为了真主而帮助他别无其他目的",
+    "p": 630,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "mamahkan": {
+    "w": "mamahkan",
+    "g": "他的牙床肿了，无法咀嚼了",
+    "p": 663,
+    "lvl": 2
+  },
+  "manabisapergiberobat": {
+    "w": "manabisapergiberobat",
+    "g": "我半分钱都没有，那能去治病",
+    "p": 814,
+    "lvl": 2
+  },
+  "mancing": {
+    "w": "mancing",
+    "g": "为了消磨时间他去钓鱼了散心解闷安慰",
+    "p": 618,
+    "lvl": 1
+  },
+  "manmu": {
+    "w": "manmu",
+    "g": "不要对你的朋友抱成见",
+    "p": 805,
+    "lvl": 2
+  },
+  "masalahygbelumjelas": {
+    "w": "masalahygbelumjelas",
+    "g": "算了，别去想那尚未弄清的问题",
+    "p": 291,
+    "lvl": 2
+  },
+  "masihbelummenerima": {
+    "w": "masihbelummenerima",
+    "g": "至今我们还没有拿到拖欠的工资[翼]坦白，直率，爽",
+    "p": 1159,
+    "lvl": 2
+  },
+  "masihdidl": {
+    "w": "masihdidl",
+    "g": "当你还在你母亲肚子里的时候，你父亲就离开家了",
+    "p": 827,
+    "lvl": 2
+  },
+  "masihkebagiankarcis": {
+    "w": "masihkebagiankarcis",
+    "g": "我们去排队吧，或许还能买到票",
+    "p": 1146,
+    "lvl": 2
+  },
+  "masihterus": {
+    "w": "masihterus",
+    "g": "如果干旱仍然持续下去，我们应向那地区人民提供援助",
+    "p": 596,
+    "lvl": 2,
+    "ex": "studinya terus masihterus hinggakini",
+    "pos": "连",
+    "exc": "他的学习研究一直继续到现"
+  },
+  "masihtinggi": {
+    "w": "masihtinggi",
+    "g": "从体力上来说他已精疲力尽了，但他的情绪仍很高",
+    "p": 421,
+    "lvl": 2
+  },
+  "matpakaianmuhariini": {
+    "w": "matpakaianmuhariini",
+    "g": "你今天的衣服华丽极了",
+    "p": 685,
+    "lvl": 2
+  },
+  "maudiam": {
+    "w": "maudiam",
+    "g": "他老是说个不停，没完没了",
+    "p": 484,
+    "lvl": 2
+  },
+  "mauitu": {
+    "w": "mauitu",
+    "g": "打完哈欠后，那只老虎闭上了嘴",
+    "p": 1032,
+    "lvl": 2
+  },
+  "melainkantengkarah": {
+    "w": "melainkantengkarah",
+    "g": "这已不是逗着玩了，而是争吵",
+    "p": 301,
+    "lvl": 2
+  },
+  "melamartak": {
+    "w": "melamartak",
+    "g": "所有来向那位少女求婚的没有一个是她",
+    "p": 505,
+    "lvl": 2
+  },
+  "memakannya": {
+    "w": "memakannya",
+    "g": "那块面包没人吃都发霉了",
+    "p": 600,
+    "lvl": 1,
+    "pos": "动"
+  },
+  "memasukidaerahmusuh": {
+    "w": "memasukidaerahmusuh",
+    "g": "他乔装商人潜人了敌占区",
+    "p": 875,
+    "lvl": 2
+  },
+  "membelahaknya": {
+    "w": "membelahaknya",
+    "g": "为了维护自己的权利，他向法庭告他表兄的状",
+    "p": 22,
+    "lvl": 2
+  },
+  "memberijuga": {
+    "w": "memberijuga",
+    "g": "即使你没有提出要求，他也会给你的",
+    "p": 457,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "membinapersatuan": {
+    "w": "membinapersatuan",
+    "g": "这个组织成了维护团结的-个机构",
+    "p": 898,
+    "lvl": 2
+  },
+  "memperolehberbagai": {
+    "w": "memperolehberbagai",
+    "g": "他们得到了政府提供的各种方便",
+    "p": 702,
+    "lvl": 2,
+    "ex": "memperolehberbagai dr pemerintah",
+    "exc": "他们得到了政府提"
+  },
+  "memperolehkemenangan": {
+    "w": "memperolehkemenangan",
+    "g": "我们的军队在前线取得了全面胜利",
+    "p": 1106,
+    "lvl": 2
+  },
+  "memperolehkeuntungan": {
+    "w": "memperolehkeuntungan",
+    "g": "他从股票买卖中赚了成倍成倍的",
+    "p": 635,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "menangtipis": {
+    "w": "menangtipis",
+    "g": "那位网球运动员以微弱的比分打败了对手",
+    "p": 456,
+    "lvl": 2,
+    "ex": "tak seorang pun dapat menangtipis kecantikannya",
+    "exc": "没有"
+  },
+  "mencapaikemerdekaan": {
+    "w": "mencapaikemerdekaan",
+    "g": "没有牺牲我们就不会取得独立",
+    "p": 555,
+    "lvl": 2
+  },
+  "mencebil": {
+    "w": "mencebil",
+    "g": "他用手指轻轻碰了碰他的朋友并搬嘴示意",
+    "p": 295,
+    "lvl": 2
+  },
+  "mendapatnilaidelapan": {
+    "w": "mendapatnilaidelapan",
+    "g": "他错了两道题，得了八分",
+    "p": 882,
+    "lvl": 2
+  },
+  "mendengarberitaitu": {
+    "w": "mendengarberitaitu",
+    "g": "当听到那个消息时，他显得慌了手脚",
+    "p": 339,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "menekenkontrak": {
+    "w": "menekenkontrak",
+    "g": "为了认真对待诺言，他愿签订合同",
+    "p": 994,
+    "lvl": 2
+  },
+  "mengambilhatinya": {
+    "w": "mengambilhatinya",
+    "g": "他对那姑娘甜言蜜语，只是为了取得她的好感",
+    "p": 668,
+    "lvl": 2
+  },
+  "mengebondiwarungitu": {
+    "w": "mengebondiwarungitu",
+    "g": "他在那个店里买东西向来是付现钱，没有赊过账",
+    "p": 552,
+    "lvl": 2
+  },
+  "mengecohmusuhdng": {
+    "w": "mengecohmusuhdng",
+    "g": "我们成功地麻痹了敌人并使他们上当",
+    "p": 586,
+    "lvl": 2,
+    "ex": "mudah sekali mengecohmusuhdng anakitu",
+    "exc": "这孩子很容易被哄住"
+  },
+  "menggantikerugian": {
+    "w": "menggantikerugian",
+    "g": "我把机器借给他，条件是坏了照赔",
+    "p": 419,
+    "lvl": 2,
+    "ex": "memberi hutang dng menggantikerugian  tiga bulan",
+    "exc": "给人贷款"
+  },
+  "meninggalkanibunya": {
+    "w": "meninggalkanibunya",
+    "g": "他劝说那孩子不要离开他母亲的解释",
+    "p": 784,
+    "lvl": 2
+  },
+  "menjadimilikku": {
+    "w": "menjadimilikku",
+    "g": "假如我富有，那座楼房也许已经是我的了",
+    "p": 457,
+    "lvl": 2
+  },
+  "menjulangtinggiitu": {
+    "w": "menjulangtinggiitu",
+    "g": "在远处可以看到那座高山",
+    "p": 1021,
+    "lvl": 2
+  },
+  "menolakpermintaannya": {
+    "w": "menolakpermintaannya",
+    "g": "大家都表示同意，没有人拒绝他的要求",
+    "p": 703,
+    "lvl": 2
+  },
+  "menungguabangdisini": {
+    "w": "menungguabangdisini",
+    "g": "我在这里等你很久了最小的弟弟(或妹妹)",
+    "p": 21,
+    "lvl": 2
+  },
+  "menurutkadi": {
+    "w": "menurutkadi",
+    "g": "宗教法官认为他的错误是确定了的",
+    "p": 874,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "menutupmulut": {
+    "w": "menutupmulut",
+    "g": "为了堵住他朋友的嘴，给一些甜头[植]异",
+    "p": 685,
+    "lvl": 2
+  },
+  "menyadari": {
+    "w": "menyadari",
+    "g": "他还没有认识到自已的污点",
+    "p": 197,
+    "lvl": 0,
+    "pos": "动"
+  },
+  "merantau": {
+    "w": "merantau",
+    "g": "他出国谋生前，把母亲的手吻了又吻",
+    "p": 486,
+    "lvl": 1,
+    "pos": "动"
+  },
+  "merasadingin": {
+    "w": "merasadingin",
+    "g": "他身上穿了夹层衣服，但还是感到冷",
+    "p": 599,
+    "lvl": 2
+  },
+  "mesinituirusaklagi": {
+    "w": "mesinituirusaklagi",
+    "g": "那台机器如再出故障可就麻烦了",
+    "p": 130,
+    "lvl": 2
+  },
+  "mintaanmereka": {
+    "w": "mintaanmereka",
+    "g": "父亲答应了他们的要求",
+    "p": 449,
+    "lvl": 2
+  },
+  "mintaannyatidak": {
+    "w": "mintaannyatidak",
+    "g": "如果要求得不到满足他就生气",
+    "p": 1129,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "mintaitusudah": {
+    "w": "mintaitusudah",
+    "g": "那乞写的衣服已经破烂不堪了",
+    "p": 708,
+    "lvl": 2
+  },
+  "mintanya": {
+    "w": "mintanya",
+    "g": "我已经把他所要的那笔钱汇去",
+    "p": 538,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "minumlahobatini": {
+    "w": "minumlahobatini",
+    "g": "把这药喝了吧，好早日康复",
+    "p": 996,
+    "lvl": 2
+  },
+  "mirata-rata": {
+    "w": "mirata-rata",
+    "g": "我们工厂工人的平均工资增加了百分之十",
+    "p": 1019,
+    "lvl": 2,
+    "ex": "hari mirata-rata lama mirata-rata gelap",
+    "exc": "天越来越黑了"
+  },
+  "miringitu": {
+    "w": "miringitu",
+    "g": "他用木头支撑已经倾斜的篱笆",
+    "p": 1125,
+    "lvl": 2
+  },
+  "mit": {
+    "w": "mit",
+    "g": "还不能操作那么复杂的工具",
+    "p": 1028,
+    "lvl": 1
+  },
+  "mitnyaluka": {
+    "w": "mitnyaluka",
+    "g": "他走路一瘤一的，因为脚跟受伤了",
+    "p": 437,
+    "lvl": 2
+  },
+  "mobilnyayghilang": {
+    "w": "mobilnyayghilang",
+    "g": "他因找丢了的汽车钥匙而烦躁",
+    "p": 717,
+    "lvl": 2
+  },
+  "mobilorang": {
+    "w": "mobilorang",
+    "g": "因为给人家的汽车擦了一下，我的汽车车门掉了一些漆",
+    "p": 946,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "motpolisisemalam": {
+    "w": "motpolisisemalam",
+    "g": "那小偷昨晚给警察抓走了",
+    "p": 213,
+    "lvl": 2
+  },
+  "muapermintaannya": {
+    "w": "muapermintaannya",
+    "g": "他的父亲答应了他的全部要求",
+    "p": 585,
+    "lvl": 2
+  },
+  "mukanorang": {
+    "w": "mukanorang",
+    "g": "他的演讲没完没了，叫人厌烦",
+    "p": 601,
+    "lvl": 2,
+    "ex": "bakaranhutan itutelah mukanorang kesekitar",
+    "exc": "森林大火已向周围蔓"
+  },
+  "mukanyamasihbelum": {
+    "w": "mukanyamasihbelum",
+    "g": "她虽然上了年纪，但面部还未起皱",
+    "p": 636,
+    "lvl": 2,
+    "ex": "pipinyayg dulu montok sekarang sudah mukanyamasihbelum",
+    "exc": "原来丰满的"
+  },
+  "muluktelah": {
+    "w": "muluktelah",
+    "g": "漂亮的承诺麻痹了她的心",
+    "p": 152,
+    "lvl": 2
+  },
+  "mungkinkesasar": {
+    "w": "mungkinkesasar",
+    "g": "如果没有带向导，或许我们会迷路",
+    "p": 752,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "musnahan": {
+    "w": "musnahan",
+    "g": "那位暴君逃脱不了覆灭的命运",
+    "p": 649,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "nakanrompi": {
+    "w": "nakanrompi",
+    "g": "那卫兵穿上了防弹背心",
+    "p": 1008,
+    "lvl": 2
+  },
+  "nanginya": {
+    "w": "nanginya",
+    "g": "真疯了，那么湍急的河水他也去游",
+    "p": 330,
+    "lvl": 2
+  },
+  "nanmu": {
+    "w": "nanmu",
+    "g": "表示了接受你的请求的意向",
+    "p": 201,
+    "lvl": 2
+  },
+  "nembus": {
+    "w": "nembus",
+    "g": "我们的部队成功地突破了敌人的防线",
+    "p": 302,
+    "lvl": 2
+  },
+  "ngalahkan": {
+    "w": "ngalahkan",
+    "g": "那位网球运动员轻易打败了对手",
+    "p": 605,
+    "lvl": 2
+  },
+  "ngankauusik": {
+    "w": "ngankauusik",
+    "g": "他正在学习，你别去打搅他",
+    "p": 1150,
+    "lvl": 2
+  },
+  "ngaran": {
+    "w": "ngaran",
+    "g": "到现在还没有听到他的任何消息",
+    "p": 558,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "ngobrol-ngobrol": {
+    "w": "ngobrol-ngobrol",
+    "g": "他们在等火车的时候聊天",
+    "p": 928,
+    "lvl": 1,
+    "ex": "ngobrol-ngobrol menunggukereta api",
+    "exc": "他们在等火车的"
+  },
+  "ngokmu": {
+    "w": "ngokmu",
+    "g": "如果从年龄来看，照理是他应该来看望你的",
+    "p": 682,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "ngong": {
+    "w": "ngong",
+    "g": "杂技表演把孩子们迷住了，使他们目瞪口呆",
+    "p": 1037,
+    "lvl": 2
+  },
+  "niatnyakrnpikirannya": {
+    "w": "niatnyakrnpikirannya",
+    "g": "由于思想不专一，他总是不能实现自已的愿望",
+    "p": 1104,
+    "lvl": 2
+  },
+  "nunggulagi": {
+    "w": "nunggulagi",
+    "g": "她已经绝望了，不愿再等待下去",
+    "p": 821,
+    "lvl": 2
+  },
+  "nyahinggapecah": {
+    "w": "nyahinggapecah",
+    "g": "那个新镜子他不故意打碎了",
+    "p": 296,
+    "lvl": 2
+  },
+  "nyalagi": {
+    "w": "nyalagi",
+    "g": "那记忆连影子也没有了",
+    "p": 66,
+    "lvl": 2
+  },
+  "nyum": {
+    "w": "nyum",
+    "g": "当被问到是否有了对象那姑娘羞怯地笑着，不作回答",
+    "p": 969,
+    "lvl": 2
+  },
+  "olehayahnya": {
+    "w": "olehayahnya",
+    "g": "那孩子被他父亲训了一顿",
+    "p": 213,
+    "lvl": 2
+  },
+  "olehgelandangan": {
+    "w": "olehgelandangan",
+    "g": "停在那里的车子被流浪汉光顾，遭到了偷窃",
+    "p": 323,
+    "lvl": 2,
+    "ex": "di bus olehgelandangan kantong-kantong penumpang",
+    "exc": "公共汽车上的扒手"
+  },
+  "olehlawannya": {
+    "w": "olehlawannya",
+    "g": "在第一回合，那位摔跤运动员还没有被他的对手打倒过",
+    "p": 423,
+    "lvl": 2
+  },
+  "olehmereka": {
+    "w": "olehmereka",
+    "g": "他们已为我们准备好了房屋",
+    "p": 908,
+    "lvl": 2
+  },
+  "olehpihaklawan": {
+    "w": "olehpihaklawan",
+    "g": "那个秘密谈话被对手窃听了",
+    "p": 876,
+    "lvl": 2
+  },
+  "olok-olokkan": {
+    "w": "olok-olokkan",
+    "g": "如果连续不断地遭嘲弄，谁都将生气",
+    "p": 894,
+    "lvl": 2,
+    "ex": "kapallayaritu olok-olokkan gelombang",
+    "pos": "连",
+    "exc": "那条帆船乘风破"
+  },
+  "omelannyatiaphari": {
+    "w": "omelannyatiaphari",
+    "g": "每天听他抱怨我实在受不了",
+    "p": 139,
+    "lvl": 2
+  },
+  "orangbendayg": {
+    "w": "orangbendayg",
+    "g": "在那里人们发现了珍奇的东西",
+    "p": 771,
+    "lvl": 2,
+    "ex": "ceritayg orangbendayg dlhidupnya",
+    "exc": "他生活中一段美丽的"
+  },
+  "pahlawanitumenjadi": {
+    "w": "pahlawanitumenjadi",
+    "g": "那位英雄成了人们崇拜的对象",
+    "p": 811,
+    "lvl": 2
+  },
+  "paksaditunda": {
+    "w": "paksaditunda",
+    "g": "由于某种原因那架飞机起飞的时间被迫推迟了",
+    "p": 414,
+    "lvl": 2,
+    "ex": "pd paksaditunda itu juga",
+    "exc": "就在那时；（"
+  },
+  "palingbaik": {
+    "w": "palingbaik",
+    "g": "他正在考虑最好的出路",
+    "p": 789,
+    "lvl": 2,
+    "ex": "ia selalu palingbaik keluarganya",
+    "exc": "他老惦念着"
+  },
+  "panannya": {
+    "w": "panannya",
+    "g": "迄今银行方面还没有给他的存款解冻",
+    "p": 183,
+    "lvl": 2
+  },
+  "pangkuannya": {
+    "w": "pangkuannya",
+    "g": "他睡着了东西从他膝上滑下来",
+    "p": 647,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "panitiaitu": {
+    "w": "panitiaitu",
+    "g": "那个委员会上月解散了",
+    "p": 163,
+    "lvl": 2,
+    "ex": "panitiaitu pdbulan lalu",
+    "exc": "那个委员会上月解散了"
+  },
+  "panlahgajimusebagian": {
+    "w": "panlahgajimusebagian",
+    "g": "你可别大手大脚，把你的工资存一部分吧",
+    "p": 865,
+    "lvl": 2
+  },
+  "paramuridnya": {
+    "w": "paramuridnya",
+    "g": "他的教导给学生带来了益处",
+    "p": 84,
+    "lvl": 2
+  },
+  "patikut": {
+    "w": "patikut",
+    "g": "也许他病了，不能参加",
+    "p": 408,
+    "lvl": 2,
+    "ex": "hanya tak patikut",
+    "exc": "不知什么原因，他的努力老没有成效"
+  },
+  "pdsaudarasendiri": {
+    "w": "pdsaudarasendiri",
+    "g": "要不要接受由你自已决定",
+    "p": 895,
+    "lvl": 2
+  },
+  "pdtukangsepatuitu": {
+    "w": "pdtukangsepatuitu",
+    "g": "我给那个鞋匠当了一年学徒",
+    "p": 455,
+    "lvl": 2
+  },
+  "pedatiitu": {
+    "w": "pedatiitu",
+    "g": "因为塌方那辆大车被挡在路中了",
+    "p": 996,
+    "lvl": 2,
+    "ex": "pedatiitu di tengah jalan",
+    "pos": "连",
+    "exc": "因为塌方"
+  },
+  "pekerjaanlain": {
+    "w": "pekerjaanlain",
+    "g": "他的工作已够多了，不要再拿其他工作来加重其负担",
+    "p": 133,
+    "lvl": 2
+  },
+  "pemandangankelaut": {
+    "w": "pemandangankelaut",
+    "g": "他修建了那片花园使面向大海的景色更加开阔",
+    "p": 597,
+    "lvl": 2
+  },
+  "pencurinya": {
+    "w": "pencurinya",
+    "g": "在他的家里发现了我被盗的自行车，这一物证说明了自行车是他偷的",
+    "p": 1053,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "penderitaannya": {
+    "w": "penderitaannya",
+    "g": "没有一-个人不对他的苦难表示同情",
+    "p": 896,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "pengejaranpolisi": {
+    "w": "pengejaranpolisi",
+    "g": "那人逃脱了警察的追踪",
+    "p": 638,
+    "lvl": 2,
+    "ex": "pengejaranpolisi drujian masukuniversitas",
+    "exc": "他通过了大学人学考试"
+  },
+  "penuhi": {
+    "w": "penuhi",
+    "g": "因为你满足了她的一切要求，她对你便娇里娇气了",
+    "p": 668,
+    "lvl": 1,
+    "pos": "连"
+  },
+  "penuhlumpur": {
+    "w": "penuhlumpur",
+    "g": "我的脚陷在泥浆洞里了",
+    "p": 425,
+    "lvl": 2,
+    "ex": "kompor gasyg penuhlumpur",
+    "exc": "那场火灾是煤气炉爆炸引起的"
+  },
+  "penyairnya": {
+    "w": "penyairnya",
+    "g": "这首诗反映了诗人的思想感情",
+    "p": 210,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "perkebunankaretnya": {
+    "w": "perkebunankaretnya",
+    "g": "到了郊区，他分辨不清哪条路是去他橡胶园的近道",
+    "p": 148,
+    "lvl": 2
+  },
+  "perlusaja": {
+    "w": "perlusaja",
+    "g": "必要时他才说话如果可能（的话）",
+    "p": 145,
+    "lvl": 2
+  },
+  "permintaanku": {
+    "w": "permintaanku",
+    "g": "他拒绝了我的要求[罕]架茅草屋顶的木条",
+    "p": 607,
+    "lvl": 2
+  },
+  "persembunyiannya": {
+    "w": "persembunyiannya",
+    "g": "那个逃犯从他躲藏处出来了",
+    "p": 498,
+    "lvl": 2,
+    "ex": "bola sudah persembunyiannya garis",
+    "pos": "名",
+    "exc": "球已出界了"
+  },
+  "personik": {
+    "w": "personik",
+    "g": "那空军学院的学员已经能驾驶超音速飞机",
+    "p": 1135,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "perwiraitu": {
+    "w": "perwiraitu",
+    "g": "当军官的那套威风全然不见了托盘",
+    "p": 1021,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "pesawatnya": {
+    "w": "pesawatnya",
+    "g": "那家航空公司没有说明航班晚到的理由",
+    "p": 1074,
+    "lvl": 1,
+    "pos": "名"
+  },
+  "pingnya": {
+    "w": "pingnya",
+    "g": "他了一眼坐在旁边的姑娘娘向左边瞟了一眼抒情",
+    "p": 636,
+    "lvl": 2
+  },
+  "pokokpikirannya": {
+    "w": "pokokpikirannya",
+    "g": "他归纳了他的主要想法",
+    "p": 834,
+    "lvl": 2
+  },
+  "polisidatang": {
+    "w": "polisidatang",
+    "g": "警察到来之前就把那些走私物品迅速转移了逃走",
+    "p": 601,
+    "lvl": 2
+  },
+  "pramuniagaini": {
+    "w": "pramuniagaini",
+    "g": "这位售货员的话打动了顾客的心",
+    "p": 792,
+    "lvl": 2
+  },
+  "projekitu": {
+    "w": "projekitu",
+    "g": "他们正在热火朝天地施工如婴儿的皮肤细嫩",
+    "p": 306,
+    "lvl": 2
+  },
+  "pungnya": {
+    "w": "pungnya",
+    "g": "一接到那封信，他就回乡去了",
+    "p": 228,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "punyai": {
+    "w": "punyai",
+    "g": "我们不能执行那个决定，因为我们的团体不受他",
+    "p": 547,
+    "lvl": 1,
+    "ex": "punyai thd pemerintah",
+    "exc": "公务员必须对政府绝对忠诚"
+  },
+  "racunygtersebar": {
+    "w": "racunygtersebar",
+    "g": "那条河里的鱼被撒在河水里的毒药全部毒死了",
+    "p": 1122,
+    "lvl": 2
+  },
+  "rahanmuitu": {
+    "w": "rahanmuitu",
+    "g": "我觉得你的热情过了头",
+    "p": 1052,
+    "lvl": 2
+  },
+  "rahasialagi": {
+    "w": "rahasialagi",
+    "g": "那是众人皆知的，再也不是秘密了",
+    "p": 1141,
+    "lvl": 2
+  },
+  "rahatbeberapalama": {
+    "w": "rahatbeberapalama",
+    "g": "休息了一段时间之后，他又精力充沛了",
+    "p": 910,
+    "lvl": 2
+  },
+  "rakyattak": {
+    "w": "rakyattak",
+    "g": "人民的愿望没有在那项决议中得到反映",
+    "p": 206,
+    "lvl": 2
+  },
+  "ramaiitu": {
+    "w": "ramaiitu",
+    "g": "他在那条繁华的大街上开了一家大商店文具店",
+    "p": 1100,
+    "lvl": 2,
+    "ex": "ramaiitu serba ada",
+    "exc": "百货商"
+  },
+  "rancanganitu": {
+    "w": "rancanganitu",
+    "g": "理事会已经批准那个规划",
+    "p": 16,
+    "lvl": 2
+  },
+  "rancukan": {
+    "w": "rancukan",
+    "g": "不要把那两个字混淆起来",
+    "p": 832,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "ranganbiaya": {
+    "w": "ranganbiaya",
+    "g": "那个剧团因缺乏资金而无法维持下去了",
+    "p": 367,
+    "lvl": 2
+  },
+  "rangbarurasa": {
+    "w": "rangbarurasa",
+    "g": "别自以为了不起，人家揍了你才明白［植］橙红龙船花",
+    "p": 975,
+    "lvl": 2
+  },
+  "rangdalam": {
+    "w": "rangdalam",
+    "g": "那个黑市商人与内部人结成一伙了",
+    "p": 541,
+    "lvl": 2
+  },
+  "rangkapkankepadanya": {
+    "w": "rangkapkankepadanya",
+    "g": "已经让他兼了两个职务了",
+    "p": 834,
+    "lvl": 2
+  },
+  "rantaipdsepedanya": {
+    "w": "rantaipdsepedanya",
+    "g": "他在他的自行车上装上了一把链锁",
+    "p": 570,
+    "lvl": 2
+  },
+  "resesiekonomi": {
+    "w": "resesiekonomi",
+    "g": "经济衰退使那个企业倒闭了",
+    "p": 95,
+    "lvl": 2,
+    "ex": "ia resesiekonomi krm suka berjudi",
+    "exc": "他因好赌而倾家荡产"
+  },
+  "rimanuangdrputranya": {
+    "w": "rimanuangdrputranya",
+    "g": "他收到了儿子的来信和汇款",
+    "p": 1076,
+    "lvl": 2
+  },
+  "ringyg": {
+    "w": "ringyg",
+    "g": "不要再用那有缺口的盘子",
+    "p": 929,
+    "lvl": 2,
+    "ex": "ekorularitu masih ringyg pdparuhburungitu",
+    "exc": "蛇的尾巴还"
+  },
+  "rokoksepuluh": {
+    "w": "rokoksepuluh",
+    "g": "他吸完了十枝（卷）烟",
+    "p": 635,
+    "lvl": 2
+  },
+  "ruhkampung": {
+    "w": "ruhkampung",
+    "g": "那个谣言扰乱了整个村子",
+    "p": 486,
+    "lvl": 2
+  },
+  "rusahaanayahnya": {
+    "w": "rusahaanayahnya",
+    "g": "听到他父亲的企业破产了，他十分震惊心神不定",
+    "p": 341,
+    "lvl": 2
+  },
+  "rusahaannya": {
+    "w": "rusahaannya",
+    "g": "那家公司正在用更高的职务和薪金来引诱其竞争对手公司的一名经",
+    "p": 166,
+    "lvl": 2,
+    "ex": "mereka rusahaannya ke pasar",
+    "pos": "名",
+    "exc": "他们上市场买东西"
+  },
+  "rusinya": {
+    "w": "rusinya",
+    "g": "因那问题太复杂以至于他不愿管了",
+    "p": 889,
+    "lvl": 2
+  },
+  "saikanpekerjaanitu": {
+    "w": "saikanpekerjaanitu",
+    "g": "是他帮我完成了那项工作",
+    "p": 1102,
+    "lvl": 2,
+    "ex": "dicobanya,tapi tidak saikanpekerjaanitu juga",
+    "exc": "各种办法都试过了，但无济于"
+  },
+  "sajaknya": {
+    "w": "sajaknya",
+    "g": "他的情感在诗中表达出来了",
+    "p": 268,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "sakitsekali": {
+    "w": "sakitsekali",
+    "g": "哎哟，我的肚子疼极了",
+    "p": 22,
+    "lvl": 2
+  },
+  "sambarorang": {
+    "w": "sambarorang",
+    "g": "注意，你的钱包别给扒走了",
+    "p": 887,
+    "lvl": 2
+  },
+  "sambutdnghangat": {
+    "w": "sambutdnghangat",
+    "g": "如果他们来我们当然热烈欢迎",
+    "p": 101,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "sampaihabis": {
+    "w": "sampaihabis",
+    "g": "不管是咸还是甜全被他吃光了",
+    "p": 277,
+    "lvl": 2
+  },
+  "sampaikelaut": {
+    "w": "sampaikelaut",
+    "g": "他的船被水流冲到海里去了",
+    "p": 602,
+    "lvl": 2
+  },
+  "sampailupamakan": {
+    "w": "sampailupamakan",
+    "g": "他们聊得很起劲，以致忘了吃饭",
+    "p": 69,
+    "lvl": 2
+  },
+  "sampaimatanya": {
+    "w": "sampaimatanya",
+    "g": "他的脖子被紧紧地掐住，眼珠都突出来了",
+    "p": 121,
+    "lvl": 2
+  },
+  "sangatmengesankan": {
+    "w": "sangatmengesankan",
+    "g": "我与那位女青年的初次相识给我留下了深刻的印象",
+    "p": 505,
+    "lvl": 2
+  },
+  "sawatmnya": {
+    "w": "sawatmnya",
+    "g": "那架客机的机组人员成功地挫败了劫持该机的企图",
+    "p": 85,
+    "lvl": 2
+  },
+  "sayaditolak": {
+    "w": "sayaditolak",
+    "g": "他没有说明为什么我的申请被拒绝了",
+    "p": 427,
+    "lvl": 2
+  },
+  "sayaterharumendengar": {
+    "w": "sayaterharumendengar",
+    "g": "听了他的叙述，我很感动",
+    "p": 1131,
+    "lvl": 2
+  },
+  "sbgwargabiasa": {
+    "w": "sbgwargabiasa",
+    "g": "他虽然当了部长，却仍然以普通人的身份行事",
+    "p": 585,
+    "lvl": 2,
+    "ex": "tentuan ini  sbgwargabiasa  bagi semua penanam modal asing",
+    "exc": "这规定适"
+  },
+  "sebabterkenaair": {
+    "w": "sebabterkenaair",
+    "g": "那块玻璃因沾了水而模糊",
+    "p": 459,
+    "lvl": 2
+  },
+  "seberapabanyak": {
+    "w": "seberapabanyak",
+    "g": "他的文章没有多少华丽词句",
+    "p": 172,
+    "lvl": 2,
+    "ex": "dialah seberapabanyak disekolahnya",
+    "exc": "她是校花"
+  },
+  "sedangdilebarkan": {
+    "w": "sedangdilebarkan",
+    "g": "那窄小的马路正在加宽",
+    "p": 608,
+    "lvl": 2,
+    "ex": "kini akan  sedangdilebarkan  sayap sampai ke Eropa",
+    "exc": "他的公司将向欧洲扩"
+  },
+  "sedangdiselidiki": {
+    "w": "sedangdiselidiki",
+    "g": "正在调查那起争端的起因",
+    "p": 711,
+    "lvl": 2
+  },
+  "sedanggusar": {
+    "w": "sedanggusar",
+    "g": "那孩子胆怯地走近正在发火的父亲又敢又不敢",
+    "p": 1016,
+    "lvl": 2
+  },
+  "sedangtidur": {
+    "w": "sedangtidur",
+    "g": "别在这儿吵，人家正在睡觉",
+    "p": 134,
+    "lvl": 2
+  },
+  "sedikitmelewatigaris": {
+    "w": "sedikitmelewatigaris",
+    "g": "他的汽车稍微越过了线",
+    "p": 596,
+    "lvl": 2
+  },
+  "sekalilagisuratitudr": {
+    "w": "sekalilagisuratitudr",
+    "g": "他又把那封信从头到尾读了一遍",
+    "p": 706,
+    "lvl": 2
+  },
+  "sekarangmasih": {
+    "w": "sekarangmasih",
+    "g": "我的情况至今仍没有什么变化",
+    "p": 885,
+    "lvl": 2
+  },
+  "semaiitu": {
+    "w": "semaiitu",
+    "g": "他找了些干稻草遮盖那幼苗",
+    "p": 632,
+    "lvl": 2
+  },
+  "semuaimpiannya": {
+    "w": "semuaimpiannya",
+    "g": "那个事件粉碎了他的所有梦想",
+    "p": 352,
+    "lvl": 2
+  },
+  "sengatkalajengking": {
+    "w": "sengatkalajengking",
+    "g": "他突然尖叫起来，像被蝎子了似的",
+    "p": 914,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "sepakbolakemarin": {
+    "w": "sepakbolakemarin",
+    "g": "在昨天的那场足球赛中好几位运动员受了伤",
+    "p": 872,
+    "lvl": 2
+  },
+  "sepedamotoritu": {
+    "w": "sepedamotoritu",
+    "g": "如果价钱对我合适，我要买那辆摩托车",
+    "p": 438,
+    "lvl": 2,
+    "pos": "连",
+    "ex": "tetapi tidak sepedamotoritu",
+    "exc": "他喝了那个药"
+  },
+  "sepuluhjutarupiah": {
+    "w": "sepuluhjutarupiah",
+    "g": "他已经拨出经费约一千万盾",
+    "p": 498,
+    "lvl": 2
+  },
+  "serahkankpdregukami": {
+    "w": "serahkankpdregukami",
+    "g": "把这个艰巨的任务交给了我们小组",
+    "p": 943,
+    "lvl": 2
+  },
+  "seranganlawannya": {
+    "w": "seranganlawannya",
+    "g": "那拳击手挡住了对方的攻击",
+    "p": 893,
+    "lvl": 2
+  },
+  "seribudolar": {
+    "w": "seribudolar",
+    "g": "这东西如果有人敢出价一千美元，你就脱手吧停止把斋",
+    "p": 623,
+    "lvl": 2,
+    "ex": "puasanya seribudolar duaharikrn sakit",
+    "exc": "他因生病而停"
+  },
+  "setelahdiperbaiki": {
+    "w": "setelahdiperbaiki",
+    "g": "我的汽车一经修理，就觉得不像我原来的汽车了",
+    "p": 837,
+    "lvl": 2
+  },
+  "setelahkejadianitu": {
+    "w": "setelahkejadianitu",
+    "g": "自从那事件后，没人再敬重他家了",
+    "p": 661,
+    "lvl": 2
+  },
+  "setiapkalidicuci": {
+    "w": "setiapkalidicuci",
+    "g": "这布每次洗后颜色退得更厉害了",
+    "p": 650,
+    "lvl": 2
+  },
+  "setiaporangmengerti": {
+    "w": "setiaporangmengerti",
+    "g": "他解释得一清二楚，使得每个人都了解",
+    "p": 427,
+    "lvl": 2
+  },
+  "sibnyasendiri": {
+    "w": "sibnyasendiri",
+    "g": "算命先生算不了他自已的命",
+    "p": 829,
+    "lvl": 2
+  },
+  "sinarlaser": {
+    "w": "sinarlaser",
+    "g": "他们正在研究用激光作心脏移植手术",
+    "p": 189,
+    "lvl": 2
+  },
+  "singkatnya": {
+    "w": "singkatnya",
+    "g": "我们正在想方设法使这项工作能在最短的时间内完成",
+    "p": 29,
+    "lvl": 1,
+    "pos": "名"
+  },
+  "sintuh": {
+    "w": "sintuh",
+    "g": "被触动时那盘曲着的蛇松开了",
+    "p": 866,
+    "lvl": 2
+  },
+  "sionalkaliinimereka": {
+    "w": "sionalkaliinimereka",
+    "g": "在这次国际比赛中他们夺得了三枚金质",
+    "p": 335,
+    "lvl": 2
+  },
+  "sipesan": {
+    "w": "sipesan",
+    "g": "娱蚣幸亏他的拳头只碰了我的下颜",
+    "p": 969,
+    "lvl": 2
+  },
+  "soalitulagi": {
+    "w": "soalitulagi",
+    "g": "不要再提起那件事［成］像尾",
+    "p": 576,
+    "lvl": 2
+  },
+  "sptdulu": {
+    "w": "sptdulu",
+    "g": "我们好久没有见面，但他不变，还是跟以前一样",
+    "p": 1082,
+    "lvl": 2
+  },
+  "suamiistriitu": {
+    "w": "suamiistriitu",
+    "g": "最后这对夫妻关系破裂了",
+    "p": 987,
+    "lvl": 2
+  },
+  "suamiitu": {
+    "w": "suamiitu",
+    "g": "那位死了丈夫的妇女满脸愁云",
+    "p": 997,
+    "lvl": 2
+  },
+  "suaminyameninggal": {
+    "w": "suaminyameninggal",
+    "g": "自从丈夫去世后，她觉得没有生活乐趣",
+    "p": 557,
+    "lvl": 2,
+    "ex": "jang tapi isinya suaminyameninggal",
+    "exc": "他的文章很长但内容空洞"
+  },
+  "suapi": {
+    "w": "suapi",
+    "g": "因为官员们都被贿赂了，他的货物可以畅行无阻",
+    "p": 984,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "sudahdapat": {
+    "w": "sudahdapat",
+    "g": "他已经在那个地区立住脚根",
+    "p": 1025,
+    "lvl": 2
+  },
+  "sudahdijembatani": {
+    "w": "sudahdijembatani",
+    "g": "我们村边的那条河已架上桥了",
+    "p": 429,
+    "lvl": 2
+  },
+  "sudahterkuras": {
+    "w": "sudahterkuras",
+    "g": "那孩子的母亲把眼泪都流干了",
+    "p": 1126,
+    "lvl": 2
+  },
+  "tahuiapaisinya": {
+    "w": "tahuiapaisinya",
+    "g": "海关官员了那装得鼓鼓囊囊的麻袋以查看装得是什么东西",
+    "p": 1079,
+    "lvl": 2
+  },
+  "tahuiolehoranglain": {
+    "w": "tahuiolehoranglain",
+    "g": "这是秘密，不能让别人知道",
+    "p": 826,
+    "lvl": 2
+  },
+  "takakandatang": {
+    "w": "takakandatang",
+    "g": "有了这样一个兆头，他是不会来了",
+    "p": 714,
+    "lvl": 2
+  },
+  "takayahnya": {
+    "w": "takayahnya",
+    "g": "他父亲用指关节在他头上敲了一下",
+    "p": 438,
+    "lvl": 2
+  },
+  "takjadibertamasya": {
+    "w": "takjadibertamasya",
+    "g": "就怪下雨，我们郊游也去不成了",
+    "p": 301,
+    "lvl": 2
+  },
+  "takku": {
+    "w": "takku",
+    "g": "那些问题塞满了我的脑海",
+    "p": 898,
+    "lvl": 2
+  },
+  "taknyasudah": {
+    "w": "taknyasudah",
+    "g": "他的脑子生锈了，难于改变",
+    "p": 470,
+    "lvl": 2,
+    "ex": "emas22 taknyasudah 22",
+    "exc": "开金（即二十二分金，二"
+  },
+  "takusahkau": {
+    "w": "takusahkau",
+    "g": "证据确凿，不用再在我面前要花招了",
+    "p": 892,
+    "lvl": 2,
+    "ex": "takusahkau lagidi depanku",
+    "exc": "证据确凿，不用再在我面前"
+  },
+  "tallbiah": {
+    "w": "tallbiah",
+    "g": "赞颂真主，口诵真主啊，我来了",
+    "p": 1017,
+    "lvl": 2
+  },
+  "tamapunbelum": {
+    "w": "tamapunbelum",
+    "g": "我的主要工作也还没有全部做完",
+    "p": 415,
+    "lvl": 2,
+    "ex": "daerahygbelum tamapunbelum olehparailmuwan",
+    "exc": "科学家们尚"
+  },
+  "tanamnya": {
+    "w": "tanamnya",
+    "g": "他把所有的种子全种上了",
+    "p": 458,
+    "lvl": 2,
+    "ex": "tor-polisi dng anakistrinya tanamnya",
+    "pos": "名",
+    "exc": "他连同妻儿被带到警察局"
+  },
+  "tandinganitu": {
+    "w": "tandinganitu",
+    "g": "在那次比赛中我们只是赢了比分",
+    "p": 145,
+    "lvl": 2,
+    "ex": "partaiyg tandinganitu pemilihanumum",
+    "exc": "大选"
+  },
+  "tandinganpenyisihan": {
+    "w": "tandinganpenyisihan",
+    "g": "那位田径运动员通过了选拔赛",
+    "p": 682,
+    "lvl": 2
+  },
+  "tangannyaitumulai": {
+    "w": "tangannyaitumulai",
+    "g": "他手上的红肿开始消了",
+    "p": 1000,
+    "lvl": 2,
+    "ex": "kainitu tak tangannyaitumulai biladicuci",
+    "exc": "这布洗了不缩水"
+  },
+  "tanggung-tanggung": {
+    "w": "tanggung-tanggung",
+    "g": "打起孩子来，他可狠了",
+    "p": 347,
+    "lvl": 0
+  },
+  "tanyaankuitu": {
+    "w": "tanyaankuitu",
+    "g": "我的问话使他吓了一跳",
+    "p": 777,
+    "lvl": 2
+  },
+  "tanyaansaya": {
+    "w": "tanyaansaya",
+    "g": "那我已经给你解释了，好，现在请你回答我的问题吧",
+    "p": 715,
+    "lvl": 2
+  },
+  "tanyaanutk": {
+    "w": "tanyaanutk",
+    "g": "我提出各种问题以便了解他的心思",
+    "p": 411,
+    "lvl": 2,
+    "ex": "tanyaanutk ke-mungkinan utk mengekspor karet",
+    "exc": "试探出口橡胶的"
+  },
+  "tanyakannamanya": {
+    "w": "tanyakannamanya",
+    "g": "我走到那个人跟前，问了他的名字",
+    "p": 352,
+    "lvl": 2
+  },
+  "tapibelum": {
+    "w": "tapibelum",
+    "g": "他已三十岁，但还没有成家",
+    "p": 869,
+    "lvl": 2
+  },
+  "tardisini": {
+    "w": "tardisini",
+    "g": "让我们在这里歇一会儿吧",
+    "p": 825,
+    "lvl": 2,
+    "ex": "baginda sedang tardisini di peraduan",
+    "exc": "陛下正在龙床上睡觉"
+  },
+  "tarekaman": {
+    "w": "tarekaman",
+    "g": "他的话已被录（音）下来了",
+    "p": 192,
+    "lvl": 2
+  },
+  "taswanitaitu": {
+    "w": "taswanitaitu",
+    "g": "他飞快地抢走了那女人的提包",
+    "p": 956,
+    "lvl": 2
+  },
+  "tekanankuat": {
+    "w": "tekanankuat",
+    "g": "面对强大的压力，他的立场变软了",
+    "p": 615,
+    "lvl": 2
+  },
+  "tekor": {
+    "w": "tekor",
+    "g": "你尽可能精打细算安排这些生活费，不要搞得我们亏空",
+    "p": 318,
+    "lvl": 2
+  },
+  "telahmemelihara": {
+    "w": "telahmemelihara",
+    "g": "通过坚持做早操，他保持了十分健壮的身体",
+    "p": 165,
+    "lvl": 2
+  },
+  "telanairbah": {
+    "w": "telanairbah",
+    "g": "最后，那地区的村庄都被洪水淹没了",
+    "p": 987,
+    "lvl": 2
+  },
+  "telingasaja": {
+    "w": "telingasaja",
+    "g": "他的话只不过是为了取悦于人罢了，晚香玉",
+    "p": 907,
+    "lvl": 2
+  },
+  "telursudah": {
+    "w": "telursudah",
+    "g": "我刚买来十个鸡蛋就破了两个",
+    "p": 766,
+    "lvl": 2
+  },
+  "temansekelasnya": {
+    "w": "temansekelasnya",
+    "g": "苏丹蒂已有男朋友（对象）了，放学后她的同班同学一直陪伴她回家",
+    "p": 479,
+    "lvl": 2
+  },
+  "temukanjuga": {
+    "w": "temukanjuga",
+    "g": "我们终于找到了问题的症结",
+    "p": 424,
+    "lvl": 2
+  },
+  "tengahjalankrn": {
+    "w": "tengahjalankrn",
+    "g": "他的汽车因机器坏了而在中途抛锚",
+    "p": 872,
+    "lvl": 2
+  },
+  "tentuberhasil": {
+    "w": "tentuberhasil",
+    "g": "我想如果认真地去研究它，一定会成功的",
+    "p": 994,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "terjebloskedllumpur": {
+    "w": "terjebloskedllumpur",
+    "g": "由于不小心，他陷人泥坑里去了",
+    "p": 471,
+    "lvl": 2
+  },
+  "tersingkap": {
+    "w": "tersingkap",
+    "g": "那伪君子的虚假给揭穿了",
+    "p": 817,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "teruntuk": {
+    "w": "teruntuk",
+    "g": "已定归谁了，已分配定当",
+    "p": 1145,
+    "lvl": 2,
+    "ex": "obat-obat ini  teruntuk bagi penderita sakit jantung",
+    "exc": "这些药"
+  },
+  "teruskansaja": {
+    "w": "teruskansaja",
+    "g": "这项工作已不好停下来，继续做下去吧",
+    "p": 452,
+    "lvl": 2
+  },
+  "terwujud": {
+    "w": "terwujud",
+    "g": "他许下的诺言很多，但迄今没有-个兑现",
+    "p": 418,
+    "lvl": 1,
+    "ex": "ia takbisake mari krn ada terwujud dngoranglain",
+    "pos": "动",
+    "exc": "今天他不能"
+  },
+  "tetapkuat": {
+    "w": "tetapkuat",
+    "g": "尽管岁数大了，但他的身体还很硬实",
+    "p": 1159,
+    "lvl": 2
+  },
+  "tetekbengeksptitu": {
+    "w": "tetekbengeksptitu",
+    "g": "干吗把那么点鸡毛蒜皮的事吵吵嚒地宣扬出去",
+    "p": 393,
+    "lvl": 2,
+    "ex": "anitara tetekbengeksptitu dnglupa",
+    "exc": "忘没忘掉，想又想不起来"
+  },
+  "thdpenghinaanitu": {
+    "w": "thdpenghinaanitu",
+    "g": "我们再也不能容忍这种污辱",
+    "p": 1101,
+    "lvl": 2
+  },
+  "thdtemanmu": {
+    "w": "thdtemanmu",
+    "g": "不要对你的朋友采取漠不关心的态度",
+    "p": 18,
+    "lvl": 2
+  },
+  "tidakadakendaraan": {
+    "w": "tidakadakendaraan",
+    "g": "因为没有交通工具他们只好步行",
+    "p": 1119,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "tidakbenar": {
+    "w": "tidakbenar",
+    "g": "如果说他完全不看重金钱那也是不对的",
+    "p": 752,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "tidakberdasar": {
+    "w": "tidakberdasar",
+    "g": "他提出的指控没有根据",
+    "p": 641,
+    "lvl": 2
+  },
+  "tidakbolehdiamsaja": {
+    "w": "tidakbolehdiamsaja",
+    "g": "倘若他们俩相打，我们不能袖手旁观",
+    "p": 353,
+    "lvl": 2
+  },
+  "tidakdikerjakan": {
+    "w": "tidakdikerjakan",
+    "g": "他的地没人耕种，都荒芜了",
+    "p": 379,
+    "lvl": 2,
+    "ex": "buhandi situ sudah tidakdikerjakan",
+    "exc": "那里种的植物已成一片树林"
+  },
+  "tidakmarah-marahlagi": {
+    "w": "tidakmarah-marahlagi",
+    "g": "他已经消气了不再发火",
+    "p": 183,
+    "lvl": 2
+  },
+  "tidakterlalukering": {
+    "w": "tidakterlalukering",
+    "g": "父亲把烟草放在屋外使它沾上露水，这样就不会太干燥了",
+    "p": 271,
+    "lvl": 2
+  },
+  "toar": {
+    "w": "toar",
+    "g": "他的汽车闯到人行道上去了",
+    "p": 920,
+    "lvl": 2
+  },
+  "tokoemasitu": {
+    "w": "tokoemasitu",
+    "g": "许多人正在议论那次抢劫金店的事件",
+    "p": 342,
+    "lvl": 2
+  },
+  "torisitu": {
+    "w": "torisitu",
+    "g": "他成功地将那具有历史意义的事件拍摄下来了",
+    "p": 433,
+    "lvl": 2
+  },
+  "tornya": {
+    "w": "tornya",
+    "g": "他骑摩托撞了车，人也往后摔了一个跟头",
+    "p": 411,
+    "lvl": 2
+  },
+  "trik": {
+    "w": "trik",
+    "g": "他参与了推翻总统的阴谋",
+    "p": 257,
+    "lvl": 0
+  },
+  "tuaituhampir": {
+    "w": "tuaituhampir",
+    "g": "那座老房子年久失修，快烂光了",
+    "p": 345,
+    "lvl": 2,
+    "ex": "uang sebanyak 500 ribu  tuaituhampir  dipakai beli buku",
+    "exc": "五十万"
+  },
+  "tuakami": {
+    "w": "tuakami",
+    "g": "我们小时候就由我们父母分别定亲了",
+    "p": 439,
+    "lvl": 2
+  },
+  "tubi": {
+    "w": "tubi",
+    "g": "我们被阵阵的爆破声惊醒了",
+    "p": 627,
+    "lvl": 2
+  },
+  "tubrukmobil": {
+    "w": "tubrukmobil",
+    "g": "他被车撞了，罐头撒落一地",
+    "p": 351,
+    "lvl": 2,
+    "ex": "airmatakami tubrukmobil taktertahan agi",
+    "pos": "副",
+    "exc": "我们不禁潜"
+  },
+  "tukangsulapitu": {
+    "w": "tukangsulapitu",
+    "g": "那小孩看魔术师的表演看得张着口发呆了",
+    "p": 722,
+    "lvl": 2
+  },
+  "tukarlagi": {
+    "w": "tukarlagi",
+    "g": "那个已经很好了，不要再换来换去",
+    "p": 1115,
+    "lvl": 2
+  },
+  "tuksekarang": {
+    "w": "tuksekarang",
+    "g": "由于昨晚和朋友们一起都没睡，他现在打瞌睡了",
+    "p": 408,
+    "lvl": 2
+  },
+  "tulahyg": {
+    "w": "tulahyg",
+    "g": "是定时炸弹炸毁了那栋楼",
+    "p": 352,
+    "lvl": 2
+  },
+  "tumpulkanlagi": {
+    "w": "tumpulkanlagi",
+    "g": "刚削好的铅笔又被他弄钝了",
+    "p": 1122,
+    "lvl": 2
+  },
+  "tuskan": {
+    "w": "tuskan",
+    "g": "那次谈判突然被中断了",
+    "p": 821,
+    "lvl": 2,
+    "ex": "ia  tuskan kontrak sewa-menyewa secara sepihak",
+    "exc": "他单"
+  },
+  "usulkalian": {
+    "w": "usulkalian",
+    "g": "我们不能接受你们的建议",
+    "p": 461,
+    "lvl": 2
+  },
+  "utkberfoya-foya": {
+    "w": "utkberfoya-foya",
+    "g": "他为奢侈的生活把财产挥霍光了",
+    "p": 632,
+    "lvl": 2
+  },
+  "utkdijadikanmatakail": {
+    "w": "utkdijadikanmatakail",
+    "g": "他正在把铁丝弯成鱼钩",
+    "p": 129,
+    "lvl": 2
+  },
+  "utkdiperjalanan": {
+    "w": "utkdiperjalanan",
+    "g": "他备齐了路上要用的食物和衣服",
+    "p": 620,
+    "lvl": 2
+  },
+  "waitu": {
+    "w": "waitu",
+    "g": "他对那事件作了透彻详尽的说明",
+    "p": 1126,
+    "lvl": 2
+  },
+  "waktuhampirsatujam": {
+    "w": "waktuhampirsatujam",
+    "g": "他说话滔滔不绝，占去了将近一个小时的时间",
+    "p": 972,
+    "lvl": 2
+  },
+  "walaupunsudahkalah": {
+    "w": "walaupunsudahkalah",
+    "g": "尽管失败了他还死不认输",
+    "p": 720,
+    "lvl": 2
+  },
+  "wannya": {
+    "w": "wannya",
+    "g": "他被对方用胳膊肘撞倒了",
+    "p": 961,
+    "lvl": 2
+  },
+  "wiraygbersalah": {
+    "w": "wiraygbersalah",
+    "g": "他宣读了给三名犯错误的军官降职的决定",
+    "p": 1128,
+    "lvl": 2
+  }
+}

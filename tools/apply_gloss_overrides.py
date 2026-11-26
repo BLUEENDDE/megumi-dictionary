@@ -1,91 +1,108 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""释义修订：把评审表（xlsx）里的「建议释义」写进词库，并记进 gloss_overrides.json。
+"""释义修订 / 词条删除：把评审表的结果写进词库，并记进 gloss_overrides.json。
 
-完整词库不进仓库（本地用 skip-worktree 挂着），所以逐条修正记在 overrides 里，
-换机器、重装数据之后跑一遍就能复原。
+完整词库不进仓库（本地用 skip-worktree 挂着），所以逐条修正与删除都记在 overrides 里，
+换机器、重装数据之后跑一遍就能复原。删掉的词条整条存进 tools/deleted_entries.json。
 
 用法:
-    python tools/apply_gloss_overrides.py --import-xlsx 评审表.xlsx   # 先把表并入 overrides
-    python tools/apply_gloss_overrides.py --check                     # 看会改什么
-    python tools/apply_gloss_overrides.py                             # 写回 dictionary.json
+    # 1) 评审表 → overrides（默认看「建议释义」列，可用 --gloss-column 指定别的列）
+    python tools/apply_gloss_overrides.py --import-xlsx 评审表.xlsx
+    python tools/apply_gloss_overrides.py --import-xlsx 修订表.xlsx --gloss-column "当前释义"
+
+    # 2) 对照原表，把「原表里有、修订表里没有」的词标记为删除
+    python tools/apply_gloss_overrides.py --delete-missing 原表.xlsx
+
+    # 3) 应用（改释义 + 删词条）
+    python tools/apply_gloss_overrides.py --check
+    python tools/apply_gloss_overrides.py
+    python tools/apply_gloss_overrides.py --restore     # 把删掉的词条放回去
 """
 
 import argparse
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DICT = os.path.join(ROOT, 'assets', 'dictionary.json')
 OVERRIDES = os.path.join(ROOT, 'tools', 'gloss_overrides.json')
+DELETED = os.path.join(ROOT, 'tools', 'deleted_entries.json')
 SAMPLE_HINT = 200  # 仓库里的示例词库只有几十条，正常数据是 4 万多条
 
-
-def load_overrides():
-    with open(OVERRIDES, encoding='utf-8') as fh:
-        raw = json.load(fh)
-    raw.setdefault('fixes', [])
-    return raw
+UNDECIDABLE = '无法确定'
+UNDECIDABLE_HINT = re.compile(r'无法(确认|扫描|确定|可靠确定)|暂不填写')
 
 
-def save_overrides(obj):
-    with open(OVERRIDES, 'w', encoding='utf-8', newline='\n') as fh:
+def load_json(path, default):
+    if not os.path.exists(path):
+        return default
+    with open(path, encoding='utf-8') as fh:
+        return json.load(fh)
+
+
+def save_json(path, obj):
+    with open(path, 'w', encoding='utf-8', newline='\n') as fh:
         json.dump(obj, fh, ensure_ascii=False, indent=2)
         fh.write('\n')
 
 
-def import_xlsx(path, source_label, dict_index):
-    """读评审表：列名里找「词」和「建议释义」，空值跳过，「删」视为删除建议不写入。"""
+def read_sheet(path, gloss_column=None):
+    """读评审表，返回 [(word, gloss)]；列名找「词」和释义列。"""
     from openpyxl import load_workbook
 
     wb = load_workbook(path, data_only=True)
-    sheet = None
     for ws in wb.worksheets:
         header = [str(c).strip() if c is not None else '' for c in
                   next(ws.iter_rows(min_row=1, max_row=1, values_only=True))]
-        if any(h == '词' for h in header) and any('建议释义' in h for h in header):
-            sheet = ws
-            break
-    if sheet is None:
-        raise SystemExit('没找到含「词」「建议释义」表头的工作表：%s' % path)
+        if '词' not in header:
+            continue
+        w_col = header.index('词')
+        if gloss_column:
+            g_col = next((i for i, h in enumerate(header) if gloss_column in h), None)
+            if g_col is None:
+                raise SystemExit('表里没有包含「%s」的列，实际表头：%s' % (gloss_column, header))
+        else:
+            g_col = next((i for i, h in enumerate(header) if '建议释义' in h), None)
+            if g_col is None:
+                raise SystemExit('表里没有「建议释义」列，可用 --gloss-column 指定，实际表头：%s' % header)
 
-    header = [str(c).strip() if c is not None else '' for c in
-              next(sheet.iter_rows(min_row=1, max_row=1, values_only=True))]
-    w_col = header.index('词')
-    g_col = next(i for i, h in enumerate(header) if '建议释义' in h)
-    action_col = header.index('处理方式') if '处理方式' in header else None
+        out = []
+        for row in ws.iter_rows(min_row=2, values_only=True):
+            if not row or w_col >= len(row):
+                continue
+            word = str(row[w_col]).strip() if row[w_col] is not None else ''
+            gloss = str(row[g_col]).strip() if g_col < len(row) and row[g_col] is not None else ''
+            if word:
+                out.append((word, gloss))
+        return out
+    raise SystemExit('没找到含「词」表头的工作表：%s' % path)
 
-    data = load_overrides()
+
+def normalize(gloss):
+    """把「无法确认…」「疑似 OCR 残缺，无法确定」这类批注统一成「无法确定」。"""
+    if not gloss:
+        return ''
+    if UNDECIDABLE_HINT.search(gloss) and len(gloss) > 9:
+        return UNDECIDABLE
+    return gloss
+
+
+def cmd_import(path, gloss_column, source):
+    data = load_json(OVERRIDES, {'说明': '', 'fixes': [], 'deletes': []})
+    data.setdefault('fixes', [])
     by_word = {f['w']: f for f in data['fixes']}
-    added = updated = skipped_empty = deletions = missing = 0
-
-    for row in sheet.iter_rows(min_row=2, values_only=True):
-        if not row or w_col >= len(row):
-            continue
-        word = str(row[w_col]).strip() if row[w_col] is not None else ''
-        gloss = str(row[g_col]).strip() if g_col < len(row) and row[g_col] is not None else ''
-        if not word:
-            continue
+    entries = read_sheet(path, gloss_column)
+    added = updated = skipped = undecidable = 0
+    for word, gloss in entries:
+        gloss = normalize(gloss)
         if not gloss:
-            skipped_empty += 1
+            skipped += 1
             continue
-        if gloss in ('删', '删除', '删掉') or gloss.startswith('删'):
-            deletions += 1
-            print('  [跳过] %s 标了删除，未写入（删条目要单独确认）' % word)
-            continue
-        if dict_index.get(word) is None:
-            missing += 1
-            print('  [找不到] %s 不在词库里' % word)
-            continue
-
-        old = dict_index[word][0].get('g', '')
-        rec = {
-            'w': word,
-            'g': gloss,
-            'why': '按《%s》逐条确认' % source_label,
-            'old': old,
-        }
+        if gloss == UNDECIDABLE:
+            undecidable += 1
+        rec = {'w': word, 'g': gloss, 'why': '按《%s》确认' % source}
         if word in by_word:
             by_word[word].update(rec)
             updated += 1
@@ -93,20 +110,59 @@ def import_xlsx(path, source_label, dict_index):
             data['fixes'].append(rec)
             by_word[word] = rec
             added += 1
+    save_json(OVERRIDES, data)
+    print('导入 %s：新增 %d、更新 %d、空值 %d（其中记为「无法确定」%d）'
+          % (os.path.basename(path), added, updated, skipped, undecidable))
+    return 0
 
-    data['说明'] = data.get('说明') or ''
-    save_overrides(data)
-    print('导入 %s：新增 %d、更新 %d、空建议 %d、删除标记 %d、词库中找不到 %d'
-          % (os.path.basename(path), added, updated, skipped_empty, deletions, missing))
+
+def read_words(path):
+    """只读「词」列，用来做原表/修订表的差集。"""
+    from openpyxl import load_workbook
+
+    wb = load_workbook(path, data_only=True)
+    for ws in wb.worksheets:
+        header = [str(c).strip() if c is not None else '' for c in
+                  next(ws.iter_rows(min_row=1, max_row=1, values_only=True))]
+        if '词' not in header:
+            continue
+        c = header.index('词')
+        words = []
+        for row in ws.iter_rows(min_row=2, values_only=True):
+            if row and c < len(row) and row[c] is not None and str(row[c]).strip():
+                words.append(str(row[c]).strip())
+        return words
+    raise SystemExit('没找到含「词」表头的工作表：%s' % path)
+
+
+def cmd_delete_missing(original_path, source):
+    data = load_json(OVERRIDES, {'说明': '', 'fixes': [], 'deletes': []})
+    keep = {f['w'] for f in data.get('fixes', [])}
+    words = read_words(original_path)
+    missing = [w for w in words if w not in keep]
+    data['deletes'] = [{'w': w, 'why': '不在《%s》里，判为 OCR 例词/残词' % source} for w in missing]
+    save_json(OVERRIDES, data)
+    print('原表 %d 条，修订表保留 %d 条，标记删除 %d 条'
+          % (len(words), len(words) - len(missing), len(missing)))
     return 0
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--check', action='store_true')
-    ap.add_argument('--import-xlsx', metavar='XLSX', help='把评审表并入 gloss_overrides.json')
-    ap.add_argument('--source', default='', help='评审表名称，写进 why')
+    ap.add_argument('--import-xlsx', metavar='XLSX')
+    ap.add_argument('--gloss-column', default='', help='释义所在列名（默认含「建议释义」的列）')
+    ap.add_argument('--delete-missing', metavar='ORIGINAL_XLSX', help='删掉原表里有、修订表里没有的词')
+    ap.add_argument('--restore', action='store_true', help='把 deleted_entries.json 里的词条放回去')
+    ap.add_argument('--source', default='')
     args = ap.parse_args()
+
+    if args.import_xlsx:
+        return cmd_import(args.import_xlsx, args.gloss_column,
+                          args.source or os.path.splitext(os.path.basename(args.import_xlsx))[0])
+    if args.delete_missing:
+        return cmd_delete_missing(args.delete_missing,
+                                  args.source or os.path.splitext(os.path.basename(args.delete_missing))[0])
 
     data = json.load(open(DICT, encoding='utf-8'))
     if len(data) < SAMPLE_HINT:
@@ -114,15 +170,26 @@ def main():
         print('      完整词库存放在本机开发副本里，这个脚本要在那份数据上跑。')
         return 1
 
+    if args.restore:
+        archive = load_json(DELETED, {})
+        have = {e['w'] for e in data}
+        back = [v for k, v in archive.items() if k not in have]
+        data.extend(back)
+        data.sort(key=lambda e: e['w'])
+        if back and not args.check:
+            with open(DICT, 'w', encoding='utf-8', newline='\n') as fh:
+                json.dump(data, fh, ensure_ascii=False, separators=(',', ':'))
+        print('从存档恢复 %d 条（存档共 %d 条）' % (len(back), len(archive)))
+        return 0
+
+    overrides = load_json(OVERRIDES, {'fixes': [], 'deletes': []})
+    fixes = overrides.get('fixes', [])
+    deletes = overrides.get('deletes', [])
+
     index = {}
     for e in data:
         index.setdefault(e['w'], []).append(e)
 
-    if args.import_xlsx:
-        source = args.source or os.path.splitext(os.path.basename(args.import_xlsx))[0]
-        return import_xlsx(args.import_xlsx, source, index)
-
-    fixes = load_overrides()['fixes']
     changed, missing, same = [], [], []
     for f in fixes:
         hits = index.get(f['w'])
@@ -133,23 +200,39 @@ def main():
             if e.get('g') == f['g']:
                 same.append(f['w'])
             else:
-                print('%s：%r → %r' % (f['w'], e.get('g'), f['g']))
+                if not args.check:
+                    print('%s：%r → %r' % (f['w'], e.get('g'), f['g']))
                 e['g'] = f['g']
                 changed.append(f['w'])
 
-    print('共 %d 条修正：改动 %d，已是目标值 %d，词库中找不到 %d %s'
+    del_words = {d['w'] for d in deletes}
+    removed = [e for e in data if e['w'] in del_words]
+    remain = [e for e in data if e['w'] not in del_words]
+
+    print('释义修正 %d 条：改动 %d，已是目标值 %d，词库中找不到 %d %s'
           % (len(fixes), len(changed), len(same), len(missing),
-             ('（%s）' % '、'.join(missing)) if missing else ''))
+             ('（%s）' % '、'.join(missing[:5])) if missing else ''))
+    print('词条删除 %d 条：命中 %d' % (len(deletes), len(removed)))
 
     if args.check:
+        for e in removed[:10]:
+            print('  - %s' % e['w'])
+        if len(removed) > 10:
+            print('  …共 %d 条' % len(removed))
         return 0
-    if changed:
-        if os.path.exists(DICT + '.bak'):
-            os.remove(DICT + '.bak')
+
+    if removed:
+        archive = load_json(DELETED, {})
+        for e in removed:
+            archive[e['w']] = e
+        save_json(DELETED, archive)
+        print('已存档到 tools/deleted_entries.json（累计 %d 条）' % len(archive))
+
+    if changed or removed:
         os.replace(DICT, DICT + '.bak')
         with open(DICT, 'w', encoding='utf-8', newline='\n') as fh:
-            json.dump(data, fh, ensure_ascii=False, separators=(',', ':'))
-        print('已写回 %s（原文件备份为 dictionary.json.bak）' % DICT)
+            json.dump(remain, fh, ensure_ascii=False, separators=(',', ':'))
+        print('已写回 %s：%d → %d 条（备份 dictionary.json.bak）' % (DICT, len(data), len(remain)))
     return 0
 
 
