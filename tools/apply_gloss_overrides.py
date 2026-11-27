@@ -233,6 +233,32 @@ def main():
         with open(DICT, 'w', encoding='utf-8', newline='\n') as fh:
             json.dump(remain, fh, ensure_ascii=False, separators=(',', ':'))
         print('已写回 %s：%d → %d 条（备份 dictionary.json.bak）' % (DICT, len(data), len(remain)))
+
+    # 语素拆解 / 词族补丁（同样是 skip-worktree 的本地数据，靠这里复原）
+    affix_patch = overrides.get('affixes') or {}
+    if affix_patch:
+        path = os.path.join(ROOT, 'assets', 'affixes.json')
+        aff = json.load(open(path, encoding='utf-8'))
+        for word, val in affix_patch.items():
+            aff[word] = val
+        with open(path, 'w', encoding='utf-8', newline='\n') as fh:
+            json.dump(aff, fh, ensure_ascii=False, separators=(',', ':'))
+        print('affixes 补丁 %d 条' % len(affix_patch))
+
+    families_add = overrides.get('families_add') or []
+    if families_add:
+        path = os.path.join(ROOT, 'assets', 'families.json')
+        fam = json.load(open(path, encoding='utf-8'))
+        have = {f.get('r') for f in fam}
+        added = 0
+        for fam_item in families_add:
+            if fam_item.get('r') not in have:
+                fam.append(fam_item)
+                added += 1
+        with open(path, 'w', encoding='utf-8', newline='\n') as fh:
+            json.dump(fam, fh, ensure_ascii=False, indent=1)
+            fh.write('\n')
+        print('families 补丁：新增 %d 族' % added)
     return 0
 
 

@@ -2543,7 +2543,7 @@
  {
   "w": "mendapatkan",
   "pos": "动",
-  "g": "去见；得到",
+  "g": "让我获得",
   "ex": "Saya mendapatkan buku itu.",
   "exc": "我去见那本书。"
  },
@@ -4888,7 +4888,7 @@
  {
   "w": "sehingga",
   "pos": "连",
-  "g": "以至于，使",
+  "g": "以至于，从而，使得",
   "ex": "Itu sehingga juga.",
   "exc": "那也是以至于。"
  },
