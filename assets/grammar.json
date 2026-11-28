@@ -1244,6 +1244,67 @@
   "related": []
  },
  {
+  "id": "dengan-adj",
+  "book": "新编印尼语（语法）",
+  "cat": "句型",
+  "related": [
+   "b2-p005"
+  ],
+  "title": "dengan + 形容词：状语与方式",
+  "summary": "dengan 后面接形容词，表示「以……的方式 / ……地」；形容词本身不能直接修饰动词。",
+  "body": "【形式】dengan + 形容词（表示方式、态度）；dengan + 名词则表示工具、伴随对象。\n【意思】相当于中文的「……地」「以……的方式」：dengan cepat 快速地、dengan baik 好好地、dengan sopan 礼貌地。\n【位置】放在动词或动词短语之后：\n· Ia menjawab dengan sopan.（他礼貌地回答。）\n· Mereka bekerja dengan rajin.（他们勤奋地工作。）\n【对比】\n· 印尼语形容词不能像英语 -ly 那样直接当状语：不说「Dia menjawab sopan」，要说 Dia menjawab dengan sopan。\n· 口语里也常用重叠式表示方式或程度：hati-hati（小心地）、pelan-pelan（慢慢地）。\n· 更书面时可换成 secara + 形容词：secara umum（一般来说）、secara resmi（正式地）。\n【常见搭配】\ndengan cepat 快速地 / dengan lambat 缓慢地 / dengan jelas 清楚地 / dengan mudah 容易地 / dengan hati-hati 小心地 / dengan senang hati 乐意地\n【注意】dengan 也可以表示工具或伴随（dengan gunting 用剪刀、dengan teman 和朋友一起），要看后面接的是形容词还是名词。",
+  "examples": [
+   {
+    "id": "Ia menjawab pertanyaan itu dengan sopan.",
+    "cn": "他礼貌地回答了那个问题。"
+   },
+   {
+    "id": "Tolong bicara dengan jelas.",
+    "cn": "请说清楚一些。"
+   },
+   {
+    "id": "Mereka bekerja dengan rajin.",
+    "cn": "他们勤奋地工作。"
+   },
+   {
+    "id": "Kami menyambut tamu dengan hangat.",
+    "cn": "我们热情地迎接客人。"
+   },
+   {
+    "id": "Pelajar itu menulis dengan hati-hati.",
+    "cn": "那个学生小心地写字。"
+   },
+   {
+    "id": "Dengan senang hati.",
+    "cn": "乐意之至。"
+   }
+  ],
+  "practice": [
+   {
+    "q": "Ia menjawab pertanyaan itu ___ sopan.（他礼貌地回答了那个问题。）",
+    "options": [
+     "dengan",
+     "di",
+     "ke",
+     "dari"
+    ],
+    "answer": "dengan",
+    "why": "形容词 sopan 作状语修饰 menjawab，前面要加 dengan：menjawab dengan sopan。di、ke、dari 都不能这样用。"
+   },
+   {
+    "q": "下面哪句是对的？",
+    "options": [
+     "Dia menjawab dengan sopan.",
+     "Dia menjawab sopan.",
+     "Dia sopan menjawab.",
+     "Dia menjawab yang sopan."
+    ],
+    "answer": "Dia menjawab dengan sopan.",
+    "why": "印尼语形容词不能直接当状语，要加 dengan；yang sopan 会把形容词变成定语，意思变了。"
+   }
+  ]
+ },
+ {
   "id": "b2-s010",
   "book": "新编基础印尼语二（语法）",
   "cat": "句型",
