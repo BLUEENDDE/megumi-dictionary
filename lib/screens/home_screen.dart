@@ -42,7 +42,7 @@ class HomeScreenState extends State<HomeScreen> {
   String? _levelCacheKey;
   int? _cLearned;
   int? _cMastered;
-  int? _cDue;
+  int? _cReview;
 
   ProgressStore get _progress => widget.progress;
 
@@ -77,7 +77,7 @@ class HomeScreenState extends State<HomeScreen> {
   void _recount() {
     _cLearned = null;
     _cMastered = null;
-    _cDue = null;
+    _cReview = null;
   }
 
   void _onSearch(String value) {
@@ -145,9 +145,10 @@ class HomeScreenState extends State<HomeScreen> {
           .where((e) => _progress.isMastered(_wid(e.word)))
           .length;
 
-  int get _dueCount =>
-      _cDue ??= _levelWords
-          .where((e) => _progress.statFor(_wid(e.word)).isDue)
+  /// 复习 = 这一册里学过的词。复习之后不从这里移走，可以反复练。
+  int get _reviewCount =>
+      _cReview ??= _levelWords
+          .where((e) => _progress.statFor(_wid(e.word)).learned)
           .length;
 
   List<DictEntry> _unlearnedWords(int count) {
@@ -160,14 +161,10 @@ class HomeScreenState extends State<HomeScreen> {
     return out;
   }
 
-  List<DictEntry> _dueWords(int count) {
-    final out = <DictEntry>[];
-    for (final entry in _levelWords) {
-      if (_progress.statFor(_wid(entry.word)).isDue) out.add(entry);
-      if (out.length >= count) break;
-    }
-    return out;
-  }
+  /// 复习词表：所有学过的词，不按到期时间裁剪，也不分批。
+  List<DictEntry> _reviewWords() => _levelWords
+      .where((e) => _progress.statFor(_wid(e.word)).learned)
+      .toList();
 
   Future<void> _runQuiz(List<DictEntry> words, {bool isReview = false}) async {
     if (words.isEmpty) return;
@@ -191,16 +188,16 @@ class HomeScreenState extends State<HomeScreen> {
       _toast(_emptyListHint);
       return;
     }
-    final due = _dueWords(SettingsStore.learnBatch.value);
-    if (due.isEmpty) {
-      _toast('这一册还没有到期的单词');
+    final reviewWords = _reviewWords();
+    if (reviewWords.isEmpty) {
+      _toast('这一册还没有学过的单词');
       return;
     }
     Navigator.of(context).push(
       fadeUpRoute(
         ReviewListScreen(
           title: _listName,
-          words: due,
+          words: reviewWords,
           pool: _quizPool,
           store: _progress,
         ),
@@ -345,7 +342,7 @@ class HomeScreenState extends State<HomeScreen> {
     final p = context.pal;
     final learned = _learnedCount;
     final mastered = _masteredCount;
-    final due = _dueCount;
+    final review = _reviewCount;
     final total = _levelWords.length;
     final batch = SettingsStore.learnBatch.value.clamp(1, 100);
     final words = _unlearnedWords(batch);
@@ -386,7 +383,7 @@ class HomeScreenState extends State<HomeScreen> {
                 controller: _cards,
                 children: [
                   _SummaryCard(
-                    due: due,
+                    reviewCount: review,
                     learned: learned,
                     mastered: mastered,
                     total: total,
@@ -505,7 +502,7 @@ class HomeScreenState extends State<HomeScreen> {
 }
 
 class _SummaryCard extends StatelessWidget {
-  final int due;
+  final int reviewCount;
   final int learned;
   final int mastered;
   final int total;
@@ -517,7 +514,7 @@ class _SummaryCard extends StatelessWidget {
   final VoidCallback onPickList;
 
   const _SummaryCard({
-    required this.due,
+    required this.reviewCount,
     required this.learned,
     required this.mastered,
     required this.total,
@@ -682,7 +679,7 @@ class _SummaryCard extends StatelessWidget {
                     ),
                     onPressed: onReview,
                     child: Text(
-                      due > 0 ? '复习 $due' : '复习',
+                      reviewCount > 0 ? '复习 $reviewCount' : '复习',
                       style: const TextStyle(
                         fontSize: 15,
                         fontWeight: FontWeight.w700,
