@@ -83,14 +83,41 @@ class FamilyStore {
     }
   }
 
+  /// 词族里的释义以当前词典为准。
+  ///
+  /// families.json / word_families.dart 里存的释义是编这份数据时的快照，
+  /// 词典后来改过的释义（比如 melakukan）不会自动跟着变；这里在打开词族时
+  /// 用词典里的最新释义覆盖一遍，找不到才退回族里存的值。
+  static WordFamily _withLatestGloss(WordFamily family) {
+    final rootGloss = Dictionary.entryOf(family.root)?.gloss;
+    final members = <DerivedWord>[];
+    for (final m in family.members) {
+      final latest = Dictionary.entryOf(m.form)?.gloss;
+      members.add(DerivedWord(
+        form: m.form,
+        affix: m.affix,
+        gloss: (latest != null && latest.trim().isNotEmpty) ? latest : m.gloss,
+        note: m.note,
+      ));
+    }
+    return WordFamily(
+      root: family.root,
+      rootGloss: (rootGloss != null && rootGloss.trim().isNotEmpty)
+          ? rootGloss
+          : family.rootGloss,
+      rootNote: family.rootNote,
+      members: members,
+    );
+  }
+
   /// 先找手工整理的词族，再找自动归并的，最后按语素现拼一个。
   static WordFamily? familyOf(String word) {
     final curated = familyForWord(word);
-    if (curated != null) return curated;
+    if (curated != null) return _withLatestGloss(curated);
 
     // 自动归并的词族：word 可能是词根，也可能是派生词，两种情况都查一遍。
     final packed = _families[word] ?? _families[_rootOf[word] ?? ''];
-    if (packed != null) return packed;
+    if (packed != null) return _withLatestGloss(packed);
 
     final root = _rootOf[word] ?? _wordRoot[word] ?? word;
     final forms = _rootForms[root];

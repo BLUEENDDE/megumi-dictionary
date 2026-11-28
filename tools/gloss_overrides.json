@@ -2308,6 +2308,36 @@
       "g": "关门了",
       "why": "用户指定（2026-11-27）",
       "old": "[语]闭连音"
+    },
+    {
+      "w": "melakukan",
+      "g": "进行",
+      "why": "用户指定（2026-11-28）",
+      "old": "做心脏手术户体解剖"
+    },
+    {
+      "w": "jangan",
+      "g": "不要",
+      "why": "用户指定（2026-11-28）",
+      "old": "与客人谈话不要用"
+    },
+    {
+      "w": "dukungan",
+      "g": "支持，支援",
+      "why": "用户指定（2026-11-28）",
+      "old": "背的东西"
+    },
+    {
+      "w": "mendukung",
+      "g": "支持；背，扛",
+      "why": "用户指定（2026-11-28）",
+      "old": "背驮"
+    },
+    {
+      "w": "pendukung",
+      "g": "支持者",
+      "why": "用户指定（2026-11-28）",
+      "old": "配角"
     }
   ],
   "deletes": [
@@ -4676,6 +4706,30 @@
     "adanya": [
       "ada",
       "-nya"
+    ],
+    "melakukan": [
+      "laku",
+      "meN--kan"
+    ],
+    "memperlakukan": [
+      "laku",
+      "memper--kan"
+    ],
+    "mendukung": [
+      "dukung",
+      "meN-"
+    ],
+    "dukungan": [
+      "dukung",
+      "-an"
+    ],
+    "pendukung": [
+      "dukung",
+      "peN-"
+    ],
+    "didukung": [
+      "dukung",
+      "di-"
     ]
   },
   "families_add": [
@@ -4707,6 +4761,32 @@
           "w": "keadaan",
           "a": "ke--an",
           "g": "情况，状况，情形，状态"
+        }
+      ]
+    },
+    {
+      "r": "dukung",
+      "rg": "支撑；支持",
+      "m": [
+        {
+          "w": "mendukung",
+          "a": "meN-",
+          "g": "支持；背，扛"
+        },
+        {
+          "w": "dukungan",
+          "a": "-an",
+          "g": "支持，支援"
+        },
+        {
+          "w": "pendukung",
+          "a": "peN-",
+          "g": "支持者"
+        },
+        {
+          "w": "didukung",
+          "a": "di-",
+          "g": "被支持"
         }
       ]
     }
