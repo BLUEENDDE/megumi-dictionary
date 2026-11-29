@@ -20,7 +20,7 @@ WORDS = [
 ("pariwisata", "名词", "旅游业", 12, "Bali pusat pariwisata Indonesia.", "巴厘岛是印尼的旅游中心。", "pariwisata 表「旅游业」，由 wisata「旅游」加 pari- 构成。"),
 ("pasar", "名词", "市场", 8, "Ibu membeli sayur di pasar.", "妈妈在市场买菜。", "pasar 表「市场」，di pasar「在市场」；pasar tradisional「传统市场」。"),
 ("paspor", "名词", "护照", 14, "Saya mengurus paspor di kantor imigrasi.", "我在移民局办理护照。", "paspor 表「护照」，mengurus paspor「办理护照」。"),
-("pasta gigi", "复合名词", "牙膏", 6, "Dia menggosok gigi dengan pasta gigi.", "他用牙膏刷牙。", "pasta gigi「牙膏」，gigi「牙齿」；sikat gigi「牙刷」。"),
+("pasta gigi", "复合名词", "牙膏", 9, "Dia menggosok gigi dengan pasta gigi.", "他用牙膏刷牙。", "pasta gigi「牙膏」，gigi「牙齿」；sikat gigi「牙刷」。"),
 ("pasti", "形容词", "一定的，确定的，肯定的", 9, "Dia pasti datang hari ini.", "他今天一定来。", "pasti 表「肯定」，置于动词前表确定性。"),
 ("pas", "形容词", "刚好的，合适的", 7, "Baju ini pas untuk saya.", "这件衣服我穿正合适。", "pas 表「正好、合适」，口语常用。"),
 ("pecel", "名词", "凉拌菜（爪哇沙拉）", 13, "Pecel ini rasanya pedas.", "这凉拌菜味道辣。", "pecel 是印尼传统凉拌菜，配花生酱。"),

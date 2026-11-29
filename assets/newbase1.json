@@ -1008,15 +1008,6 @@
   "gr": "tinggi 表「高」，反义词 rendah「低」。"
  },
  {
-  "w": "pasta gigi",
-  "pos": "复合名词",
-  "g": "牙膏",
-  "lesson": "第6课",
-  "ex": "Dia menggosok gigi dengan pasta gigi.",
-  "exc": "他用牙膏刷牙。",
-  "gr": "pasta gigi「牙膏」，gigi「牙齿」；sikat gigi「牙刷」。"
- },
- {
   "w": "bagaimana",
   "pos": "疑问副词",
   "g": "怎么样",
@@ -2608,6 +2599,15 @@
   "ex": "Dia paling tinggi di kelas.",
   "exc": "他是班里最高的。",
   "gr": "paling 表「最」，构成最高级：paling + 形容词。"
+ },
+ {
+  "w": "pasta gigi",
+  "pos": "复合名词",
+  "g": "牙膏",
+  "lesson": "第9课",
+  "ex": "Dia menggosok gigi dengan pasta gigi.",
+  "exc": "他用牙膏刷牙。",
+  "gr": "pasta gigi「牙膏」，gigi「牙齿」；sikat gigi「牙刷」。"
  },
  {
   "w": "pasti",
