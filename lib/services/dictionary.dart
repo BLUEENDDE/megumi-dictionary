@@ -162,7 +162,7 @@ class Dictionary {
     return [...prefix, ...contains].take(limit).toList();
   }
 
-  /// 《新编基础印尼语一》的 460 条生词
+  /// 《新编基础印尼语一》的生词，由 tools/build_newbase1.py 从教材词汇数据库生成
   static List<DictEntry> _newBase1 = const [];
 
   /// 《新编基础印尼语二》的生词

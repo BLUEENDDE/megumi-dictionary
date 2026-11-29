@@ -2,6 +2,21 @@
 
 生成 `assets/` 里数据的脚本。跑之前先看这一页，比翻历史脚本快。
 
+## 教材词库：《新编基础印尼语一（单词）》
+
+```powershell
+python scripts\build_db.py            # data_1~4.py → export/新编基础印尼语一（单词）-词汇数据库.xlsx
+python tools\build_newbase1.py --check # 只统计：条数、课次分布、缺字段、重复词
+python tools\build_newbase1.py         # 生成 assets/newbase1.json（App 读的那份）
+```
+
+- 词条真身在 `scripts/data_1.py`（A–D）、`data_2.py`、`data_3.py`、`data_4.py`（2026-11-29 补的 17 条漏词）。
+- 每条是 `(词, 词性, 中文释义, 课次[int], 例句印尼语, 例句中文, 语法解释)`，一行一条。
+- xlsx 是生成物，**别手改**——改了也会被下一次 `build_db.py` 覆盖。要改词就改 data 文件。
+- 课次已按 13 页扫描件印刷体的括号数字重采过一遍（2026-11-29）；印刷体里跨多课的词条保留原值。
+- 同一拼写出现在多条时（如 `dalam` 介词/名词），`build_newbase1.py` 会合并成一条，
+  因为 App 的进度是按单词字符串作 key 的。
+
 ## 语法书：《新编基础印尼语二（语法）》
 
 ```powershell
