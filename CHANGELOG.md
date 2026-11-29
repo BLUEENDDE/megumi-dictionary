@@ -4,10 +4,12 @@ megumi辞書（印尼语背词 App）的变更记录，按日期倒序。
 
 仓库：https://github.com/BLUEENDDE/megumi-dictionary
 
-共 104 次提交。
+共 106 次提交。
 
 ## 2026-11-29
 
+- v3.44.4：overrides 支持 ex/exc；清掉 negeri/lewat 的残留例句 (`e656bc1`)
+- 更新 CHANGELOG（含 v3.44.3） (`8eca8a2`)
 - v3.44.3：negeri 释义改为「国家」（原为两条词条被 OCR 粘连） (`4863bd9`)
 - 更新 CHANGELOG（含 v3.44.2） (`a8de765`)
 - v3.44.2：lewat 释义改为「经过，通过」（原为 OCR 例句误当词义） (`b286746`)
