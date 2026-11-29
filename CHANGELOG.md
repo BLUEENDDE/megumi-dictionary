@@ -4,11 +4,35 @@ megumi辞書（印尼语背词 App）的变更记录，按日期倒序。
 
 仓库：https://github.com/BLUEENDDE/megumi-dictionary
 
-共 83 次提交。
+共 98 次提交。
+
+## 2026-11-29
+
+- v3.44.0：教材词库 460 增至 687（补 17 条印刷体漏词）；课次按教材重采 160 条 (`701e16b`)
+- 删掉 web 平台骨架：项目只保留 Android（网页版已废弃） (`1dc7418`)
+- 删掉网页版：site/ 目录、README 里的说明、.gitignore 的 site/data 条目 (`9f860a5`)
+
+## 2026-11-28
+
+- v3.43.2：语法新增「dengan + 形容词」；补 release 包 INTERNET 权限 (`5117dba`)
+- v3.43.1：词族释义跟随词典；改 melakukan/jangan/mendukung 等释义；新增 dukung 词族 (`dc8eafd`)
+- 复习改为「学过的词」：数量与列表一致，复习后不消失；tutup→关门了 (`a7728cb`)
+
+## 2026-11-27
+
+- tutup 释义改为「关门」；3.42.4 (`2b451cb`)
+- 改 7 条释义（negara/tarik/sewa/mendapatkan/sehingga/mengadakan/diadakan），mengadakan 词根接回 ada (`262f791`)
+- sebelah 释义改为「旁边」；3.42.2 (`058a49b`)
 
 ## 2026-11-26
 
-- 修两条 OCR 坏掉的释义：merupakan → 是、bekerja → 工作；3.41.1 (`e54f3d4`)
+- v3.42.1：补最后 12 条教材词（缩写、习语、连词结构） (`f192ba2`)
+- v3.42.0：词库清理完成，教材词表清掉 20 条残片 (`4b75893`)
+- 教材词表补 77 个词汇总表重扫描缺词（971 → 1047） (`eb6ccc9`)
+- 教材词表补 18 个重扫描新增词（953 → 971） (`9ae707a`)
+- 词库清理：121 条句子式释义改成真词义，587 条 OCR 例词/残词删除 (`8d1137d`)
+- 词库释义修订：253 条坏释义按评审表补齐 (`1ca4e14`)
+- 修两条 OCR 坏掉的释义：merupakan → 是、bekerja → 工作；3.41.1 (`67e262c`)
 
 ## 2026-11-25
 
