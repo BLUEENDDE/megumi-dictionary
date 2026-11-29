@@ -197,13 +197,20 @@ def main():
             missing.append(f['w'])
             continue
         for e in hits:
-            if e.get('g') == f['g']:
-                same.append(f['w'])
-            else:
+            touched = False
+            if e.get('g') != f['g']:
                 if not args.check:
                     print('%s：%r → %r' % (f['w'], e.get('g'), f['g']))
                 e['g'] = f['g']
-                changed.append(f['w'])
+                touched = True
+            # 可选：顺带清理/改写例句字段（OCR 常把别条的例句粘到本条）
+            for key in ('ex', 'exc'):
+                if key in f and e.get(key) != f[key]:
+                    if not args.check:
+                        print('%s.%s：%r → %r' % (f['w'], key, e.get(key), f[key]))
+                    e[key] = f[key]
+                    touched = True
+            (changed if touched else same).append(f['w'])
 
     del_words = {d['w'] for d in deletes}
     removed = [e for e in data if e['w'] in del_words]

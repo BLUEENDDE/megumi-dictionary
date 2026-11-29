@@ -70,6 +70,9 @@ python tools/apply_gloss_overrides.py --restore  # 误删了？从 deleted_entri
 ```
 
 - 表里「建议释义」为空跳过；写「删」的只统计不执行。
+- `fixes` 里可带可选的 `ex` / `exc` 字段，会一并改写例句；传空串即清掉。
+  OCR 常把邻条的例句粘到本条名下（例如 `negeri` 挂着「他表演瓶子内壁画的」），
+  这种就写 `{"w": "...", "g": "...", "ex": "", "exc": ""}` 一次处理干净。
 - 「无法确认 / 疑似 OCR 残缺，无法确定」这类批注统一写成 **无法确定**。
 - 删掉的词条整条存进 `tools/deleted_entries.json`，随时可 `--restore`。
 - 每条修正记 `w` / `g` / `why` / `old`，换了机器重装数据后跑一遍即可复原。
