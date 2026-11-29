@@ -4,10 +4,12 @@ megumi辞書（印尼语背词 App）的变更记录，按日期倒序。
 
 仓库：https://github.com/BLUEENDDE/megumi-dictionary
 
-共 100 次提交。
+共 102 次提交。
 
 ## 2026-11-29
 
+- v3.44.2：lewat 释义改为「经过，通过」（原为 OCR 例句误当词义） (`b286746`)
+- 更新 CHANGELOG（含 v3.44.1） (`17f0b4d`)
 - v3.44.1：pasta gigi 课次改为第9课（OCR 把 9 认成 6） (`2ff69c4`)
 - 更新 CHANGELOG（含 v3.44.0） (`507bed8`)
 - v3.44.0：教材词库 460 增至 687（补 17 条印刷体漏词）；课次按教材重采 160 条 (`701e16b`)
