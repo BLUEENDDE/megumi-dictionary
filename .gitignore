@@ -52,3 +52,6 @@ app.*.map.json
 
 # 评审用的中间表格（成品与修正记录在 tools/source/ 和 gloss_overrides.json）
 /docs/*.xlsx
+
+# ���ݽű��ı��ر���
+assets/*.bak
