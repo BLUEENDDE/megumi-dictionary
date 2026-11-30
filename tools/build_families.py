@@ -59,6 +59,33 @@ def ok_rg(text):
     return True
 
 
+def repair_root(root, affix, dic):
+    """语素拆解有时把后缀留在词根里（keairan → 词根记成 airan + ke-）。
+
+    只在前缀型词缀、且词根以 -an / -kan 结尾、去掉后缀后是真词条时才修：
+    airan+ke- → air+ke--an。
+    """
+    # me-/pe- 被错拆：mengurus 拆成 ngurus + me-，实际是 meN- + urus
+    if affix.startswith(('me-', 'pe-')) and root.startswith(('ng', 'ny')) and root[2:] in dic:
+        head = 'me' if affix.startswith('me') else 'pe'
+        return root[2:], head + 'N' + affix[2:]
+    if not affix.endswith('-') and '--' in affix:
+        # 词缀两侧都有，如 ke--an / peN--an：词根若还带着后缀，说明拆解时漏拆了
+        for suf in ('-kan', '-an'):
+            if affix.endswith(suf) and root.endswith(suf[1:]):
+                stem = root[: -len(suf) + 1] if suf == '-kan' else root[:-2]
+                if len(stem) >= 3 and stem in dic:
+                    return stem, affix
+        return root, affix
+    if not affix.endswith('-'):
+        return root, affix
+    for suf in ('-kan', '-an'):
+        stem = root[: -len(suf) + 1] if suf == '-kan' else root[:-2]
+        if len(stem) >= 3 and root.endswith(suf[1:]) and stem in dic:
+            return stem, affix[:-1] + suf
+    return root, affix
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--check', action='store_true')
@@ -69,11 +96,19 @@ def main():
     old = load('families.json')
 
     groups = defaultdict(dict)       # root -> {form: affix}
+    repaired = 0
     for w, (root, aff) in affixes.items():
         if w == root or w not in dic:
             continue
         if aff in CLITICS or aff.endswith('-nya'):
             continue
+        # 很短的词根 + 单前缀 ke-/se-/per-，多半是把独立词误拆（kelak / selak / perlak）
+        if len(root) <= 3 and aff in ('ke-', 'se-', 'per-'):
+            continue
+        new_root, new_aff = repair_root(root, aff, dic)
+        if new_root != root:
+            repaired += 1
+            root, aff = new_root, new_aff
         groups[root][w] = aff
 
     old_rg = {}
@@ -84,7 +119,8 @@ def main():
         old_rg[r] = f.get('rg') or ''
         for m in f.get('m', []):
             w = (m.get('w') or '').strip()
-            if w and w in dic and w != r and m.get('a') not in CLITICS:
+            # 语素拆解里有的词以拆解结果为准（旧族的词根可能是拆错的），只用来补拆解里没有的
+            if w and w in dic and w != r and w not in affixes and m.get('a') not in CLITICS:
                 groups[r].setdefault(w, m.get('a') or '')
 
     families = []
