@@ -4,10 +4,15 @@ megumi辞書（印尼语背词 App）的变更记录，按日期倒序。
 
 仓库：https://github.com/BLUEENDDE/megumi-dictionary
 
-共 108 次提交。
+共 110 次提交。
+
+## 2026-11-30
+
+- v3.45.0：词族按全量语素拆解重排（1124→3706 族）；barua/atas 释义修正 (`d80cef6`)
 
 ## 2026-11-29
 
+- 更新 CHANGELOG（含 v3.44.4） (`9f05199`)
 - 修正设置页版本号（3.43.2 -> 3.44.4）；hidup 释义改「生活」并清掉残留例句 (`80f74c2`)
 - 更新 CHANGELOG（含 v3.44.4） (`c7deb3e`)
 - v3.44.4：overrides 支持 ex/exc；清掉 negeri/lewat 的残留例句 (`e656bc1`)
