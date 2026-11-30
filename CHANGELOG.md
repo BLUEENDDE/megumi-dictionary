@@ -4,10 +4,12 @@ megumi辞書（印尼语背词 App）的变更记录，按日期倒序。
 
 仓库：https://github.com/BLUEENDDE/megumi-dictionary
 
-共 113 次提交。
+共 115 次提交。
 
 ## 2026-11-30
 
+- v3.45.2：peminat 归入 minat 族；berseni/minat/seni 释义修正；词族释义改为以词库为准 (`1ba1b8c`)
+- 更新 CHANGELOG（含 v3.45.1） (`71e7209`)
 - v3.45.1：词族修补假词根（3,706→3,584 族 / 12,330 派生词）；修复 pubspec 与 app_info 的乱码 (`0e3216e`)
 - 不再跟踪 assets/*.bak 备份文件 (`a9b92d8`)
 - 更新 CHANGELOG（含 v3.45.0） (`736a1ea`)
