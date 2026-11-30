@@ -235,7 +235,24 @@ def main():
         save_json(DELETED, archive)
         print('已存档到 tools/deleted_entries.json（累计 %d 条）' % len(archive))
 
-    if changed or removed:
+    # 新增词条（词典里本来没有的，比如「pekerja keras」这种短语）
+    added_words = []
+    additions = overrides.get('additions') or []
+    for a in additions:
+        w = (a.get('w') or '').strip()
+        if not w or any(e['w'] == w for e in remain):
+            continue
+        rec = {'w': w, 'g': a.get('g', ''), 'p': a.get('p', 0), 'lvl': a.get('lvl', 2)}
+        for key in ('pos', 'ex', 'exc'):
+            if a.get(key):
+                rec[key] = a[key]
+        remain.append(rec)
+        added_words.append(w)
+    if added_words:
+        remain.sort(key=lambda e: e['w'].lower())
+        print('新增词条 %d 条：%s' % (len(added_words), '、'.join(added_words)))
+
+    if changed or removed or added_words:
         os.replace(DICT, DICT + '.bak')
         with open(DICT, 'w', encoding='utf-8', newline='\n') as fh:
             json.dump(remain, fh, ensure_ascii=False, separators=(',', ':'))

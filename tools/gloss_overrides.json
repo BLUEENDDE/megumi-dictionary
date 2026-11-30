@@ -2396,6 +2396,52 @@
       "g": "艺术",
       "why": "用户指定（2026-11-30）：berseni 的词根，释义原为「艺术界」",
       "old": "艺术界"
+    },
+    {
+      "w": "keras",
+      "g": "硬的；强烈的；努力的",
+      "why": "用户指定（2026-11-30）：原释义是 OCR 例句「他使劲一甩把门关上」",
+      "old": "他使劲一甩把门关上",
+      "ex": "",
+      "exc": ""
+    },
+    {
+      "w": "pekerja",
+      "g": "工人，工作者；做事的人",
+      "why": "用户指定（2026-11-30）：pekerja keras 的逐词拆解",
+      "old": "工人劳动者，工作者"
+    },
+    {
+      "w": "tolong",
+      "g": "麻烦你出个力（帮忙）；请求别人做某事时的客套",
+      "why": "用户指定（2026-11-30）：补语境用法",
+      "old": "帮助，救助",
+      "ex": "Tolong bantu saya sebentar.",
+      "exc": "麻烦你帮我一下。"
+    },
+    {
+      "w": "silakan",
+      "g": "您请便，您请用（许可、邀请对方做某事）",
+      "why": "用户指定（2026-11-30）：原释义是 OCR 串行「请进进人第二年」",
+      "old": "请进进人第二年",
+      "ex": "Silakan masuk dan duduk.",
+      "exc": "请进，请坐。"
+    },
+    {
+      "w": "menyilakan",
+      "g": "（他/我）请（某人）进去、坐下（陈述动作）",
+      "why": "用户指定（2026-11-30）：补语境用法；是陈述某人请某人，不是自己邀请",
+      "old": "请，敬请",
+      "ex": "Beliau menyilakan tamu masuk ke ruang tamu.",
+      "exc": "他请客人进客厅。"
+    },
+    {
+      "w": "kerja",
+      "g": "工作；活儿",
+      "why": "用户指定（2026-11-30）：pekerja keras 的词根，原释义「适合工作年龄的人」",
+      "old": "适合工作年龄的人",
+      "ex": "",
+      "exc": ""
     }
   ],
   "deletes": [
@@ -4749,45 +4795,9 @@
     }
   ],
   "affixes": {
-    "mengadakan": [
-      "ada",
-      "meN--kan"
-    ],
-    "diadakan": [
-      "ada",
-      "di--kan"
-    ],
-    "keadaan": [
-      "ada",
-      "ke--an"
-    ],
-    "adanya": [
-      "ada",
-      "-nya"
-    ],
-    "melakukan": [
-      "laku",
-      "meN--kan"
-    ],
-    "memperlakukan": [
-      "laku",
-      "memper--kan"
-    ],
-    "mendukung": [
-      "dukung",
-      "meN-"
-    ],
-    "dukungan": [
-      "dukung",
-      "-an"
-    ],
-    "pendukung": [
-      "dukung",
+    "peminat": [
+      "minat",
       "peN-"
-    ],
-    "didukung": [
-      "dukung",
-      "di-"
     ]
   },
   "families_add": [
@@ -4847,6 +4857,17 @@
           "g": "被支持"
         }
       ]
+    }
+  ],
+  "additions": [
+    {
+      "w": "pekerja keras",
+      "g": "勤奋的人，努力工作的人，拼搏者",
+      "pos": "名词短语",
+      "p": 0,
+      "lvl": 2,
+      "ex": "Dia pekerja keras yang tidak pernah mengeluh.",
+      "exc": "他是个从不抱怨的勤奋工作者。"
     }
   ]
 }
