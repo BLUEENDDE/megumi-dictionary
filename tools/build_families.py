@@ -127,9 +127,10 @@ def main():
     for root, members in groups.items():
         if root not in dic or len(members) < 2:
             continue
-        rg = old_rg.get(root) if ok_rg(old_rg.get(root)) else ''
-        if not rg:
-            rg = clean_gloss(dic[root].get('g', ''))
+        # 词根释义以词库为准（改 overrides 后重跑即同步），词库那条不可用时才退回旧族
+        rg = clean_gloss(dic[root].get('g', ''))
+        if not ok_rg(rg):
+            rg = old_rg.get(root) if ok_rg(old_rg.get(root)) else rg
         families.append({
             'r': root,
             'rg': rg,
