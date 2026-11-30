@@ -2,6 +2,20 @@
 
 生成 `assets/` 里数据的脚本。跑之前先看这一页，比翻历史脚本快。
 
+## 词族：families.json
+
+```powershell
+python tools\build_families.py --check   # 只统计：族数、规模分布、抽样 8 个族
+python tools\build_families.py           # 写回 assets/families.json（先存 .bak）
+```
+
+- 来源：`assets/affixes.json`（词 → [词根, 词缀]）按词根分组，词根释义取 `dictionary.json`；
+  旧 `families.json` 里校对过的词根释义优先保留，成员取并集。
+- 规则：词根必须在词库里；剔除纯属格词缀（`-nya` / `-ku` / `-mu` 等）；一个族至少 2 个派生词。
+- 现状（2026-11-30）：**3,706 族 / 12,251 个派生词**（重排前 1,124 族 / 4,290 条）。
+- **联动**：词根释义直接取自词库，所以先用 `apply_gloss_overrides.py` 改好释义、再重跑本脚本，
+  词族里那条释义就会跟着更新。
+
 ## 教材词库：《新编基础印尼语一（单词）》
 
 ```powershell
