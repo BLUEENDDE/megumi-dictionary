@@ -4,10 +4,12 @@ megumi辞書（印尼语背词 App）的变更记录，按日期倒序。
 
 仓库：https://github.com/BLUEENDDE/megumi-dictionary
 
-共 121 次提交。
+共 123 次提交。
 
 ## 2026-12-01
 
+- v3.45.6：词库批量清洗——删 349 条粘连假词、改 77 条句子释义、清约 2800 条坏例句 (`f5fc425`)
+- 更新 CHANGELOG（含 v3.45.5） (`605c171`)
 - v3.45.5：语法书二整体替换为 docs/新编基础印尼语二-语法数据库.json（149→86 条，4 分类） (`30f601c`)
 - 更新 CHANGELOG（含 v3.45.4） (`5b6d312`)
 - v3.45.4：negara/negeri/bangsa、kepada/pada、dulu、umum 释义与用法；新增 pada 词条 (`9f9f807`)
