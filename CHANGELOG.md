@@ -4,10 +4,15 @@ megumi辞書（印尼语背词 App）的变更记录，按日期倒序。
 
 仓库：https://github.com/BLUEENDDE/megumi-dictionary
 
-共 117 次提交。
+共 119 次提交。
+
+## 2026-12-01
+
+- v3.45.4：negara/negeri/bangsa、kepada/pada、dulu、umum 释义与用法；新增 pada 词条 (`9f9f807`)
 
 ## 2026-11-30
 
+- 更新 CHANGELOG（含 v3.45.3） (`3ebd3a6`)
 - v3.45.3：pekerja keras 新增词条；tolong/silakan/menyilakan 补语境；kerja/keras/pekerja 释义修正 (`ebf0fed`)
 - 更新 CHANGELOG（含 v3.45.2） (`4f9fcd9`)
 - v3.45.2：peminat 归入 minat 族；berseni/minat/seni 释义修正；词族释义改为以词库为准 (`1ba1b8c`)
