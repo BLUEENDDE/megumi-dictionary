@@ -1,0 +1,3447 @@
+{
+ "meta": {
+  "book": "新编基础印尼语二（语法）",
+  "source": "新编基础印度尼西亚语（2）",
+  "categories": [
+   "介词",
+   "连词",
+   "词缀",
+   "语法归纳"
+  ],
+  "note": "依据教材扫描件转录，忽略手写笔记与不相关内容；例句与说明忠于原文。"
+ },
+ "介词": [
+  {
+   "id": "di-001",
+   "term": "di",
+   "title": "在（静态地点或所在位置）",
+   "lesson": "第1、13、14课",
+   "explain": "di 表示静态地点或所在位置，可译为“在”。与表示移动方向的 ke 相对。",
+   "examples": [
+    {
+     "id": "Di Keraton Yogyakarta ada kompleks bangunan umum dan khusus.",
+     "cn": "日惹王宫里有公共和专用建筑群。"
+    },
+    {
+     "id": "Kita sekarang berada di kompleks bangunan umum.",
+     "cn": "我们现在位于公共建筑群。"
+    },
+    {
+     "id": "Di sana juga ada alun-alun?",
+     "cn": "那里也有广场吗？"
+    }
+   ]
+  },
+  {
+   "id": "ke-002",
+   "term": "ke",
+   "title": "到、向（移动方向、目的地或动作趋向）",
+   "lesson": "第1、13、14课",
+   "explain": "ke 表示移动方向、目的地或动作趋向，可译为“到、向”。与表示静态位置的 di 相对。",
+   "examples": [
+    {
+     "id": "Keraton Jogja masuk ke Daftar Warisan Dunia UNESCO pada tahun 1995.",
+     "cn": "日惹王宫于1995年列入联合国教科文组织世界遗产名录。"
+    },
+    {
+     "id": "Istana ini menghadap ke arah utara.",
+     "cn": "这座宫殿朝向北方。"
+    },
+    {
+     "id": "Kita berkunjung juga ke Keraton Jogja.",
+     "cn": "我们还参观了日惹王宫。"
+    }
+   ]
+  },
+  {
+   "id": "dari-003",
+   "term": "dari",
+   "title": "从、来自（来源、出发点）",
+   "lesson": "第1、3、4、6课",
+   "explain": "dari 表示来源、出发点，可译为“从、来自”。",
+   "examples": [
+    {
+     "id": "Anda berasal dari mana?",
+     "cn": "您从哪里来？"
+    },
+    {
+     "id": "Saya dari Guangzhou.",
+     "cn": "我来自广州。"
+    },
+    {
+     "id": "Pepatah “Sedia payung sebelum hujan” berasal dari mana?",
+     "cn": "“未雨绸缪”这句谚语源自哪里？"
+    }
+   ]
+  },
+  {
+   "id": "pada-004",
+   "term": "pada",
+   "title": "在（时间/对象，用于具体日期、时间点或抽象对象）",
+   "lesson": "第8、14课",
+   "explain": "pada 常用于具体日期、时间点或某些抽象对象，可译为“在”。",
+   "examples": [
+    {
+     "id": "Indonesia memproklamasikan kemerdekaan pada tanggal 17 Agustus 1945.",
+     "cn": "印度尼西亚于1945年8月17日宣告独立。"
+    },
+    {
+     "id": "Gunung Merapi telah berkali-kali meletus pada tahun-tahun belakangan ini.",
+     "cn": "近年来默拉比火山已多次喷发。"
+    },
+    {
+     "id": "Kamu tidak marah pada pengantar, ya?",
+     "cn": "你没对骑手发火吧？"
+    }
+   ]
+  },
+  {
+   "id": "dengan-005",
+   "term": "dengan",
+   "title": "和、用、以（伴随对象、工具、方式）",
+   "lesson": "第1、4、14课",
+   "explain": "dengan 表示伴随对象、工具或方式，可译为“和、用、以”。",
+   "examples": [
+    {
+     "id": "Kedudukannya di bawah atau sama dengan presiden?",
+     "cn": "它的地位低于总统还是与总统相同？"
+    },
+    {
+     "id": "Jalan Malioboro identik dengan kota Yogyakarta.",
+     "cn": "马里奥波罗街与日惹市融为一体。"
+    },
+    {
+     "id": "Ibu dan Bapak pasangan yang ideal karena dapat saling membantu dalam karier.",
+     "cn": "父母是一对理想的伴侣，因为能在事业上互相帮助。"
+    }
+   ]
+  },
+  {
+   "id": "untuk-006",
+   "term": "untuk",
+   "title": "为了、给（目的、用途或受益对象）",
+   "lesson": "第1、7课",
+   "explain": "untuk 表示目的、用途或受益对象，可译为“为了、给”。",
+   "examples": [
+    {
+     "id": "Tempat itu digunakan untuk pertunjukan gamelan pada hari-hari besar.",
+     "cn": "那个地方用于重大节日时的加美兰表演。"
+    },
+    {
+     "id": "Musyawarah untuk mencapai kesepakatan?",
+     "cn": "开会是为了达成一致吗？"
+    },
+    {
+     "id": "Buku ajar bahasa Indonesia tingkat dasar disusun kembali untuk meningkatkan tara bahasa Indonesia.",
+     "cn": "重编基础印尼语教材是为了提高学生的印尼语水平。"
+    }
+   ]
+  },
+  {
+   "id": "kepada-007",
+   "term": "kepada",
+   "title": "向、给（标记动作指向的人或机构）",
+   "lesson": "第2、7、8课",
+   "explain": "kepada 标记动作指向的人或机构，可译为“向、给”。",
+   "examples": [
+    {
+     "id": "Ibuku mengirim kue niangao kepadaku minggu lalu.",
+     "cn": "我妈上周给我寄了年糕。"
+    },
+    {
+     "id": "Mohon sampaikan salamku kepada Mutia.",
+     "cn": "请代我向穆蒂娅问好。"
+    },
+    {
+     "id": "Saya ingin merekomendasikan drama lokal kepada kalian.",
+     "cn": "我想向你们推荐本土戏剧。"
+    }
+   ]
+  },
+  {
+   "id": "tentang-008",
+   "term": "tentang",
+   "title": "关于、有关、对、对于",
+   "lesson": "第1、2、5、11课",
+   "explain": "tentang 可译为“关于，有关，对，对于”。",
+   "examples": [
+    {
+     "id": "Aku tidak tahu apa-apa tentang hal itu.",
+     "cn": "关于那件事我啥都不知道。"
+    },
+    {
+     "id": "Pendapatnya tentang hal itu belum saya ketahui.",
+     "cn": "我还不知道他对那件事的看法。"
+    },
+    {
+     "id": "Pak Heru suka bercerita tentang Danau Toba.",
+     "cn": "赫鲁老师喜欢讲多巴湖的故事。"
+    },
+    {
+     "id": "Kalian sedang berdiskusi tentang apa?",
+     "cn": "你们正在讨论什么？"
+    }
+   ]
+  },
+  {
+   "id": "karena-009",
+   "term": "karena",
+   "title": "因为（引出原因分句）",
+   "lesson": "第2、14课",
+   "explain": "karena 意为“因为”，引出原因。",
+   "examples": [
+    {
+     "id": "Kejadian itu agak rumit karena berkaitan dengan banyak pihak.",
+     "cn": "那件事比较复杂，因为它涉及很多方面。"
+    },
+    {
+     "id": "Drama Korea paling menarik karena kebanyakan bercerita tentang percintaan yang romantis.",
+     "cn": "韩剧最吸引人，因为它大多讲述浪漫的爱情故事。"
+    }
+   ]
+  },
+  {
+   "id": "sejak-010",
+   "term": "sejak",
+   "title": "自从、自……以来（时间起点）",
+   "lesson": "第3课",
+   "explain": "sejak 意为“自从、自……以来”，表示时间起点（本课归为连词/介词）。",
+   "examples": [
+    {
+     "id": "Sejak masuk universitas, dia menjadi malas.",
+     "cn": "自上大学后，他就变懒了。"
+    },
+    {
+     "id": "Mereka menjadi teman baik sejak tahun lalu.",
+     "cn": "自去年起，他们就成了好朋友。"
+    },
+    {
+     "id": "Mereka berdua tak pernah bertemu sejak lulus S1.",
+     "cn": "大学毕业后，他俩就再也没见过面。"
+    }
+   ]
+  },
+  {
+   "id": "sampai-011",
+   "term": "sampai",
+   "title": "到、直到（空间终点、时间终点或结果程度）",
+   "lesson": "第7、14课",
+   "explain": "sampai 意为“到、直到”。作介词时经常与其他介词组成介词短语，如 dari…sampai…、sejak…sampai (dengan)…。",
+   "examples": [
+    {
+     "id": "Sampai sekarang saya belum menemukannya.",
+     "cn": "到现在我还没找到他/它。"
+    },
+    {
+     "id": "dari pagi sampai malam",
+     "cn": "从早到晚"
+    },
+    {
+     "id": "dari Senin sampai dengan Kamis",
+     "cn": "从周一到周四"
+    },
+    {
+     "id": "sejak lahir sampai menikah",
+     "cn": "从出生到结婚"
+    },
+    {
+     "id": "Jadi Sultan dan Keraton Jogja bertahan sampai sekarang berkat sumbangannya?",
+     "cn": "那么日惹苏丹和王宫能保留到现在，是因为他的贡献吗？"
+    }
+   ]
+  },
+  {
+   "id": "antara-012",
+   "term": "antara / di antara",
+   "title": "在……之间（两个或多个对象之间）",
+   "lesson": "第1课",
+   "explain": "antara…dengan/dan… 是介词短语，意为“两者之间”；di antara 是介词短语，可表示两者之间或三者及以上之间。",
+   "examples": [
+    {
+     "id": "Inilah perbedaan antara gamelan dengan alat musik yang pernah kalian pelajari.",
+     "cn": "这就是加美兰和你们所学过的乐器的不同之处。"
+    },
+    {
+     "id": "Indonesia terletak di antara Lautan India dan Lautan Pasifik.",
+     "cn": "印尼位于印度洋和太平洋之间。"
+    },
+    {
+     "id": "Dia paling tinggi di antara teman sekelasnya.",
+     "cn": "他在同班同学中最高。"
+    },
+    {
+     "id": "Mana yang paling Anda sukai di antara lima kota ini?",
+     "cn": "这五个城市中你最喜欢哪个？"
+    }
+   ]
+  },
+  {
+   "id": "berkat-013",
+   "term": "berkat",
+   "title": "多亏、由于（带来积极结果的原因）",
+   "lesson": "第14课",
+   "explain": "berkat 作介词，意为“由于”，多表示带来积极结果的原因。",
+   "examples": [
+    {
+     "id": "Tim kalian menang berkat pelatih yang hebat.",
+     "cn": "你们队能赢是因为有厉害的教练。"
+    },
+    {
+     "id": "Keraton Jogja bertahan sampai sekarang berkat sumbangannya.",
+     "cn": "日惹王宫多亏了他的贡献才留存至今。"
+    }
+   ]
+  },
+  {
+   "id": "akibat-014",
+   "term": "akibat",
+   "title": "由于（表示原因）",
+   "lesson": "第12课",
+   "explain": "akibat 作介词，意为“由于”。（作名词时意为“结果，后果”。）",
+   "examples": [
+    {
+     "id": "Dia terpaksa tidur di stasiun akibat ketinggalan kereta api terakhir.",
+     "cn": "因为没赶上末班火车，他只好在车站睡觉。"
+    },
+    {
+     "id": "Ayahnya meninggalkan dunia akibat tekanan darah tinggi.",
+     "cn": "他父亲因高血压去世。"
+    }
+   ]
+  },
+  {
+   "id": "atas-015",
+   "term": "atas",
+   "title": "对、对于",
+   "lesson": "第8课",
+   "explain": "atas 意为“对，对于”。介词。",
+   "examples": [
+    {
+     "id": "Aku juga puas atas sikap pengantar makanan.",
+     "cn": "我对外卖骑手的态度很满意。"
+    },
+    {
+     "id": "Terima kasih atas kedatangan Anda.",
+     "cn": "我很感谢您能来。"
+    },
+    {
+     "id": "Pak Li berterima kasih kepada Bu Mutia atas bantuannya.",
+     "cn": "李老师感谢穆蒂娅老师的鼎力相助。"
+    }
+   ]
+  },
+  {
+   "id": "terhadap-016",
+   "term": "terhadap",
+   "title": "对、对待；针对",
+   "lesson": "第8、12课",
+   "explain": "terhadap 可译为“对，对待；针对”。",
+   "examples": [
+    {
+     "id": "Mutia bersikap sopan terhadap orang yang tua.",
+     "cn": "穆蒂娅对待老人彬彬有礼。"
+    },
+    {
+     "id": "Kritik terhadap novel N.H. Dini tidak masuk akal.",
+     "cn": "针对迪妮小说的批评不合理。"
+    },
+    {
+     "id": "Tentara musuh tak sanggup bertahan terhadap serangan kami.",
+     "cn": "敌军无力抵御我方的进攻。"
+    }
+   ]
+  },
+  {
+   "id": "secara-017",
+   "term": "secara",
+   "title": "以……方式",
+   "lesson": "第8课",
+   "explain": "secara 意为“以……方式”。",
+   "examples": [
+    {
+     "id": "Beliau tidak berani membeli makanan secara online.",
+     "cn": "他不敢网购食物。"
+    },
+    {
+     "id": "Kedua negeri mencoba menyelesaikan masalah secara damai.",
+     "cn": "两国尝试以和平方式解决问题。"
+    }
+   ]
+  },
+  {
+   "id": "buat-018",
+   "term": "buat",
+   "title": "给（=untuk）/ 对……来说（=bagi），常用于口语",
+   "lesson": "第6课",
+   "explain": "buat 是介词，常用于口语。①=untuk；②=bagi。",
+   "examples": [
+    {
+     "id": "Ayam kampung lebih cocok buat sup.",
+     "cn": "土鸡更适合炖汤。"
+    },
+    {
+     "id": "Ini buat saya?",
+     "cn": "这是给我的吗？"
+    },
+    {
+     "id": "Buat aku, ini tidak penting sama sekali.",
+     "cn": "对我来说，这一点都不重要。"
+    }
+   ]
+  },
+  {
+   "id": "lewat-019",
+   "term": "lewat",
+   "title": "通过、经由（使用服务、工具等中介）",
+   "lesson": "第9课",
+   "explain": "lewat 作介词，表示“使用（服务、工具等）中介”，可译为“通过、经由”。",
+   "examples": [
+    {
+     "id": "Kita dapat membeli tiket film lewat internet.",
+     "cn": "我们可以网购电影票。"
+    },
+    {
+     "id": "Barang-barang hanya dapat dikirim lewat kantor pos pada abad XX.",
+     "cn": "20世纪，人们只能通过邮局邮寄物品。"
+    }
+   ]
+  },
+  {
+   "id": "menurut-020",
+   "term": "menurut",
+   "title": "依据、根据",
+   "lesson": "第1课",
+   "explain": "menurut 作介词，意为“依据，根据”。（作动词时意为“仿照，服从，跟着”。）",
+   "examples": [
+    {
+     "id": "Menurut pendapat para ahli, virus ini tersebar cepat sekali.",
+     "cn": "专家们认为该病毒传播非常快。"
+    },
+    {
+     "id": "Bagaimana kota Guangzhou menurut Anda?",
+     "cn": "你觉得广州怎么样？"
+    },
+    {
+     "id": "Menurut aku, tawar-menawar membuang waktu.",
+     "cn": "在我看来，讨价还价浪费时间。"
+    }
+   ]
+  },
+  {
+   "id": "di-021",
+   "term": "di bawah / di atas / di samping / di depan / di dalam / di luar / di dekat / di sekitar / di utara",
+   "title": "复合方位介词（在……下面/上面/旁边/前面/里面/外面/附近/周围/北面）",
+   "lesson": "第13、14课",
+   "explain": "由介词 di 加方位词构成，表示静态位置。",
+   "examples": [
+    {
+     "id": "Kedudukannya di bawah atau sama dengan presiden?",
+     "cn": "它的地位低于总统还是与总统相同？"
+    },
+    {
+     "id": "Peninggalan kuno itu terletak di bawah Jalan Beijing yang sekarang.",
+     "cn": "那些古代遗迹位于现在的北京路地下。"
+    },
+    {
+     "id": "Di samping itu ada pendopo yang berbentuk persegi.",
+     "cn": "此外，还有一座呈方形的亭台。"
+    },
+    {
+     "id": "Alun-alun adalah lapangan luas di muka keraton atau di depan kantor-kantor pemerintahan.",
+     "cn": "广场就是王宫或政府办公楼前的大片空地。"
+    },
+    {
+     "id": "Di kompleks ini ada tempat pelantikan sultan.",
+     "cn": "这个建筑群里还有苏丹就职典礼的场所。"
+    },
+    {
+     "id": "Gunung Merapi terletak di utaranya.",
+     "cn": "默拉皮火山位于它的北面。"
+    },
+    {
+     "id": "Ada banyak tempat wisata yang terkenal di sekitar sini.",
+     "cn": "这附近有很多著名景点。"
+    },
+    {
+     "id": "Ada halte bus umum di dekat kos kalian.",
+     "cn": "你们的宿舍附近有公交站。"
+    }
+   ]
+  },
+  {
+   "id": "berkaitan-022",
+   "term": "berkaitan dengan",
+   "title": "与……有关",
+   "lesson": "第14课",
+   "explain": "berkaitan dengan 意为“与……有关”。",
+   "examples": [
+    {
+     "id": "Ini masalah peninggalan historis berkaitan dengan berdirinya RI.",
+     "cn": "这是与印度尼西亚共和国成立有关的历史遗留问题。"
+    },
+    {
+     "id": "Peristiwa “11 September” tidak berkaitan dengan kepercayaan.",
+     "cn": "“9·11”事件与信仰无关。"
+    }
+   ]
+  },
+  {
+   "id": "ke-023",
+   "term": "ke arah",
+   "title": "朝……方向",
+   "lesson": "第14课",
+   "explain": "ke arah 意为“朝……方向”。",
+   "examples": [
+    {
+     "id": "Istana ini menghadap ke arah utara.",
+     "cn": "这座宫殿朝向北方。"
+    }
+   ]
+  },
+  {
+   "id": "pada-024",
+   "term": "pada tanggal",
+   "title": "在……日期（固定时间表达）",
+   "lesson": "第14课",
+   "explain": "pada tanggal 用于具体日历日期。",
+   "examples": [
+    {
+     "id": "Indonesia memproklamasikan kemerdekaan pada tanggal 17 Agustus 1945.",
+     "cn": "印度尼西亚于1945年8月17日宣告独立。"
+    }
+   ]
+  },
+  {
+   "id": "tanpa-025",
+   "term": "tanpa",
+   "title": "没有、不带（缺少某物或不采取某行为）",
+   "lesson": "第14课",
+   "explain": "tanpa 意为“没有、不带”，表示缺少某物或不采取某行为。",
+   "examples": [
+    {
+     "id": "Abdi dalem ialah pegawai keraton yang bekerja di keraton tanpa digaji.",
+     "cn": "Abdi dalem 是在王宫工作且不领工资的雇员。"
+    },
+    {
+     "id": "tentara yang dipimpin Jenderal Sudirman bersikeras tetap melawan tanpa kompromi.",
+     "cn": "苏迪尔曼将军领导的军队坚持抵抗到底，决不投降。"
+    }
+   ]
+  },
+  {
+   "id": "sebagai-026",
+   "term": "sebagai",
+   "title": "作为（表示身份、角色、职务或功能）",
+   "lesson": "第14课",
+   "explain": "sebagai 意为“作为”，表示身份、角色、职务或功能。",
+   "examples": [
+    {
+     "id": "Sultan Jogja yang sekarang merangkap sebagai Gubernur DIY.",
+     "cn": "现任日惹苏丹兼任日惹特区省长。"
+    },
+    {
+     "id": "Gunung Merapi sering disebut sebagai dewa pelindung Jogja.",
+     "cn": "默拉皮火山常被称为日惹的保护神。"
+    }
+   ]
+  },
+  {
+   "id": "oleh-027",
+   "term": "oleh",
+   "title": "由、被（被动句中引出动作执行者）",
+   "lesson": "第3、11课",
+   "explain": "oleh 常用于被动句中引出动作执行者。",
+   "examples": [
+    {
+     "id": "Suaranya yang kecil tak terdengar oleh orang yang duduk di belakang.",
+     "cn": "她声音太小，坐后面的人听不见。"
+    },
+    {
+     "id": "Barang yang murah pun tak terbeli oleh saya.",
+     "cn": "我连便宜的东西都买不起。"
+    }
+   ]
+  }
+ ],
+ "连词": [
+  {
+   "id": "akan-001",
+   "term": "akan tetapi",
+   "title": "但是（连接转折关系的句子，位于句首）",
+   "lesson": "第14课",
+   "explain": "akan tetapi 连接转折关系的句子，位于句首。",
+   "examples": [
+    {
+     "id": "Indonesia memproklamasikan kemerdekaan pada tanggal 17 Agustus 1945. Akan tetapi, tentara Indonesia yang lemah kewalahan menangkis serangan tentara Belanda.",
+     "cn": "印度尼西亚于1945年8月17日宣告独立。但是，印尼军队实力太弱，无法阻挡强大的荷军攻势。"
+    },
+    {
+     "id": "Dia ingin belajar terus ke AS setelah S1. Akan tetapi, orang tuanya tidak sanggup mendukungnya.",
+     "cn": "他想本科毕业后去美国读书，可是父母在经济上没法支持。"
+    }
+   ]
+  },
+  {
+   "id": "di-002",
+   "term": "di satu pihak … di pihak lain …",
+   "title": "一方面……另一方面……（连接并列关系的联合复句）",
+   "lesson": "第14课",
+   "explain": "di satu pihak … di pihak lain …，意为“一方面……另一方面……”，连接并列关系的联合复句。",
+   "examples": [
+    {
+     "id": "Di satu pihak, ada yang sulit memperoleh pekerjaan; di pihak lain, ada perusahaan yang sulit mempekerjakan orang.",
+     "cn": "一方面，有人找不到工作；另一方面，又有公司招不到人。"
+    }
+   ]
+  },
+  {
+   "id": "sementara-003",
+   "term": "sementara",
+   "title": "在……同时（连接时间状语从句）",
+   "lesson": "第14课",
+   "explain": "sementara 意为“在……同时”，连接时间状语从句。",
+   "examples": [
+    {
+     "id": "Sementara aku membaca novel di ruang baca, adikku menonton film di ruang tamu.",
+     "cn": "我在书房读小说，弟弟在客厅看电视。"
+    },
+    {
+     "id": "Sementara menunggu kedatangan tamu, aku memasak air.",
+     "cn": "我边等客人边烧水。"
+    }
+   ]
+  },
+  {
+   "id": "bagaimanapun-004",
+   "term": "bagaimanapun",
+   "title": "无论如何、不管怎样（让步关系的连词）",
+   "lesson": "第14课",
+   "explain": "bagaimanapun 意为“无论如何、不管怎样”，表示让步关系的连词。",
+   "examples": [
+    {
+     "id": "Bagaimanapun tetap ada raja di Indonesia.",
+     "cn": "不管怎样，印尼依然有国王存在。"
+    },
+    {
+     "id": "Bagaimanapun kita harus berangkat.",
+     "cn": "不管怎样，我们都得出发。"
+    },
+    {
+     "id": "Bagaimanapun mereka tetap tidak setuju.",
+     "cn": "不管怎样，他们就是不同意。"
+    }
+   ]
+  },
+  {
+   "id": "yakni-005",
+   "term": "yakni / yaitu",
+   "title": "也就是、即（连接补充说明的同位语义关系）",
+   "lesson": "第13课",
+   "explain": "yakni（即 yaitu）意为“也就是”，连接表示补充说明的同位语义关系。",
+   "examples": [
+    {
+     "id": "Ada peninggalan kuno, yakni bekas jalan-jalan kuno pada dinasti-dinasti Tiongkok Kuno.",
+     "cn": "有古代遗迹，也就是中国古代各朝代古路的痕迹。"
+    },
+    {
+     "id": "Kami merayakan 3 hari raya tradisional, yakni Tahun Baru Imlek, Hari Raya Duanwu, dan Hari Raya Zhongqiu.",
+     "cn": "我们欢度三大传统节日，也就是春节、端午节和中秋节。"
+    }
+   ]
+  },
+  {
+   "id": "biar-006",
+   "term": "biar",
+   "title": "好让、以便（连接目的状语从句，常用于口语）",
+   "lesson": "第13课",
+   "explain": "biar 意为“好让，以便”，连接目的状语从句，常用于口语。",
+   "examples": [
+    {
+     "id": "Siapkan makanan yang enak dan banyak biar yang makan puas.",
+     "cn": "多准备点美食，好让吃的人尽兴。"
+    },
+    {
+     "id": "Bukalah jendela biar angin masuk dengan bebas.",
+     "cn": "打开窗户，好让风进来。"
+    }
+   ]
+  },
+  {
+   "id": "maka-007",
+   "term": "maka",
+   "title": "所以（连接结果状语从句）",
+   "lesson": "第11课",
+   "explain": "maka 意为“所以”，连接结果状语从句。",
+   "examples": [
+    {
+     "id": "Saya masuk angin, maka tidak jadi berangkat.",
+     "cn": "我着凉了，所以没出发。"
+    },
+    {
+     "id": "Dia tidur sampai pukul 10.00, maka terlambat.",
+     "cn": "他睡到10点，所以迟到了。"
+    }
+   ]
+  },
+  {
+   "id": "sedangkan-008",
+   "term": "sedangkan",
+   "title": "而（连接对立关系的联合复句）",
+   "lesson": "第11课",
+   "explain": "sedangkan 意为“而”，连接对立关系的联合复句。",
+   "examples": [
+    {
+     "id": "Aku sedang menonton sinetron, sedangkan anakku memasak di dapur.",
+     "cn": "我在看韩剧，孩子在厨房煮饭。"
+    }
+   ]
+  },
+  {
+   "id": "sebagaimana-009",
+   "term": "sebagaimana",
+   "title": "正如（连接比喻状语从句）",
+   "lesson": "第11课",
+   "explain": "sebagaimana 意为“正如”，连接比喻状语从句。",
+   "examples": [
+    {
+     "id": "Saya akan membantumu sebagaimana orang tuamu telah membantu keluargaku.",
+     "cn": "我会像你父母帮我们那样帮你的。"
+    },
+    {
+     "id": "Sebaiknya kami makan pelan-pelan sebagaimana seorang priayi makan.",
+     "cn": "我们最好像贵族那样慢条斯理地吃饭。"
+    }
+   ]
+  },
+  {
+   "id": "supaya-010",
+   "term": "supaya / agar",
+   "title": "为了、让（连接目的状语从句）",
+   "lesson": "第1、6课",
+   "explain": "supaya / agar 连接目的状语从句，可译为“为了，让”，也可省略不译。",
+   "examples": [
+    {
+     "id": "Kita pakai Gocar supaya bisa membawa orang sekaligus belanjaan.",
+     "cn": "叫网约车我们就不用提着重物走路。"
+    },
+    {
+     "id": "Daging harus direbus sampai empuk agar mudah dimakan.",
+     "cn": "肉要煮到软，才容易吃。"
+    },
+    {
+     "id": "Saya bekerja keras agar dapat hidup bahagia.",
+     "cn": "为了幸福生活，我努力工作。"
+    },
+    {
+     "id": "Kamu harus ingat agar besok membawa paspor.",
+     "cn": "你要记得明天带护照。"
+    }
+   ]
+  },
+  {
+   "id": "mula-mula-011",
+   "term": "mula-mula",
+   "title": "先、首先（连接顺承关系的联合复句）",
+   "lesson": "第4课",
+   "explain": "mula-mula 连接顺承关系的联合复句，多与 kemudian 或 lalu（然后，接着）等词组配合使用。",
+   "examples": [
+    {
+     "id": "Mula-mula dinyalakannya lampu, kemudian dimasukkannya baju baru ke dalam lemari.",
+     "cn": "他开了灯，然后把新买的衣服放进衣柜。"
+    },
+    {
+     "id": "Mula-mula dia belajar di jurusan bahasa Indonesia, lalu pindah ke jurusan bahasa Tionghoa.",
+     "cn": "他先在印尼语专业学习，后来转到汉语专业。"
+    },
+    {
+     "id": "Mula-mula kami membersihkan kamar, kemudian membaca buku setengah jam, lalu makan ke kantin.",
+     "cn": "我们先打扫房间，然后看书半小时，再去食堂吃饭。"
+    }
+   ]
+  },
+  {
+   "id": "sehingga-012",
+   "term": "sehingga",
+   "title": "以至于、使（连接结果状语从句）",
+   "lesson": "第4课",
+   "explain": "sehingga 连接结果状语从句，可译为“以至于，使”，经常省略不译。",
+   "examples": [
+    {
+     "id": "Saya keluar tanpa menutup jendela kemarin sehingga kemasukan maling.",
+     "cn": "我昨天出门时忘了关窗，小偷爬窗而入。"
+    },
+    {
+     "id": "Tim kami dikalahkan oleh tim lawan dalam pertandingan pertama, sehingga kehilangan kesempatan bertanding lagi.",
+     "cn": "我们队第一场比赛就输了，提早出局。"
+    }
+   ]
+  },
+  {
+   "id": "apalagi-013",
+   "term": "apalagi",
+   "title": "何况（连接递进关系的联合复句，可与 pun 连用）",
+   "lesson": "第2课",
+   "explain": "apalagi 意为“何况”，可与 pun 连用，连接表示递进关系的联合复句。",
+   "examples": [
+    {
+     "id": "Drama Korea menarik karena bercerita tentang percintaan yang romantis, apalagi baju para pemain bagus-bagus.",
+     "cn": "韩剧因为讲述浪漫爱情而吸引人，何况演员的服装还很好看。"
+    },
+    {
+     "id": "Berjalan pun belum bisa, apalagi berlari.",
+     "cn": "连走路都还不会，更何况跑。"
+    },
+    {
+     "id": "Aku tidak bisa membaca, apalagi menulis.",
+     "cn": "我不会读，更不会写。"
+    }
+   ]
+  },
+  {
+   "id": "baik-014",
+   "term": "baik … maupun …",
+   "title": "不管……还是……（连接并列成分/并列关系的联合复句）",
+   "lesson": "第2课",
+   "explain": "baik…maupun… 意为“不管……还是……”，连接并列成分的单句或并列关系的联合复句。",
+   "examples": [
+    {
+     "id": "Baik murid maupun mahasiswa tidak boleh masuk.",
+     "cn": "不管是小学生还是大学生都不许进。"
+    },
+    {
+     "id": "Dia bisa menyanyikan lagu-lagu baik dari luar negeri maupun dari lokal.",
+     "cn": "他既能唱外国歌曲也能唱本土歌曲。"
+    },
+    {
+     "id": "Temanku suka membaca baik ketika masih mahasiswa maupun setelah bekerja.",
+     "cn": "我的朋友无论是学生时代还是工作以后都喜欢阅读。"
+    }
+   ]
+  },
+  {
+   "id": "selagi-015",
+   "term": "selagi",
+   "title": "趁着、当……时（=ketika，连接时间状语从句）",
+   "lesson": "第5课",
+   "explain": "selagi=ketika，连接时间状语从句。",
+   "examples": [
+    {
+     "id": "Mampirlah selagi aku tinggal di kampus.",
+     "cn": "趁我住在校内时来看看吧。"
+    },
+    {
+     "id": "Jangan masuk selagi aku istirahat.",
+     "cn": "我休息时别进来。"
+    }
+   ]
+  },
+  {
+   "id": "kalau-kalau-016",
+   "term": "kalau-kalau",
+   "title": "万一、要是（连接假设状语从句）",
+   "lesson": "第5课",
+   "explain": "kalau-kalau 意为“万一，要是”，一般跟在表示“害怕，担心”等形容词后面，连接假设状语从句。",
+   "examples": [
+    {
+     "id": "Ibu Mutia selalu takut kalau-kalau Mutia tertipu.",
+     "cn": "穆蒂娅妈妈老担心女儿被骗。"
+    },
+    {
+     "id": "Mutia khawatir kalau-kalau ibunya tahu dia pernah bersikap kasar terhadap guru.",
+     "cn": "穆蒂娅担心会被妈妈知道她曾对老师出言不逊。"
+    },
+    {
+     "id": "Apa yang dapat kulakukan kalau-kalau tamu kita tidak hadir besok.",
+     "cn": "万一明天客人不来我该怎么办。"
+    }
+   ]
+  },
+  {
+   "id": "seolah-olah-017",
+   "term": "seolah-olah",
+   "title": "好像、仿佛（连接比喻状语从句）",
+   "lesson": "第5课",
+   "explain": "seolah-olah 意为“好像，仿佛”，连接比喻状语从句。",
+   "examples": [
+    {
+     "id": "Mereka bersalaman hangat seolah-olah mereka teman akrab.",
+     "cn": "他们就像老朋友那般热情问候。"
+    },
+    {
+     "id": "Seolah-olah aku dapat mengalami apa yang dialaminya.",
+     "cn": "我仿佛能身临其境。"
+    },
+    {
+     "id": "Dia berlagak seolah-olah dia paling pintar.",
+     "cn": "他那样子就好像他最聪明似的。"
+    }
+   ]
+  },
+  {
+   "id": "asal-018",
+   "term": "asal",
+   "title": "只要（连接条件状语从句）",
+   "lesson": "第3课",
+   "explain": "asal 意为“只要”，连接条件状语从句。",
+   "examples": [
+    {
+     "id": "Apa pun bisa (dibuat) asal tidak terlalu sulit.",
+     "cn": "只要不是太难，什么都行。"
+    }
+   ]
+  },
+  {
+   "id": "bukan-019",
+   "term": "bukan … melainkan …",
+   "title": "不是……而是……（连接转折关系的联合复句）",
+   "lesson": "第1课",
+   "explain": "bukan…melainkan… 连接表示转折关系的联合复句。",
+   "examples": [
+    {
+     "id": "Gamelan bukan satu alat musik, melainkan seperangkat alat musik.",
+     "cn": "加美兰不是一件乐器，而是多件乐器组合。"
+    },
+    {
+     "id": "Hari ini saya datang bukan untuk meminta bantuan Anda, melainkan untuk membantu Anda.",
+     "cn": "今天我来不是求您帮忙，而是来帮您忙的。"
+    },
+    {
+     "id": "Bahasa Indonesia bukan bahasa yang bersejarah lama, melainkan bahasa yang baru.",
+     "cn": "印尼语不是一门历史悠久的语言，而是比较年轻的语言。"
+    }
+   ]
+  },
+  {
+   "id": "tidak-020",
+   "term": "tidak hanya … (tetapi) juga …",
+   "title": "不仅……而且……（连接递进关系的联合复句）",
+   "lesson": "第1课",
+   "explain": "tidak hanya … (tetapi) juga … 连接表示递进关系的联合复句。",
+   "examples": [
+    {
+     "id": "Mutia tidak hanya suka musik, tetapi juga suka main musik.",
+     "cn": "穆蒂娅不仅喜欢音乐，还喜欢玩音乐。"
+    },
+    {
+     "id": "Adi tidak hanya rajin belajar, tetapi juga suka membantu orang lain.",
+     "cn": "阿迪不仅学习勤奋，还乐于助人。"
+    }
+   ]
+  },
+  {
+   "id": "dengan-021",
+   "term": "dengan",
+   "title": "连接方式状语从句（以……方式）",
+   "lesson": "第1课",
+   "explain": "dengan 连接方式状语从句，表示“以……方式”。",
+   "examples": [
+    {
+     "id": "Mereka semua dapat berdansa dengan gerakan yang menggoda.",
+     "cn": "他们个个舞姿撩人。"
+    },
+    {
+     "id": "Kampus kami indah sekali dengan berbagai burung bernyanyi merdu.",
+     "cn": "我们校园鸟语花香，非常美丽。"
+    }
+   ]
+  },
+  {
+   "id": "pun-022",
+   "term": "pun",
+   "title": "连……都……（语气词，表示让步语气）",
+   "lesson": "第5课",
+   "explain": "pun 意为“连……都……”，语气词，表示让步语气；可单独使用，也可与 apalagi 搭配使用。",
+   "examples": [
+    {
+     "id": "HP pun dia belum punya.",
+     "cn": "他连手机都没有。"
+    },
+    {
+     "id": "Berjalan pun anak bungsunya belum bisa.",
+     "cn": "她最小的孩子连走路都还不会呢。"
+    },
+    {
+     "id": "Mobil yang murah pun tidak mampu beli, apalagi rumah.",
+     "cn": "别说房子，就是便宜的汽车都买不起。"
+    }
+   ]
+  },
+  {
+   "id": "di-023",
+   "term": "di samping（连词）",
+   "title": "此外（连接加和关系的联合复句）",
+   "lesson": "第3课",
+   "explain": "di samping 此句中为连词，连接表示加和关系的联合复句。",
+   "examples": [
+    {
+     "id": "Semar melambangkan tokoh yang luar biasa dan istimewa karena di samping menjadi pengasuh dan penasihat para kesatria Pandawa, ia juga menyimbolkan kesederhanaan serta ketulusan pengabdian.",
+     "cn": "瑟玛尔这一角色具有非凡的象征意义：他不仅身兼般度五子的守护者和谋士，也是朴实、真诚和奉献精神的象征。"
+    }
+   ]
+  },
+  {
+   "id": "dan-024",
+   "term": "dan / tapi / atau",
+   "title": "并列 / 转折 / 选择（基本连词）",
+   "lesson": "第14课",
+   "explain": "dan 连接表示并列关系的（联合复句）。\ntapi 表示转折关系。\natau 表示选择关系。",
+   "examples": [
+    {
+     "id": "Di Istana Kuno di Beijing ada dinding dengan 9 naga, di Keraton Jogja ada dinding dengan satu naga.",
+     "cn": "北京故宫有九龙壁，日惹王宫有单龙壁。"
+    },
+    {
+     "id": "Tidak ada alun-alun, tapi ada peninggalan kuno.",
+     "cn": "没有广场，但有古代遗迹。"
+    },
+    {
+     "id": "Ini ukiran emas atau perak ya?",
+     "cn": "这是金雕刻还是银雕刻？"
+    }
+   ]
+  }
+ ],
+ "词缀": [
+  {
+   "id": "meN-me--001",
+   "term": "meN-（me-）",
+   "title": "主动动词前缀：做词根所示动作",
+   "lesson": "第1、2、3、4、5、6、7、8、12、13、14课",
+   "explain": "meN- 是一组会随词根首音变化的前缀（me-、mem-、men-、meng-、meny- 等）。\n（1）me+动词词根，表示“做词根所示动作或行为”（及物或不及物动词）。\n（2）me+名词词根，表示“做与词根含义相关的动作或行为”。\n（3）me+形容词词根，表示“变成词根含义”（不及物动词）。",
+   "examples": [
+    {
+     "id": "menangkis",
+     "cn": "抵挡"
+    },
+    {
+     "id": "merebut",
+     "cn": "夺取"
+    },
+    {
+     "id": "mencapai",
+     "cn": "达到"
+    },
+    {
+     "id": "merangkap",
+     "cn": "兼任"
+    },
+    {
+     "id": "menunjuk",
+     "cn": "指，指着"
+    },
+    {
+     "id": "menghadap",
+     "cn": "朝向"
+    },
+    {
+     "id": "menggaji",
+     "cn": "给……发工资"
+    },
+    {
+     "id": "menganggap",
+     "cn": "认为，以为，把……视为/看作"
+    },
+    {
+     "id": "mencatat",
+     "cn": "记录"
+    },
+    {
+     "id": "membagi",
+     "cn": "分"
+    },
+    {
+     "id": "menyimpang",
+     "cn": "偏离；离题"
+    },
+    {
+     "id": "memanjang",
+     "cn": "变长；延伸，绵延"
+    },
+    {
+     "id": "membaik",
+     "cn": "好转"
+    },
+    {
+     "id": "mendaki",
+     "cn": "爬（山）"
+    },
+    {
+     "id": "mengungsi",
+     "cn": "逃难"
+    },
+    {
+     "id": "menghirup",
+     "cn": "吸入"
+    },
+    {
+     "id": "menjaga",
+     "cn": "看守，保护"
+    },
+    {
+     "id": "menghitung",
+     "cn": "数"
+    },
+    {
+     "id": "memungut",
+     "cn": "收（费）"
+    },
+    {
+     "id": "mengirim",
+     "cn": "寄，发送"
+    },
+    {
+     "id": "menjamin",
+     "cn": "保证，保障"
+    },
+    {
+     "id": "mengubah",
+     "cn": "改变"
+    },
+    {
+     "id": "mengecek",
+     "cn": "检查"
+    },
+    {
+     "id": "mengerti",
+     "cn": "懂，明白，理解"
+    },
+    {
+     "id": "mengonsumsi",
+     "cn": "消费；吃"
+    },
+    {
+     "id": "menghemat",
+     "cn": "节约"
+    },
+    {
+     "id": "mencuci",
+     "cn": "洗"
+    },
+    {
+     "id": "memotong",
+     "cn": "切，砍，剪"
+    },
+    {
+     "id": "menambah",
+     "cn": "增加"
+    },
+    {
+     "id": "merendam",
+     "cn": "浸泡"
+    },
+    {
+     "id": "menutup",
+     "cn": "关闭，盖"
+    },
+    {
+     "id": "merebus",
+     "cn": "煮"
+    },
+    {
+     "id": "mencium",
+     "cn": "闻，吻"
+    },
+    {
+     "id": "mengiris",
+     "cn": "切（丝/片）"
+    },
+    {
+     "id": "menyiram",
+     "cn": "浇"
+    },
+    {
+     "id": "menumbuk",
+     "cn": "捣碎"
+    },
+    {
+     "id": "memasak",
+     "cn": "煮饭，烹饪"
+    },
+    {
+     "id": "mengangkat",
+     "cn": "抬，举"
+    },
+    {
+     "id": "meniup",
+     "cn": "吹"
+    },
+    {
+     "id": "meresap",
+     "cn": "渗入"
+    },
+    {
+     "id": "menyebut",
+     "cn": "提及，称"
+    },
+    {
+     "id": "membunuh",
+     "cn": "杀害"
+    },
+    {
+     "id": "mengganggu",
+     "cn": "骚扰，打扰"
+    },
+    {
+     "id": "menantang",
+     "cn": "挑战"
+    },
+    {
+     "id": "mengejek",
+     "cn": "嘲弄"
+    },
+    {
+     "id": "menyerah",
+     "cn": "认输，投降"
+    },
+    {
+     "id": "memesona",
+     "cn": "迷人"
+    },
+    {
+     "id": "membeo",
+     "cn": "鹦鹉学舌"
+    },
+    {
+     "id": "membatik",
+     "cn": "制作蜡染布"
+    },
+    {
+     "id": "membentuk",
+     "cn": "形成，成立"
+    },
+    {
+     "id": "mencelup",
+     "cn": "染"
+    },
+    {
+     "id": "membuat",
+     "cn": "做，制作"
+    },
+    {
+     "id": "melukis",
+     "cn": "画画"
+    },
+    {
+     "id": "menonton",
+     "cn": "观看"
+    },
+    {
+     "id": "menggelar",
+     "cn": "举办，展开"
+    },
+    {
+     "id": "mengundang",
+     "cn": "邀请"
+    },
+    {
+     "id": "menyanyi",
+     "cn": "唱歌"
+    },
+    {
+     "id": "Saya membuka pintu.",
+     "cn": "我打开门。"
+    },
+    {
+     "id": "Dia menganggap aku ketinggalan zaman.",
+     "cn": "她认为我落伍了。"
+    },
+    {
+     "id": "Jangan menyimpang kalau menulis.",
+     "cn": "写作别离题。"
+    },
+    {
+     "id": "Mari kita mendaki Gunung Baiyun！",
+     "cn": "咱们爬白云山吧！"
+    },
+    {
+     "id": "Kita dapat menghirup udara segar di gunung.",
+     "cn": "我们在山上能呼吸到新鲜空气。"
+    },
+    {
+     "id": "Ibuku mengirim kue niangao kepadaku minggu lalu.",
+     "cn": "我妈上周给我寄了年糕。"
+    },
+    {
+     "id": "Orang Tionghoa pandai memasak berbagai makanan yang lezat.",
+     "cn": "中国人擅于制作各种美食。"
+    },
+    {
+     "id": "Anda harus berani menantang diri kalau ingin maju.",
+     "cn": "你想进步就必须敢于挑战自我。"
+    },
+    {
+     "id": "Orang Magelang pandai membatik.",
+     "cn": "马格朗人擅长制作巴迪克。"
+    }
+   ]
+  },
+  {
+   "id": "meN-…-kanme-kan-002",
+   "term": "meN-…-kan（me-kan）",
+   "title": "使动 / 做词根所示行为 / 为动",
+   "lesson": "第1、2、3、6、7、8、9、10、12、13课",
+   "explain": "（1）me+动词/形容词词根+kan，表示“使动”。\n（2）me+动词词根+kan，表示“做词根所示行为或动作”。\n（3）me+名词词根+kan，表示“做与词根含义相关的动作或行为”。\n（4）me+动词词根+kan，表示“为动”（为某人做某事）。",
+   "examples": [
+    {
+     "id": "menjadikan",
+     "cn": "使成为"
+    },
+    {
+     "id": "menanyakan",
+     "cn": "询问"
+    },
+    {
+     "id": "merasakan",
+     "cn": "感受，体会"
+    },
+    {
+     "id": "memuntahkan",
+     "cn": "喷出"
+    },
+    {
+     "id": "meninggalkan",
+     "cn": "离开；留下"
+    },
+    {
+     "id": "menyedihkan",
+     "cn": "令人伤心"
+    },
+    {
+     "id": "mengharukan",
+     "cn": "令人感动"
+    },
+    {
+     "id": "menguntungkan",
+     "cn": "使获利，有利"
+    },
+    {
+     "id": "mengembangkan",
+     "cn": "发展，开发"
+    },
+    {
+     "id": "menghentikan",
+     "cn": "使……停止，拦停"
+    },
+    {
+     "id": "mengandalkan",
+     "cn": "依赖，信赖"
+    },
+    {
+     "id": "memecahkan",
+     "cn": "解决"
+    },
+    {
+     "id": "mendapatkan",
+     "cn": "得到，找到"
+    },
+    {
+     "id": "meneriakkan",
+     "cn": "喊"
+    },
+    {
+     "id": "membandingkan",
+     "cn": "比较"
+    },
+    {
+     "id": "membatalkan",
+     "cn": "取消"
+    },
+    {
+     "id": "membereskan",
+     "cn": "搞定，收拾"
+    },
+    {
+     "id": "memanfaatkan",
+     "cn": "利用"
+    },
+    {
+     "id": "menentukan",
+     "cn": "规定，决定，确定"
+    },
+    {
+     "id": "mencarikan",
+     "cn": "替……找"
+    },
+    {
+     "id": "memasukkan",
+     "cn": "使……进入，把……放入"
+    },
+    {
+     "id": "menambahkan",
+     "cn": "增加，附上"
+    },
+    {
+     "id": "mengeluarkan",
+     "cn": "拿出，使……出去"
+    },
+    {
+     "id": "menyampaikan",
+     "cn": "转达，转交，传递"
+    },
+    {
+     "id": "membersihkan",
+     "cn": "打扫"
+    },
+    {
+     "id": "melakukan",
+     "cn": "做，进行"
+    },
+    {
+     "id": "memuaskan",
+     "cn": "使满意"
+    },
+    {
+     "id": "memastikan",
+     "cn": "明确，确定，肯定"
+    },
+    {
+     "id": "mengatakan",
+     "cn": "说（宾语多为从句）"
+    },
+    {
+     "id": "merekomendasikan",
+     "cn": "推荐"
+    },
+    {
+     "id": "merupakan",
+     "cn": "是，构成"
+    },
+    {
+     "id": "mengagumkan",
+     "cn": "令人钦佩"
+    },
+    {
+     "id": "melewatkan",
+     "cn": "错过，放过"
+    },
+    {
+     "id": "mendirikan",
+     "cn": "成立，建立"
+    },
+    {
+     "id": "menyelaraskan",
+     "cn": "使一致"
+    },
+    {
+     "id": "melambangkan",
+     "cn": "象征"
+    },
+    {
+     "id": "menyimbolkan",
+     "cn": "象征"
+    },
+    {
+     "id": "melukiskan",
+     "cn": "为……画；描述"
+    },
+    {
+     "id": "merayakan",
+     "cn": "庆祝"
+    },
+    {
+     "id": "meningkatkan",
+     "cn": "提高，提升"
+    },
+    {
+     "id": "mengingatkan",
+     "cn": "提醒；使想起"
+    },
+    {
+     "id": "membosankan",
+     "cn": "令人厌烦"
+    },
+    {
+     "id": "Kita berkewajiban menjadikan negeri kita kuat dan makmur.",
+     "cn": "我们必须把我们的国家建设得繁荣富强。"
+    },
+    {
+     "id": "Pihak pemerintah berusaha mengembangkan kendaraan umum.",
+     "cn": "政府努力开发公共交通。"
+    },
+    {
+     "id": "Sampai sekarang kita belum dapat memastikan kebenaran kabar itu.",
+     "cn": "我们到现在还无法确定那个消息的真实性。"
+    }
+   ]
+  },
+  {
+   "id": "meN-…-ime-i-003",
+   "term": "meN-…-i（me-i）",
+   "title": "把词根加在宾语上 / 做与词根含义相关的行为",
+   "lesson": "第1、2、5、7、8、12、14课",
+   "explain": "（1）me+形容词词根+i，表示“使动”。\n（2）me+动词词根+i，表示“做词根所示动作”。\n（3）me+名词词根+i，表示“做与词根含义相关的行为”（及物动词）。\n（4）me+形容词+i，相当于“词根+介词”。",
+   "examples": [
+    {
+     "id": "menasihati",
+     "cn": "劝告"
+    },
+    {
+     "id": "menakuti",
+     "cn": "吓唬"
+    },
+    {
+     "id": "menghubungi",
+     "cn": "联系"
+    },
+    {
+     "id": "mencicipi",
+     "cn": "品尝"
+    },
+    {
+     "id": "memahami",
+     "cn": "理解"
+    },
+    {
+     "id": "menguasai",
+     "cn": "掌握，统治"
+    },
+    {
+     "id": "menggemari",
+     "cn": "喜欢"
+    },
+    {
+     "id": "menyukai",
+     "cn": "喜欢"
+    },
+    {
+     "id": "menyenangi",
+     "cn": "喜欢"
+    },
+    {
+     "id": "menemani",
+     "cn": "陪伴"
+    },
+    {
+     "id": "mengobati",
+     "cn": "治疗"
+    },
+    {
+     "id": "menjauhi",
+     "cn": "远离"
+    },
+    {
+     "id": "membatasi",
+     "cn": "限制"
+    },
+    {
+     "id": "mendekati",
+     "cn": "接近"
+    },
+    {
+     "id": "mendatangi",
+     "cn": "来到，光临（=datang di）"
+    },
+    {
+     "id": "memasuki",
+     "cn": "进入（=masuk ke）"
+    },
+    {
+     "id": "menduduki",
+     "cn": "占据，占领（=duduk di）"
+    },
+    {
+     "id": "mengakhiri",
+     "cn": "结束"
+    },
+    {
+     "id": "Biasanya anak tidak suka dinasihati.",
+     "cn": "孩子一般都不喜欢被唠叨。"
+    },
+    {
+     "id": "Hubungilah aku kalau perlu.",
+     "cn": "如果需要就联系我吧。"
+    },
+    {
+     "id": "Orang yang sok kuat suka menakuti orang yang lemah.",
+     "cn": "自以为是强者的人喜欢吓唬弱小的人。"
+    },
+    {
+     "id": "Budaya Jawa sulit dipahami.",
+     "cn": "爪哇文化很难理解。"
+    },
+    {
+     "id": "Sebaiknya kita dapat menguasai diri kita sendiri.",
+     "cn": "我们最好能掌控自己。"
+    }
+   ]
+  },
+  {
+   "id": "ber--004",
+   "term": "ber-",
+   "title": "拥有 / 做词根所示动作或行为",
+   "lesson": "第1、2、4、5、6、9、10、11、12、13、14课",
+   "explain": "（1）ber+动词词根，表示“做词根动作或行为”。\n（2）ber+名词词根，表示“拥有词根含义”。\n（3）ber+名词词根，表示“做与词根含义相关的动作或行为”。\n（4）ber+名词词根，表示“产生或发出”。\n（5）ber+名词词根，表示“用、使用、穿戴”等。",
+   "examples": [
+    {
+     "id": "berlangsung",
+     "cn": "进行"
+    },
+    {
+     "id": "berwibawa",
+     "cn": "有威望"
+    },
+    {
+     "id": "berpindah",
+     "cn": "迁移"
+    },
+    {
+     "id": "berbentuk",
+     "cn": "呈……形状"
+    },
+    {
+     "id": "bertahan",
+     "cn": "坚守；坚持"
+    },
+    {
+     "id": "berupa",
+     "cn": "以……形式"
+    },
+    {
+     "id": "bersedia",
+     "cn": "乐意"
+    },
+    {
+     "id": "berpisah",
+     "cn": "分开"
+    },
+    {
+     "id": "beracun",
+     "cn": "有毒的"
+    },
+    {
+     "id": "bertanggung jawab",
+     "cn": "有责任"
+    },
+    {
+     "id": "berkewajiban",
+     "cn": "有义务"
+    },
+    {
+     "id": "bersejarah",
+     "cn": "有历史的"
+    },
+    {
+     "id": "berbagai",
+     "cn": "各种"
+    },
+    {
+     "id": "berbau",
+     "cn": "有气味的"
+    },
+    {
+     "id": "berharga",
+     "cn": "值钱；珍贵"
+    },
+    {
+     "id": "berlantai",
+     "cn": "有……层"
+    },
+    {
+     "id": "bersahabat",
+     "cn": "交朋友"
+    },
+    {
+     "id": "bersaudara",
+     "cn": "有兄弟姐妹"
+    },
+    {
+     "id": "berkesempatan",
+     "cn": "有机会"
+    },
+    {
+     "id": "bertamu",
+     "cn": "做客"
+    },
+    {
+     "id": "berbisnis",
+     "cn": "经商"
+    },
+    {
+     "id": "berdebat",
+     "cn": "辩论"
+    },
+    {
+     "id": "berkeringat",
+     "cn": "出汗"
+    },
+    {
+     "id": "berhasil",
+     "cn": "成功"
+    },
+    {
+     "id": "berfungsi",
+     "cn": "发挥作用"
+    },
+    {
+     "id": "berpengetahuan",
+     "cn": "有知识"
+    },
+    {
+     "id": "berpengalaman",
+     "cn": "有经验"
+    },
+    {
+     "id": "berpenghasilan",
+     "cn": "有收入"
+    },
+    {
+     "id": "berkembang",
+     "cn": "发展"
+    },
+    {
+     "id": "berhenti",
+     "cn": "停止；辞职"
+    },
+    {
+     "id": "berenang",
+     "cn": "游泳"
+    },
+    {
+     "id": "berubah",
+     "cn": "变化"
+    },
+    {
+     "id": "berdiri",
+     "cn": "站立"
+    },
+    {
+     "id": "bertanding",
+     "cn": "比赛"
+    },
+    {
+     "id": "bercerita",
+     "cn": "讲述"
+    },
+    {
+     "id": "berkisah",
+     "cn": "讲述"
+    },
+    {
+     "id": "berbaju",
+     "cn": "穿衣"
+    },
+    {
+     "id": "bersepatu",
+     "cn": "穿鞋"
+    },
+    {
+     "id": "berbahasa",
+     "cn": "说……语言"
+    },
+    {
+     "id": "bertugas",
+     "cn": "负责做"
+    },
+    {
+     "id": "berencana",
+     "cn": "计划"
+    },
+    {
+     "id": "berkunjung",
+     "cn": "参观，拜访"
+    },
+    {
+     "id": "berwisata",
+     "cn": "旅游"
+    },
+    {
+     "id": "bercampur",
+     "cn": "混杂"
+    },
+    {
+     "id": "berkuasa",
+     "cn": "掌权"
+    },
+    {
+     "id": "Ibu cukup berwibawa di keluarga besar kita.",
+     "cn": "我妈在我们家族德高望重。"
+    },
+    {
+     "id": "Hubungan kedua negeri kita bersejarah lama.",
+     "cn": "我们两国关系源远流长。"
+    },
+    {
+     "id": "Ibu Mutia berpengalaman banyak dalam memasak.",
+     "cn": "穆蒂娅妈妈做菜经验丰富。"
+    },
+    {
+     "id": "Anda sering bertamu ke rumah teman?",
+     "cn": "你经常去朋友家做客吗？"
+    },
+    {
+     "id": "Saya tidak bisa berbahasa Guangzhou.",
+     "cn": "我不会说广州话。"
+    },
+    {
+     "id": "Orang yang tahu bertanggung jawab dapat diandalkan.",
+     "cn": "愿意负责的人是可以信赖的。"
+    }
+   ]
+  },
+  {
+   "id": "ber-…-an-005",
+   "term": "ber-…-an / ber-+重叠+an",
+   "title": "互动语态：相互、分散或多人同时进行",
+   "lesson": "第13、14课",
+   "explain": "ber+词根+an，或 ber+词根重叠+an 形式接续动词，表示“互动语态”（相互、分散或多人同时进行的动作）。",
+   "examples": [
+    {
+     "id": "berdesakan（=berdesak-desakan）",
+     "cn": "挤来挤去"
+    },
+    {
+     "id": "berkejar-kejaran",
+     "cn": "互相追逐"
+    },
+    {
+     "id": "bermaaf-maafan（=bermaafan）",
+     "cn": "彼此宽恕"
+    },
+    {
+     "id": "berpandang-pandangan（=berpandangan）",
+     "cn": "对视，面面相觑"
+    },
+    {
+     "id": "Turis-turis berdesakan di Jalan Beijing pada hari raya.",
+     "cn": "过节时北京路人潮汹涌。"
+    },
+    {
+     "id": "Anak-anak kecil berkejaran di lapangan olahraga.",
+     "cn": "操场上小朋友们在追逐打闹。"
+    },
+    {
+     "id": "Mereka berdua bermaafan 10 tahun kemudian.",
+     "cn": "十年后他俩终于原谅了对方。"
+    },
+    {
+     "id": "Keduanya berpandangan lama.",
+     "cn": "两人对视许久。"
+    }
+   ]
+  },
+  {
+   "id": "ber-+重叠-006",
+   "term": "ber-+重叠",
+   "title": "强调 / 动作反复进行",
+   "lesson": "第1、2、13课",
+   "explain": "（1）ber+词根重叠，表示“强调”。\n（2）ber+动词重叠，表示“动作的重复、多次进行”。",
+   "examples": [
+    {
+     "id": "beramai-ramai",
+     "cn": "一起，成群"
+    },
+    {
+     "id": "bersama-sama",
+     "cn": "一起"
+    },
+    {
+     "id": "bergoyang-goyang",
+     "cn": "摇摇晃晃"
+    },
+    {
+     "id": "Mari kita menonton film beramai-ramai.",
+     "cn": "咱们一起去看电影吧。"
+    },
+    {
+     "id": "Mereka suka berbelanja bersama-sama.",
+     "cn": "他们喜欢一起去购物。"
+    },
+    {
+     "id": "Lampu di langit-langit pun bergoyang-goyang.",
+     "cn": "天花板上的灯晃个不停。"
+    }
+   ]
+  },
+  {
+   "id": "ter--007",
+   "term": "ter-",
+   "title": "被动语态完成体 / 被动语态能动语气",
+   "lesson": "第2、3、4、5、7、8、9、10、11、12课",
+   "explain": "（1）ter- 表示“被动语态完成体”，即动作完成后所处的状态。\n（2）ter-(i/kan) 表示“被动语态能动语气”，表示一个动作或行为能否进行或发生（多与否定词连用，主语为动作承受者，若出现施动者须加介词 oleh）。\n注意：①表示被动语态能动语气的动词加 ter- 时，原有后缀 -kan 或 -i 必须保留；②这类动词大多以否定形式出现，常与否定副词 tidak/tak 连用；③这类动词为谓语的句子里，主语都是动作承受者，若句中出现施动者，必须加介词 oleh。",
+   "examples": [
+    {
+     "id": "terbentuk",
+     "cn": "形成"
+    },
+    {
+     "id": "terbalik",
+     "cn": "颠倒，相反"
+    },
+    {
+     "id": "terbatas",
+     "cn": "有限"
+    },
+    {
+     "id": "terjadi",
+     "cn": "发生"
+    },
+    {
+     "id": "terpengaruh",
+     "cn": "受影响"
+    },
+    {
+     "id": "tergantung",
+     "cn": "挂着；依赖；取决于"
+    },
+    {
+     "id": "terbiasa",
+     "cn": "习惯"
+    },
+    {
+     "id": "tertipu",
+     "cn": "被骗"
+    },
+    {
+     "id": "terkabul",
+     "cn": "实现"
+    },
+    {
+     "id": "terharu",
+     "cn": "感动"
+    },
+    {
+     "id": "terlupakan",
+     "cn": "被遗忘"
+    },
+    {
+     "id": "terlihat",
+     "cn": "看得见（=dapat dilihat）"
+    },
+    {
+     "id": "terdengar",
+     "cn": "听得见（=dapat didengar）"
+    },
+    {
+     "id": "terbeli",
+     "cn": "买得起（=dapat dibeli）"
+    },
+    {
+     "id": "terpelihara",
+     "cn": "维护得好，保养得好"
+    },
+    {
+     "id": "tak terkatakan",
+     "cn": "无以言表的"
+    },
+    {
+     "id": "tak terangkat",
+     "cn": "扛不起"
+    },
+    {
+     "id": "tak tergambarkan",
+     "cn": "无法形容"
+    },
+    {
+     "id": "tak terobati",
+     "cn": "治不了"
+    },
+    {
+     "id": "Pintu itu terbuka.",
+     "cn": "门开着。"
+    },
+    {
+     "id": "Organisasi itu terbentuk sejak berdirinya RRT.",
+     "cn": "该组织自中华人民共和国成立以来就有了。"
+    },
+    {
+     "id": "Hubungan kami terpengaruh.",
+     "cn": "我们的关系受影响了。"
+    },
+    {
+     "id": "Berangkat atau tidak tergantung pada Anda sendiri.",
+     "cn": "出不出发由您自己决定。"
+    },
+    {
+     "id": "Suaranya yang kecil tak terdengar oleh orang yang duduk di belakang.",
+     "cn": "她声音太小，坐后面的人听不见。"
+    },
+    {
+     "id": "Barang yang murah pun tak terbeli oleh saya.",
+     "cn": "我连便宜的东西都买不起。"
+    }
+   ]
+  },
+  {
+   "id": "ke-…-an-008",
+   "term": "ke-…-an",
+   "title": "性质/状况/抽象概念 / 地点或机构 / 遭受语态 / “太……”",
+   "lesson": "第4、5、9、10、12、14课",
+   "explain": "（1）ke+形容词+an，表示“与词根有关的性质、状况或概念”。\n（2）ke+动词+an，表示“词根动作的名词化”（与词根动作或行为相关的事情）。\n（3）ke+名词+an，表示“与词根有关的特性或属性”。\n（4）ke+名词+an，表示“地点或机构”。\n（5）ke+形容词/动词+an，表示“遭受语态”（遭遇某种状况）。\n（6）ke+形容词+an，表示“太……”，多用于口语。",
+   "examples": [
+    {
+     "id": "keadilan",
+     "cn": "公平，公正"
+    },
+    {
+     "id": "kemerdekaan",
+     "cn": "独立"
+    },
+    {
+     "id": "kesepakatan",
+     "cn": "一致"
+    },
+    {
+     "id": "kebalikan",
+     "cn": "相反"
+    },
+    {
+     "id": "kedudukan",
+     "cn": "地位"
+    },
+    {
+     "id": "kebersihan",
+     "cn": "卫生"
+    },
+    {
+     "id": "kebiasaan",
+     "cn": "习惯"
+    },
+    {
+     "id": "kebenaran",
+     "cn": "真相"
+    },
+    {
+     "id": "kelebihan",
+     "cn": "优势"
+    },
+    {
+     "id": "kekurangan",
+     "cn": "弊端，缺点"
+    },
+    {
+     "id": "kebebasan",
+     "cn": "自由"
+    },
+    {
+     "id": "kesenangan",
+     "cn": "乐趣"
+    },
+    {
+     "id": "keberagaman",
+     "cn": "多样性"
+    },
+    {
+     "id": "kebersamaan",
+     "cn": "和睦相处；合作性"
+    },
+    {
+     "id": "keberuntungan",
+     "cn": "运气"
+    },
+    {
+     "id": "keberangkatan",
+     "cn": "出发"
+    },
+    {
+     "id": "kerakyatan",
+     "cn": "民主性"
+    },
+    {
+     "id": "kemanusiaan",
+     "cn": "人性"
+    },
+    {
+     "id": "ketuhanan",
+     "cn": "神性"
+    },
+    {
+     "id": "kerajaan",
+     "cn": "王国"
+    },
+    {
+     "id": "kepresidenan",
+     "cn": "总统府"
+    },
+    {
+     "id": "kementerian",
+     "cn": "部委"
+    },
+    {
+     "id": "kelurahan",
+     "cn": "村"
+    },
+    {
+     "id": "kegubernuran",
+     "cn": "省长公署"
+    },
+    {
+     "id": "kedutaan",
+     "cn": "使馆"
+    },
+    {
+     "id": "kecamatan",
+     "cn": "镇"
+    },
+    {
+     "id": "kewalahan",
+     "cn": "无力应对，招架不住"
+    },
+    {
+     "id": "kehujanan",
+     "cn": "淋雨"
+    },
+    {
+     "id": "kepanasan",
+     "cn": "太热"
+    },
+    {
+     "id": "keberatan",
+     "cn": "太重；不同意"
+    },
+    {
+     "id": "kebesaran",
+     "cn": "太大"
+    },
+    {
+     "id": "kebanyakan",
+     "cn": "太多"
+    },
+    {
+     "id": "kekecilan",
+     "cn": "太小"
+    },
+    {
+     "id": "kewajiban",
+     "cn": "义务，责任"
+    },
+    {
+     "id": "kekuasaan",
+     "cn": "权力；统治权"
+    },
+    {
+     "id": "kepribadian",
+     "cn": "个性；民族特性"
+    },
+    {
+     "id": "Katanya kedudukan wanita di Tiongkok sama dengan lelaki.",
+     "cn": "据说中国女人的地位与男人平等。"
+    },
+    {
+     "id": "Manusia harus berusaha terus untuk kerakyatan.",
+     "cn": "为了民主，人类必须不懈努力。"
+    },
+    {
+     "id": "Tentara Indonesia yang lemah kewalahan menangkis serangan tentara Belanda.",
+     "cn": "印尼军队实力太弱，无法阻挡强大的荷军攻势。"
+    },
+    {
+     "id": "Bawalah payung kalau tidak mau kehujanan.",
+     "cn": "如果不想淋雨就带伞。"
+    },
+    {
+     "id": "Rumah ini kebesaran bagi keluarga kami.",
+     "cn": "这房子对我们家来说太大了。"
+    },
+    {
+     "id": "Memelihara perdamaian dunia adalah kewajiban kita semua.",
+     "cn": "维护世界和平是我们大家的责任。"
+    }
+   ]
+  },
+  {
+   "id": "-an-009",
+   "term": "-an",
+   "title": "动作的结果（名词化）",
+   "lesson": "第12、13、14课",
+   "explain": "本课 -an 形式接续名词，表示“动作的结果”。",
+   "examples": [
+    {
+     "id": "bangunan",
+     "cn": "建筑物"
+    },
+    {
+     "id": "serangan",
+     "cn": "攻击"
+    },
+    {
+     "id": "sumbangan",
+     "cn": "捐献"
+    },
+    {
+     "id": "warisan",
+     "cn": "遗产"
+    },
+    {
+     "id": "pameran",
+     "cn": "展览"
+    },
+    {
+     "id": "sebutan",
+     "cn": "称号"
+    },
+    {
+     "id": "patokan",
+     "cn": "准则"
+    },
+    {
+     "id": "rombongan",
+     "cn": "团，队"
+    },
+    {
+     "id": "angkatan",
+     "cn": "届，级；军队"
+    },
+    {
+     "id": "letusan",
+     "cn": "喷发"
+    },
+    {
+     "id": "hukuman",
+     "cn": "惩罚"
+    },
+    {
+     "id": "hubungan",
+     "cn": "关系"
+    },
+    {
+     "id": "kejutan",
+     "cn": "惊喜"
+    },
+    {
+     "id": "Bangunan kuno ditemukan di bawah tanah.",
+     "cn": "地下发现了古建筑。"
+    },
+    {
+     "id": "Mengapa itu dijadikan patokan hidup kita?",
+     "cn": "为什么把它作为我们生活的准则？"
+    }
+   ]
+  },
+  {
+   "id": "peN-…-anpe-an-010",
+   "term": "peN-…-an（pe-an）",
+   "title": "动作本身、过程或结果 / 地点",
+   "lesson": "第4、6、9、10、13课",
+   "explain": "（1）pe+动词+an，表示“动作本身、过程或结果”。\n（2）pe+动词+an，表示“地点”。\n（3）pe+名词词根，表示“……的人/者”。",
+   "examples": [
+    {
+     "id": "pengaturan",
+     "cn": "安排"
+    },
+    {
+     "id": "pemerintahan",
+     "cn": "政府；治理"
+    },
+    {
+     "id": "peninggalan",
+     "cn": "遗留物，文物"
+    },
+    {
+     "id": "penyeberangan",
+     "cn": "穿越，横渡；渡口；人行横道"
+    },
+    {
+     "id": "penginapan",
+     "cn": "住宿处"
+    },
+    {
+     "id": "pengetahuan",
+     "cn": "知识"
+    },
+    {
+     "id": "pembukaan",
+     "cn": "开幕式"
+    },
+    {
+     "id": "pemandu",
+     "cn": "导游"
+    },
+    {
+     "id": "pemilik",
+     "cn": "所有者，业主"
+    },
+    {
+     "id": "pengungsi",
+     "cn": "难民"
+    },
+    {
+     "id": "penumpang",
+     "cn": "乘客"
+    },
+    {
+     "id": "penguasa",
+     "cn": "统治者，掌权者"
+    },
+    {
+     "id": "pengaruh",
+     "cn": "影响"
+    },
+    {
+     "id": "Pengaturan letak barang di Pasar Xinshi memudahkan pembeli.",
+     "cn": "新市市场物品的摆放方便了购买者。"
+    },
+    {
+     "id": "Pemerintahan Jokowi terkenal dengan kebijakan merakyat.",
+     "cn": "佐科政府出台的政策很亲民。"
+    },
+    {
+     "id": "Kita bisa mencari tempat penginapan dengan App ini.",
+     "cn": "我们可以用这个 App 找住处。"
+    }
+   ]
+  },
+  {
+   "id": "per-…-anper-an-011",
+   "term": "per-…-an（per-an）",
+   "title": "动作过程、地点或结果",
+   "lesson": "第1、2、3、4、9、10、13课",
+   "explain": "（1）per+形容词+an，表示“动作结果”。\n（2）per+名词+an，表示“地点”。\n（3）per-an，表示“动作过程或地点”。",
+   "examples": [
+    {
+     "id": "peraturan",
+     "cn": "规定，条例"
+    },
+    {
+     "id": "perusahaan",
+     "cn": "公司"
+    },
+    {
+     "id": "perkembangan",
+     "cn": "发展"
+    },
+    {
+     "id": "perhentian",
+     "cn": "停车站"
+    },
+    {
+     "id": "perbandingan",
+     "cn": "比较"
+    },
+    {
+     "id": "persimpangan",
+     "cn": "岔路口"
+    },
+    {
+     "id": "perlengkapan",
+     "cn": "装备，用品"
+    },
+    {
+     "id": "pertempuran",
+     "cn": "战斗"
+    },
+    {
+     "id": "pertunjukan",
+     "cn": "表演"
+    },
+    {
+     "id": "percintaan",
+     "cn": "爱情"
+    },
+    {
+     "id": "permainan",
+     "cn": "玩具；游戏"
+    },
+    {
+     "id": "pertanyaan",
+     "cn": "问题"
+    },
+    {
+     "id": "pertemuan",
+     "cn": "见面，会议"
+    },
+    {
+     "id": "penemuan",
+     "cn": "发明"
+    },
+    {
+     "id": "perbuatan",
+     "cn": "所做的事，举止行为"
+    },
+    {
+     "id": "perkumpulan",
+     "cn": "协会"
+    },
+    {
+     "id": "pengumpulan",
+     "cn": "收集，筹集"
+    },
+    {
+     "id": "Ketat sekali peraturan universitas kami.",
+     "cn": "我们大学的校规很严。"
+    },
+    {
+     "id": "Makin banyak perusahaan makanan online.",
+     "cn": "线上食品公司越来越多。"
+    },
+    {
+     "id": "Persimpangan pertama ada di depan.",
+     "cn": "第一个路口在前面。"
+    },
+    {
+     "id": "pertunjukan wayang",
+     "cn": "哇扬表演"
+    }
+   ]
+  },
+  {
+   "id": "-nya-012",
+   "term": "-nya",
+   "title": "指代/领属 / 改变词性 / 各类标记语",
+   "lesson": "第1–14课（各课均设“本课-nya的含义及用法”）",
+   "explain": "（1）作定语，指代上文提及的事或物（相当于“他的/她的/它的/其”）。\n（2）改变词性（如 名词+nya→副词）。\n（3）作宾语，指代上文提及的事或物。\n（4）作定语/宾语，相当于第二人称代词（你/您）。\n（5）yang结构定语从句标记语。\n（6）谓语从句标记语。\n（7）强调语气。\n（8）委婉语气。\n（9）感叹句标记语。\n（10）被动语态施动者。",
+   "examples": [
+    {
+     "id": "Gunung Merapi terletak di utaranya.",
+     "cn": "默拉皮火山位于它的北面。"
+    },
+    {
+     "id": "Jadi Sultan dan Keraton Jogja bertahan sampai sekarang berkat sumbangannya?",
+     "cn": "那么日惹苏丹和王宫能保留到现在，是因为他的贡献吗？"
+    },
+    {
+     "id": "akhir（名词）+nya → akhirnya（副词）",
+     "cn": "最后，终于"
+    },
+    {
+     "id": "pokok（名词）+nya → pokoknya（副词）",
+     "cn": "总之"
+    },
+    {
+     "id": "se+cukup（形容词）+nya → secukupnya（副词）",
+     "cn": "适量"
+    },
+    {
+     "id": "Maksudnya harus rela menerima hukuman alam atau patuh padanya?",
+     "cn": "他的意思是必须甘愿接受自然的惩罚，还是顺从于它？"
+    },
+    {
+     "id": "Terima kasih atas oleh-olehnya.",
+     "cn": "谢谢你的礼物。"
+    },
+    {
+     "id": "Guangdong termasuk provinsi yang maju ekonominya.",
+     "cn": "广东属于经济发达的省份。"
+    },
+    {
+     "id": "Bus umum sedikit jumlahnya jika dibandingkan dengan mobil.",
+     "cn": "与汽车相比，公共汽车的数量较少。"
+    },
+    {
+     "id": "Jalannya macet.",
+     "cn": "路上堵车。"
+    },
+    {
+     "id": "Tiketnya kita beli masing-masing.",
+     "cn": "票我们各自买。"
+    },
+    {
+     "id": "Betapa bahagianya makan dan minum sepuas-puasnya!",
+     "cn": "尽情吃喝多幸福啊！"
+    },
+    {
+     "id": "Bahaya sekali bila menghirup gas beracun yang dimuntahkannya.",
+     "cn": "吸入它喷出的毒气非常危险。"
+    }
+   ]
+  },
+  {
+   "id": "se--013",
+   "term": "se- / se-…-nya",
+   "title": "同样 / 一 / 词性转换",
+   "lesson": "第1、3、7、8、9课",
+   "explain": "（1）se+名词，表示“同样”。\n（2）se+名词，表示“一”（数量词）。\n（3）se+形容词+nya，构成副词/连词。",
+   "examples": [
+    {
+     "id": "selaras（音调）",
+     "cn": "一致；和谐"
+    },
+    {
+     "id": "seragam（种类）",
+     "cn": "同类"
+    },
+    {
+     "id": "seperangkat（元件/部件/器件）",
+     "cn": "一套"
+    },
+    {
+     "id": "secukupnya",
+     "cn": "适量"
+    },
+    {
+     "id": "selanjutnya",
+     "cn": "接着，然后"
+    },
+    {
+     "id": "sebaiknya",
+     "cn": "最好"
+    },
+    {
+     "id": "Makanlah secukupnya!",
+     "cn": "适量吃！"
+    },
+    {
+     "id": "Selanjutnya, kita baca kata baru.",
+     "cn": "接着，我们读生词。"
+    },
+    {
+     "id": "Sebaiknya kita makan pelan-pelan.",
+     "cn": "我们最好慢点吃。"
+    }
+   ]
+  },
+  {
+   "id": "se+形容词重叠+nya-014",
+   "term": "se+形容词重叠+nya",
+   "title": "极限级（=se+形容词+mungkin）",
+   "lesson": "第9、10课",
+   "explain": "se+形容词重叠+nya 表示极限级，相当于 se+形容词+mungkin，在句中充当状语。",
+   "examples": [
+    {
+     "id": "sebaik-baiknya",
+     "cn": "极好，尽量好"
+    },
+    {
+     "id": "sepuas-puasnya",
+     "cn": "尽情，尽兴"
+    },
+    {
+     "id": "setinggi-tingginya",
+     "cn": "极高"
+    },
+    {
+     "id": "setipis-tipisnya",
+     "cn": "极薄"
+    },
+    {
+     "id": "semanis-manisnya",
+     "cn": "极其可爱"
+    },
+    {
+     "id": "Kita harus menggunakan waktu sebaik-baiknya.",
+     "cn": "我们要充分利用时间。"
+    },
+    {
+     "id": "Betapa bahagianya makan dan minum sepuas-puasnya.",
+     "cn": "尽情吃喝多幸福啊！"
+    },
+    {
+     "id": "Daging sapi dirisnya setipis-tipisnya.",
+     "cn": "他把牛肉切得极薄。"
+    },
+    {
+     "id": "Kerjakan tugas Anda sebaik-baiknya.",
+     "cn": "把你的任务尽量做好。"
+    }
+   ]
+  },
+  {
+   "id": "memper-(i-kan)-015",
+   "term": "memper-(i/kan)",
+   "title": "使动（使受动者做词根动作）",
+   "lesson": "第1、2、3课",
+   "explain": "（1）加前缀 memper- 或夹缀 memper-i/kan，与加前缀 ber- 的变音规律一致。\n（2）此类接续动词的词根可以是动词、名词、形容词、数词等，都是及物动词。\n（3）memper+动词+kan 表示“使受动者做词根动作”。",
+   "examples": [
+    {
+     "id": "memperlihatkan",
+     "cn": "显示，展示"
+    },
+    {
+     "id": "memperkenalkan",
+     "cn": "介绍"
+    },
+    {
+     "id": "memperdengarkan",
+     "cn": "唱（歌）"
+    },
+    {
+     "id": "memperingatkan",
+     "cn": "提醒，警告"
+    },
+    {
+     "id": "mempertontonkan",
+     "cn": "表演"
+    },
+    {
+     "id": "mempertunjukkan",
+     "cn": "表演"
+    },
+    {
+     "id": "memperbanyak",
+     "cn": "增加"
+    },
+    {
+     "id": "memperingati",
+     "cn": "纪念"
+    },
+    {
+     "id": "memperbaiki",
+     "cn": "改善"
+    },
+    {
+     "id": "memperluas",
+     "cn": "扩大"
+    },
+    {
+     "id": "mempelajari",
+     "cn": "学习；研究"
+    },
+    {
+     "id": "Dia telah lama mempelajari budaya Indonesia.",
+     "cn": "他研究印尼文化很久了。"
+    }
+   ]
+  },
+  {
+   "id": "重叠Reduplikasi-016",
+   "term": "重叠（Reduplikasi）",
+   "title": "名词/形容词/副词/动词重叠",
+   "lesson": "第2、4、6、10、13课",
+   "explain": "名词重叠：单纯重叠、加缀重叠（-an）、变音重叠，表示复数或类别。\n形容词重叠一般表示“强调或复数”，分单纯重叠、变音重叠、加缀重叠。\n副词重叠分词根重叠与 se+形容词重叠+nya。\n动词重叠：me+词根重叠表示“动作多次或重复进行”；词根+me+词根表示“互动”。",
+   "examples": [
+    {
+     "id": "pohon-pohon",
+     "cn": "树木"
+    },
+    {
+     "id": "rempah-rempah",
+     "cn": "各种香料"
+    },
+    {
+     "id": "buah-buahan",
+     "cn": "各种水果"
+    },
+    {
+     "id": "obat-obatan",
+     "cn": "各种药品"
+    },
+    {
+     "id": "kenang-kenangan",
+     "cn": "纪念物，纪念品"
+    },
+    {
+     "id": "sayur-mayur",
+     "cn": "各种蔬菜"
+    },
+    {
+     "id": "gerak-gerik",
+     "cn": "各种动作"
+    },
+    {
+     "id": "desas-desus",
+     "cn": "谣言"
+    },
+    {
+     "id": "tindak-tanduk",
+     "cn": "举止行为"
+    },
+    {
+     "id": "lauk-pauk",
+     "cn": "各种荤菜"
+    },
+    {
+     "id": "teka-teki",
+     "cn": "谜语"
+    },
+    {
+     "id": "warna-warni",
+     "cn": "五颜六色"
+    },
+    {
+     "id": "goreng-gorengan",
+     "cn": "油炸食品"
+    },
+    {
+     "id": "sayur-sayuran",
+     "cn": "各种蔬菜"
+    },
+    {
+     "id": "sedang-sedang",
+     "cn": "适中的"
+    },
+    {
+     "id": "repot-repot",
+     "cn": "麻烦"
+    },
+    {
+     "id": "malu-malu",
+     "cn": "害羞的"
+    },
+    {
+     "id": "samar-samar",
+     "cn": "隐约的"
+    },
+    {
+     "id": "kacau-balau",
+     "cn": "乱七八糟"
+    },
+    {
+     "id": "ramah tamah",
+     "cn": "和蔼可亲"
+    },
+    {
+     "id": "pas-pasan",
+     "cn": "勉强糊口"
+    },
+    {
+     "id": "besar-besaran",
+     "cn": "大规模"
+    },
+    {
+     "id": "kecil-kecilan",
+     "cn": "小规模"
+    },
+    {
+     "id": "pelan-pelan",
+     "cn": "缓慢地"
+    },
+    {
+     "id": "cepat-cepat",
+     "cn": "快速地"
+    },
+    {
+     "id": "sedikit-sedikit",
+     "cn": "一点点地"
+    },
+    {
+     "id": "diam-diam",
+     "cn": "悄悄地"
+    },
+    {
+     "id": "tinggi-tinggi",
+     "cn": "高高地"
+    },
+    {
+     "id": "mencari-cari",
+     "cn": "反复寻找"
+    },
+    {
+     "id": "membagi-bagi",
+     "cn": "分发"
+    },
+    {
+     "id": "bantu-membantu",
+     "cn": "互帮互助"
+    },
+    {
+     "id": "tawar-menawar",
+     "cn": "讨价还价"
+    },
+    {
+     "id": "Aku memilih yang harganya sedang-sedang.",
+     "cn": "我选价格适中的。"
+    },
+    {
+     "id": "Jangan malu-malu!",
+     "cn": "别害羞！"
+    },
+    {
+     "id": "Orang tua Adi hidup pas-pasan di kota besar.",
+     "cn": "阿迪父母在大城市生活勉强温饱。"
+    },
+    {
+     "id": "Tahun Baru 2018 dirayakan secara besar-besaran.",
+     "cn": "2018年新年庆祝规模很大。"
+    },
+    {
+     "id": "Pelan-pelan, tak perlu buru-buru.",
+     "cn": "慢慢来，不必急。"
+    },
+    {
+     "id": "Kita harus bantu-membantu.",
+     "cn": "我们必须互帮互助。"
+    },
+    {
+     "id": "Saya tidak suka tawar-menawar.",
+     "cn": "我不爱讨价还价。"
+    }
+   ]
+  },
+  {
+   "id": "-wan-017",
+   "term": "-wan / -wati / -man",
+   "title": "外来词后缀：从事与词根含义相关职业的人",
+   "lesson": "第12课",
+   "explain": "外来词后缀 -wan、-wati、-man 表示“从事与词根含义相关职业的人”。",
+   "examples": [
+    {
+     "id": "bahasawan",
+     "cn": "语言学家"
+    },
+    {
+     "id": "ilmuwan",
+     "cn": "科学家"
+    },
+    {
+     "id": "bangsawan",
+     "cn": "贵族"
+    },
+    {
+     "id": "jutawan",
+     "cn": "百万富翁"
+    },
+    {
+     "id": "budayawan",
+     "cn": "文化人"
+    },
+    {
+     "id": "sejarawan",
+     "cn": "历史学家"
+    },
+    {
+     "id": "hartawan",
+     "cn": "富翁"
+    },
+    {
+     "id": "wisatawan",
+     "cn": "游客"
+    },
+    {
+     "id": "negarawan",
+     "cn": "国务活动家"
+    },
+    {
+     "id": "negarawati",
+     "cn": "女国务活动家"
+    },
+    {
+     "id": "sukarelawan",
+     "cn": "志愿者"
+    },
+    {
+     "id": "sukarelawati",
+     "cn": "女志愿者"
+    },
+    {
+     "id": "wartawan",
+     "cn": "记者"
+    },
+    {
+     "id": "wartawati",
+     "cn": "女记者"
+    },
+    {
+     "id": "seniman",
+     "cn": "艺术家"
+    },
+    {
+     "id": "seniwati",
+     "cn": "女艺术家"
+    }
+   ]
+  },
+  {
+   "id": "serba--018",
+   "term": "serba- / pari- / juru-",
+   "title": "其他前缀与构词成分",
+   "lesson": "第3、7、9课",
+   "explain": "serba- 是前缀，意为“全，都”，后跟形容词或副词。\npari- 是外来语前缀，相当于“全，都，整个”。\njuru 指掌握某项知识、技能的人，可译为“师”。",
+   "examples": [
+    {
+     "id": "serba baru",
+     "cn": "全新"
+    },
+    {
+     "id": "serba kurang",
+     "cn": "都缺"
+    },
+    {
+     "id": "serba bisa",
+     "cn": "全能"
+    },
+    {
+     "id": "serba salah",
+     "cn": "全错"
+    },
+    {
+     "id": "serba murah",
+     "cn": "都便宜"
+    },
+    {
+     "id": "pariwisata",
+     "cn": "旅游业"
+    },
+    {
+     "id": "juru masak",
+     "cn": "厨师"
+    },
+    {
+     "id": "juru rawat",
+     "cn": "护士"
+    },
+    {
+     "id": "juru gambar",
+     "cn": "画师"
+    },
+    {
+     "id": "juru bahasa",
+     "cn": "翻译员"
+    },
+    {
+     "id": "juru suara",
+     "cn": "音响师"
+    }
+   ]
+  }
+ ],
+ "语法归纳": [
+  {
+   "id": "联合复句-001",
+   "term": "联合复句",
+   "title": "由并列、转折、选择、递进、顺承、加和关系构成的复句",
+   "lesson": "第1–14课（各课均设“本课复句”）",
+   "explain": "联合复句各分句之间地位平等，主要包括并列、转折、选择、递进、顺承、加和等关系。",
+   "examples": [
+    {
+     "id": "并列关系：Di Istana Kuno di Beijing ada dinding dengan 9 naga, di Keraton Jogja ada dinding dengan satu naga.",
+     "cn": "北京故宫有九龙壁，日惹王宫有单龙壁。"
+    },
+    {
+     "id": "转折关系：Tidak ada alun-alun, tapi ada peninggalan kuno.",
+     "cn": "没有广场，但有古代遗迹。"
+    },
+    {
+     "id": "选择关系：Ini ukiran emas atau perak ya?",
+     "cn": "这是金雕刻还是银雕刻？"
+    },
+    {
+     "id": "递进关系：Tidak hanya kerasan, tapi juga jatuh cinta pada pandangan pertama.",
+     "cn": "不仅是习惯，而且是一见钟情呢。"
+    },
+    {
+     "id": "顺承关系：Mula-mula sepak bola, kemudian basket, kemudian bulu tangkis dan tenis, lalu gimnastik, sekarang berenang dan joging.",
+     "cn": "先是足球，然后是篮球，接着是羽毛球和网球，再是体操，现在是游泳和慢跑。"
+    },
+    {
+     "id": "加和关系：Bukankah penting juga untuk mencicipi kuliner yang lezat selain menikmati pemandangan?",
+     "cn": "除了欣赏风景，品尝美食难道不重要吗？"
+    }
+   ]
+  },
+  {
+   "id": "主从复句-002",
+   "term": "主从复句",
+   "title": "由主语/谓语/宾语/补语/定语从句及各类状语从句构成",
+   "lesson": "第1–14课（各课均设“本课复句”）",
+   "explain": "主从复句由一个主句和一个或多个从句构成，从句可分为：主语从句、谓语从句、宾语从句、补语从句、定语从句，以及时间、条件、原因、结果、目的、比喻等状语从句。",
+   "examples": [
+    {
+     "id": "主语从句：Tidak ada yang lebih menarik daripada main game.",
+     "cn": "没有什么比玩游戏更吸引人了。"
+    },
+    {
+     "id": "谓语从句：Sultan Jogja yang sekarang merangkap sebagai Gubernur DIY.",
+     "cn": "现任日惹苏丹兼任日惹特区省长。"
+    },
+    {
+     "id": "宾语从句：Aku mengira tawar-menawar merupakan aktivitas menarik.",
+     "cn": "我认为讨价还价是一项有趣的活动。"
+    },
+    {
+     "id": "补语从句：Aku hanya tahu aku anak tunggal.",
+     "cn": "我只知道我是独生子女。"
+    },
+    {
+     "id": "定语从句：Salah satunya ialah Mirota yang menjual berbagai suvenir khas Jogja.",
+     "cn": "其中之一就是出售各种日惹特色礼物的 Mirota 店。"
+    },
+    {
+     "id": "时间状语从句：Tugu telah kita lewati saat masih di taksi.",
+     "cn": "我们还在出租车里时就经过了纪念碑。"
+    },
+    {
+     "id": "条件状语从句：Jika kamu suka topeng, ada banyak pilihan di Mirota.",
+     "cn": "如果你喜欢面具，Mirota 里有很多选择。"
+    },
+    {
+     "id": "原因状语从句：Tempat itu disebut titik nol karena menjadi patokan untuk menentukan jarak.",
+     "cn": "那个地方之所以叫零点，是因为它是确定距离的基准。"
+    },
+    {
+     "id": "结果状语从句：Banyak sekali orang di sini sampai berdesakan.",
+     "cn": "这里人非常多，以至于挤作一团。"
+    },
+    {
+     "id": "目的状语从句：Daging harus direbus sampai empuk agar mudah dimakan.",
+     "cn": "肉要煮到软，才容易吃。"
+    },
+    {
+     "id": "比喻状语从句：Kata orang Jawa kan kita ini hidup seperti mampir minum di dunia.",
+     "cn": "爪哇人说活在世上就像进来喝杯茶的功夫。"
+    }
+   ]
+  },
+  {
+   "id": "疑问句-003",
+   "term": "疑问句",
+   "title": "特指 / 是非 / 反问 / 选择",
+   "lesson": "第1–14课（各课均设“本课疑问句”）",
+   "explain": "（1）特指疑问句：用疑问词（apa、siapa、kapan、di mana、ke mana、dari mana、mengapa、kenapa、berapa、bagaimana 等）提问。\n（2）是非疑问句：陈述语序加问号，询问某事是否成立。\n（3）反问句：用 Bukankah、Kok、kan 等表示反问，带有预期答案。\n（4）选择疑问句：用 atau 连接选项，询问“是A还是B”。",
+   "examples": [
+    {
+     "id": "特指：Apa yang dapat kami bantu?",
+     "cn": "我们能帮您什么？"
+    },
+    {
+     "id": "特指：Bagaimana hasilnya?",
+     "cn": "结果怎么样？"
+    },
+    {
+     "id": "特指：Kalian berasal dari mana?",
+     "cn": "你们从哪里来？"
+    },
+    {
+     "id": "是非：Ada keris di punggung?",
+     "cn": "背上有克里斯短剑吗？"
+    },
+    {
+     "id": "是非：Gunung Merapi masih aktif ya?",
+     "cn": "默拉皮火山还活跃吧？"
+    },
+    {
+     "id": "反问：Bukankah itu dasar negara RI dan salah satu di antara lima tiang NKRI?",
+     "cn": "那不就是印度尼西亚共和国的国家基础，也是建国五基之一吗？"
+    },
+    {
+     "id": "反问：Kok kamu tahu?",
+     "cn": "你怎么知道？"
+    },
+    {
+     "id": "选择：Kedudukannya di bawah atau sama dengan presiden?",
+     "cn": "它的地位低于总统还是与总统相同？"
+    },
+    {
+     "id": "选择：Beli tiket PP atau tiket sekali jalan?",
+     "cn": "买往返票还是单程票？"
+    }
+   ]
+  },
+  {
+   "id": "陈述句句型-004",
+   "term": "陈述句句型",
+   "title": "主语、谓语、宾语、补语、状语的基本组合",
+   "lesson": "第1–14课（各课均设“本课陈述句”）",
+   "explain": "（1）主语+谓语（S+P）\n（2）主语+谓语+宾语（S+P+O）\n（3）主语+谓语+补语（S+P+Pel）\n（4）主语+谓语+状语（S+P+K）\n（5）主语+谓语+宾语+状语（S+P+O+K）\n（6）主语+谓语+宾语+补语（S+P+O+Pel）\n（7）谓语+主语（P+S，存在句）\n（8）谓语+主语+状语（P+S+K）\n（9）状语+谓语+主语（K+P+S）\n（10）宾语+主语+谓语（O+S+P）",
+   "examples": [
+    {
+     "id": "主语+谓语：Ini suami saya.",
+     "cn": "这是我丈夫。"
+    },
+    {
+     "id": "主语+谓语：Anak-anak sekarang pintar semua.",
+     "cn": "现在的孩子都很聪明。"
+    },
+    {
+     "id": "主语+谓语+宾语：Tentara Indonesia menangkis serangan tentara Belanda.",
+     "cn": "印尼军队抵挡荷兰军队的进攻。"
+    },
+    {
+     "id": "主语+谓语+补语：Abdi dalem ialah pegawai keraton.",
+     "cn": "Abdi dalem 就是王宫雇员。"
+    },
+    {
+     "id": "主语+谓语+状语：Keraton Jogja masuk ke Daftar Warisan Dunia UNESCO pada tahun 1995.",
+     "cn": "日惹王宫于1995年列入联合国教科文组织世界遗产名录。"
+    },
+    {
+     "id": "主语+谓语+宾语+状语：Gunung Merapi memiliki hubungan khusus dengan Keraton Jogja.",
+     "cn": "默拉皮火山与日惹王宫有着特殊的关系。"
+    },
+    {
+     "id": "主语+谓语+宾语+补语：Nanti kami mengajak kalian menonton film.",
+     "cn": "待会儿我们带你们去看电影。"
+    },
+    {
+     "id": "谓语+主语：Ada banyak tempat wisata yang terkenal di sekitar sini.",
+     "cn": "这附近有很多著名景点。"
+    },
+    {
+     "id": "谓语+主语+状语：Ada asap mengepul dari bagian teratas.",
+     "cn": "顶部有烟冒出。"
+    },
+    {
+     "id": "状语+谓语+主语：Di Keraton Yogyakarta ada kompleks bangunan umum dan khusus.",
+     "cn": "日惹王宫里有公共和专用建筑群。"
+    },
+    {
+     "id": "宾语+主语+谓语：HP pun dia belum punya.",
+     "cn": "他连手机都没有。"
+    }
+   ]
+  },
+  {
+   "id": "祈使句-005",
+   "term": "祈使句",
+   "title": "一般 / 委婉 / 邀请 / 禁止语气",
+   "lesson": "第7、11课",
+   "explain": "（1）一般语气：直接用动词命令式。\n（2）委婉语气：用 silakan、coba 等引出。\n（3）邀请或希望语气：用 mari 引出。\n（4）禁止语气：用 jangan 引出。",
+   "examples": [
+    {
+     "id": "一般语气：Cuci bersih 5 butir bawang putih.",
+     "cn": "把5瓣大蒜洗干净。"
+    },
+    {
+     "id": "一般语气：Pilih dan ambil sendiri ya.",
+     "cn": "自己挑自己拿啊。"
+    },
+    {
+     "id": "委婉语气：Silakan mampir ke rumah saya kalau Ibu dan Bapak ke Tiongkok.",
+     "cn": "要是伯父伯母到中国，请到我家坐坐。"
+    },
+    {
+     "id": "委婉语气：Coba minum teh Indonesia ya.",
+     "cn": "尝尝印尼茶吧。"
+    },
+    {
+     "id": "邀请语气：Mari tepuk tangan untuk mereka berdua!",
+     "cn": "让我们为他俩鼓掌！"
+    },
+    {
+     "id": "邀请语气：Mari semua.",
+     "cn": "大家一起来吧。"
+    },
+    {
+     "id": "禁止语气：Jangan segan-segan ya.",
+     "cn": "别客气。"
+    },
+    {
+     "id": "禁止语气：Yang jago jangan malu-malu kucing.",
+     "cn": "会的人别害羞。"
+    }
+   ]
+  },
+  {
+   "id": "yang-006",
+   "term": "yang 结构",
+   "title": "定语 / 主语从句 / 定语从句的标记语",
+   "lesson": "第1、2、3、6、9、11课（各课均设“本课yang结构”）",
+   "explain": "（1）yang+名词/名词短语作定语，表示“强调”。\n（2）yang+形容词/动宾结构作定语或定语从句。\n（3）yang+不及物动词/介宾结构作主语（从句）。\n（4）yang+及物动词被动式作主语从句。\n（5）yang+指示代词/数词作主语。\n（6）yang结构作定语从句。",
+   "examples": [
+    {
+     "id": "Adik yang perempuan tidak ikut.",
+     "cn": "妹妹没有参加。"
+    },
+    {
+     "id": "Traveloka adalah perusahaan Indonesia yang menyediakan jasa online.",
+     "cn": "Traveloka 是一家提供在线服务的印尼公司。"
+    },
+    {
+     "id": "Ada yang mulai bermimpi di siang bolong.",
+     "cn": "有人大白天就开始做梦。"
+    },
+    {
+     "id": "Ada yang dapat Ika rekomendasikan?",
+     "cn": "有什么 Ika 可以推荐的吗？"
+    },
+    {
+     "id": "Yang ini foto keluarga orang tua saya; yang satu lagi foto keluarga mertua saya.",
+     "cn": "这张是我父母家的照片，那张是我岳父母家的照片。"
+    },
+    {
+     "id": "Buku yang saya beli sangat menarik.",
+     "cn": "我买的那本书很有趣。"
+    },
+    {
+     "id": "Hanya Pak Arif yang di Jogja.",
+     "cn": "只有 Arif 先生住在日惹。"
+    }
+   ]
+  },
+  {
+   "id": "adalah-007",
+   "term": "adalah / ialah",
+   "title": "系动词：是",
+   "lesson": "第13课",
+   "explain": "本课系动词 ialah 与 adalah 含义相同，用法相近，大多数情况可互代。\n（1）adalah 后跟的补语有的说明主语类别（可为名词/动词/从句），有的是对主语的描写（多为形容词），有时可倒装（系动词+补语+主语）。\n（2）ialah 后面跟的补语通常说明主语类别或对主语的解释（可为名词/动词/从句），一般不用形容词，不可倒装。",
+   "examples": [
+    {
+     "id": "Orang yang berdiri di sebelah Mutia adalah temanku.",
+     "cn": "站在穆蒂娅身边的是我朋友。"
+    },
+    {
+     "id": "Tugas hari ini adalah menyelesaikan PR.",
+     "cn": "今天的任务是完成作业。"
+    },
+    {
+     "id": "Adalah tidak benar bahwa Mutia datang dari keluarga miskin.",
+     "cn": "说穆蒂娅出身贫困是不对的。"
+    },
+    {
+     "id": "Menggunakan bahasa yang baik ialah menggunakan bahasa yang sesuai dengan lingkungannya.",
+     "cn": "使用好的语言就是使用符合语境的语言。"
+    },
+    {
+     "id": "Guru yang sedang berbicara itu ialah guru Mutia.",
+     "cn": "讲话的那位是穆蒂娅老师。"
+    }
+   ]
+  },
+  {
+   "id": "merupakan-008",
+   "term": "merupakan / menjadi",
+   "title": "系动词：是 / 成为",
+   "lesson": "第2、3课",
+   "explain": "merupakan：词根为 rupa（名词），是 me-kan 形式接续动词中较特殊的词；既可是及物动词，也可是系动词。作系动词时与 adalah、menjadi 含义和用法一致，后跟补语。\nmenjadi：（1）当，成为；（2）变得。",
+   "examples": [
+    {
+     "id": "Indonesia merupakan negeri kepulauan terbesar di dunia.",
+     "cn": "印尼是世界上最大的群岛国家。"
+    },
+    {
+     "id": "Kota Guangzhou merupakan gerbang selatan Tiongkok.",
+     "cn": "广州是中国的南大门。"
+    },
+    {
+     "id": "Adik perempuannya ingin menjadi orang besar.",
+     "cn": "她妹妹想成为大人物。"
+    },
+    {
+     "id": "Menjadi guru adalah cita-cita ibunya.",
+     "cn": "当老师是他母亲的理想。"
+    },
+    {
+     "id": "Warna daun menjadi kuning pada musim gugur.",
+     "cn": "秋天树叶变黄。"
+    }
+   ]
+  },
+  {
+   "id": "不定数词-009",
+   "term": "不定数词 beberapa / suatu / seluruh / segala",
+   "title": "不定数词",
+   "lesson": "第4、6、7、8课",
+   "explain": "beberapa：一些，几个（表示数量不多）。\nsuatu：只能作定语，修饰除人或动物以外的名词，相当于“某或某个……”。\nseluruh：全体的，完整的，只能作定语，置于中心词前，其修饰的中心词是表示整体的名词。\nsegala：各种，修饰名词或名词短语。",
+   "examples": [
+    {
+     "id": "Hanya beberapa orang yang ikut mendengar pidatonya.",
+     "cn": "听他讲座的就几个人。"
+    },
+    {
+     "id": "suatu tempat 某地；suatu daerah 某个地区；suatu negeri 某个国家",
+     "cn": "某（地/地区/国家）"
+    },
+    {
+     "id": "seluruh kelas 全班；seluruh rakyat 全体人民；seluruh dunia 全世界",
+     "cn": "全体、整个"
+    },
+    {
+     "id": "segala macam 各种各样；segala buku 各种书籍",
+     "cn": "各种"
+    }
+   ]
+  },
+  {
+   "id": "概数：belas-010",
+   "term": "概数：belas / puluh / ribu / juta + -an",
+   "title": "概数表达",
+   "lesson": "第11课",
+   "explain": "印尼语概数可由 belas/puluh/ribu/juta+an 表示。",
+   "examples": [
+    {
+     "id": "belasan 十几：Yang antri di depan hanya belasan orang saja.",
+     "cn": "排在前面的就十几人。"
+    },
+    {
+     "id": "puluhan 几十：Tamu yang datang kemarin puluhan orang.",
+     "cn": "昨天来了几十位客人。"
+    },
+    {
+     "id": "ribuan 几千：Ribuan penonton menyaksikan pertandingan.",
+     "cn": "几千名观众观看比赛。"
+    },
+    {
+     "id": "jutaan 几百万：Jutaan orang ingin pulang pada akhir tahun ini.",
+     "cn": "几百万人年底想回家。"
+    }
+   ]
+  },
+  {
+   "id": "复合形容词-011",
+   "term": "复合形容词",
+   "title": "黏着词素+自由词素 / 自由词素+自由词素",
+   "lesson": "第1课",
+   "explain": "复合形容词特点：两个词组合的形容词、固定词序、两个词义的总和。\n与一般形容词短语的区别：一般形容词短语词与词之间关系松散，可插入其他词（如 sangat tinggi、baik sekali）。\n与形容词习语短语的区别：形容词习语短语是指有引申义的形容词短语（如 kecil hati 生气的、malu-malu kucing 假的、jinak-jinak merpati 外柔内刚的、kecil-kecil cabai rawit 人小鬼大的）。\n复合形容词形式：第一，黏着词素+自由词素；第二，自由词素+自由词素。",
+   "examples": [
+    {
+     "id": "antarkota",
+     "cn": "城际的"
+    },
+    {
+     "id": "adikuasa",
+     "cn": "超级强权的"
+    },
+    {
+     "id": "mahakuasa",
+     "cn": "权力很大的"
+    },
+    {
+     "id": "internasional",
+     "cn": "国际的"
+    },
+    {
+     "id": "baik hati",
+     "cn": "善良的"
+    },
+    {
+     "id": "berat sebelah",
+     "cn": "偏的"
+    },
+    {
+     "id": "besar kepala",
+     "cn": "固执的"
+    },
+    {
+     "id": "buta huruf",
+     "cn": "文盲的"
+    }
+   ]
+  },
+  {
+   "id": "指示代词-012",
+   "term": "指示代词 begini / begitu 的区别",
+   "title": "这样 / 那样",
+   "lesson": "第3课",
+   "explain": "begini：第一，“这样”；第二，位于形容词后，可译为“这么，如此”。\nbegitu：第一，“那样”；第二，位于形容词前，意思是“如此，那么”，可与 tidak 连用（不这么……）；第三，begitu+juga 意为“同样如此”；第四，begitu+saja 意为“随随便便，马马虎虎”。",
+   "examples": [
+    {
+     "id": "Tolong belikan tas yang begini.",
+     "cn": "请帮买这样的包。"
+    },
+    {
+     "id": "Malam begini Anda datang juga.",
+     "cn": "这么晚你也来。"
+    },
+    {
+     "id": "Kalau begitu, kita harus cepat-cepat.",
+     "cn": "如果那样的话，咱们得快点。"
+    },
+    {
+     "id": "Pantas kamu begitu langsing.",
+     "cn": "难怪你那么苗条。"
+    },
+    {
+     "id": "Malam ini tidak begitu dingin.",
+     "cn": "今晚不怎么冷。"
+    },
+    {
+     "id": "Begitu juga di sekolah kami.",
+     "cn": "我们学校同样如此。"
+    },
+    {
+     "id": "Pertanyaan ini jangan dijawab begitu saja.",
+     "cn": "这个问题别随便回答。"
+    }
+   ]
+  },
+  {
+   "id": "复合动词：salah-013",
+   "term": "复合动词：salah + 动词",
+   "title": "复合动词（salah 作形容词与动词组合）",
+   "lesson": "第4课",
+   "explain": "salah 是形容词，salah+动词可组成复合动词。",
+   "examples": [
+    {
+     "id": "salah duga",
+     "cn": "猜错"
+    },
+    {
+     "id": "salah hitung",
+     "cn": "数错，算错"
+    },
+    {
+     "id": "salah pilih",
+     "cn": "选错"
+    },
+    {
+     "id": "salah lihat",
+     "cn": "看错"
+    },
+    {
+     "id": "salah paham",
+     "cn": "误解，误会"
+    },
+    {
+     "id": "salah masuk",
+     "cn": "进错"
+    },
+    {
+     "id": "salah tanya",
+     "cn": "问错"
+    }
+   ]
+  },
+  {
+   "id": "连动谓语句-014",
+   "term": "连动谓语句",
+   "title": "两个不及物动词连用",
+   "lesson": "第4课",
+   "explain": "“siap-siap（不及物动词）+joging（不及物动词）”是印尼语连动谓语句的一种形式。",
+   "examples": [
+    {
+     "id": "Kami berdua sedang siap-siap joging.",
+     "cn": "我俩正准备慢跑。"
+    }
+   ]
+  },
+  {
+   "id": "词义相同的两个形容词连用表强调-015",
+   "term": "词义相同的两个形容词连用表强调",
+   "title": "近义形容词连用",
+   "lesson": "第5课",
+   "explain": "词义相同的两个形容词连用可表示“强调”。",
+   "examples": [
+    {
+     "id": "cantik jelita",
+     "cn": "美丽动人"
+    },
+    {
+     "id": "Tiap hari ditemani sinar matahari yang cerah, bulan dan bintang yang terang benderang, gunung dan pantai yang memesona, pohon dan bunga yang cantik jelita.",
+     "cn": "每天都有美景作伴：白天是灿烂的阳光、璀璨的星空、迷人的山海、美丽的花朵。"
+    }
+   ]
+  },
+  {
+   "id": "makin=semakin…-016",
+   "term": "makin（=semakin）… makin …",
+   "title": "越来越……",
+   "lesson": "第3课",
+   "explain": "makin=semakin，意为“越来越……，日益”；也可用 makin … makin … 结构。",
+   "examples": [
+    {
+     "id": "Kehidupan kami (se)makin baik.",
+     "cn": "我们的生活越来越好。"
+    },
+    {
+     "id": "Barang-barang keperluan sehari-hari (se)makin murah.",
+     "cn": "日用品越来越便宜。"
+    },
+    {
+     "id": "makin lama makin gelap",
+     "cn": "天越来越黑"
+    },
+    {
+     "id": "makin lama makin baik",
+     "cn": "越来越好"
+    }
+   ]
+  },
+  {
+   "id": "印尼四级行政区域级别及其首长名-017",
+   "term": "印尼四级行政区域级别及其首长名",
+   "title": "行政区域名称",
+   "lesson": "第13课",
+   "explain": "印尼四级行政区域级别及其首长名。",
+   "examples": [
+    {
+     "id": "一级：provinsi 省 → gubernur 省长",
+     "cn": "省 → 省长"
+    },
+    {
+     "id": "二级：kabupaten 县 → bupati 县长",
+     "cn": "县 → 县长"
+    },
+    {
+     "id": "二级：kotamadya 市 → walikota 市长",
+     "cn": "市 → 市长"
+    },
+    {
+     "id": "三级：kecamatan 镇 → camat 镇长",
+     "cn": "镇 → 镇长"
+    },
+    {
+     "id": "四级：kelurahan 村 → lurah (kepala desa) 村长",
+     "cn": "村 → 村长"
+    }
+   ]
+  }
+ ]
+}

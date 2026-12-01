@@ -36,16 +36,17 @@ python tools\build_newbase1.py         # 生成 assets/newbase1.json（App 读�
 ## 语法书：《新编基础印尼语二（语法）》
 
 ```powershell
-python tools/build_grammar_book2.py            # 生成，写回 assets/grammar.json
-python tools/build_grammar_book2.py --check    # 只统计、校验，不写文件
+python tools/import_grammar_book2.py --check   # 只统计、校验
+python tools/import_grammar_book2.py           # 整体替换 book2，写回 assets/grammar.json（先备份 .bak）
 ```
 
-- 输入：`tools/source/新编基础印尼语二_扩充分类学习数据库.xlsx`（六个工作表：教材内容整理 / 模型补充语法 / 介词完整数据库 / 词缀与固定搭配 / 易混语法对比 / 介词例句练习库）。
-- 输出：只替换 `grammar.json` 里 `book = 新编基础印尼语二（语法）` 的条目，其它语法书原样保留。
-- 分类：句型 20 / 连词与从句 27 / 词缀 22 / 介词 40 / 否定与时态 9 / 比较与程度 4 / 词汇与搭配 12 / 辨析 15。
-- 「教材内容整理」与「词缀与固定搭配」里重复的词缀，在 `MERGE_MAP` 里合并成一条，词缀表的例词补进教材那条。
-- 练习题：介词的 24 道来自「介词例句练习库」原句挖空，干扰项取其它介词；辨析的 30 道来自「易混语法对比」的两个对比例句。其余条目暂无练习。
-- 改了 xlsx 就重跑这个脚本，再 `flutter test`、`flutter build apk`。
+- 输入：`docs/新编基础印尼语二-语法数据库.json`（`meta` + 四个分类表：介词 27 / 连词 24 / 词缀 18 / 语法归纳 17，共 86 条）。
+- 输出：只替换 `grammar.json` 里 `book = 新编基础印尼语二（语法）` 的条目，另一本《新编印尼语（语法）》原样保留。
+- 字段映射：`term → title`、`title → summary`、`explain + lesson → body`、`examples → examples`；新表不带练习，`practice` 留空。
+- `RELINK` 表负责把 book1 里指向旧 book2 的 `related` 重定向到新 id（如 `b2-p005 → dengan-005`）。
+- 改了 JSON 就重跑这个脚本，再 `flutter test`、`flutter build apk`。
+
+> 旧的 `build_grammar_book2.py`（从 xlsx 生成）已被这个 JSON 直导取代，不再维护。
 
 ## 依赖
 
