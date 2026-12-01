@@ -3838,5 +3838,2259 @@
     "g": "他宣读了给三名犯错误的军官降职的决定",
     "p": 1128,
     "lvl": 2
+  },
+  "aan": {
+    "w": "aan",
+    "g": "触及他做父亲的感情米女佣",
+    "p": 74,
+    "lvl": 1
+  },
+  "ahkauanehkan": {
+    "w": "ahkauanehkan",
+    "g": "你不必对那件事感到奇怪",
+    "p": 48,
+    "lvl": 2,
+    "ex": "yg  ahkauanehkan kita ialah sikapnya tiba-tiba berubah",
+    "exc": "使我们奇"
+  },
+  "akangadisitu": {
+    "w": "akangadisitu",
+    "g": "他对那个姑娘爱得发狂暴怒，狂暴",
+    "p": 330,
+    "lvl": 2
+  },
+  "akankaubeli": {
+    "w": "akankaubeli",
+    "g": "假如你中彩票，你要买什么",
+    "p": 18,
+    "lvl": 2
+  },
+  "akhirnyaia": {
+    "w": "akhirnyaia",
+    "g": "最后他把房子作为赌注",
+    "p": 1037,
+    "lvl": 2
+  },
+  "akupunjadi": {
+    "w": "akupunjadi",
+    "g": "她烫头发后又化妆，连我都认不出她来",
+    "p": 754,
+    "lvl": 2
+  },
+  "anaknyayglukaitu": {
+    "w": "anaknyayglukaitu",
+    "g": "她在她那受伤的孩子旁躺一会",
+    "p": 334,
+    "lvl": 2
+  },
+  "anjingyangbaik": {
+    "w": "anjingyangbaik",
+    "g": "我们让那条种狗与我们的狗交配以便获得优良的狗崽子",
+    "p": 419,
+    "lvl": 2
+  },
+  "anku": {
+    "w": "anku",
+    "g": "走投无路时，他要求我帮助",
+    "p": 776,
+    "lvl": 2
+  },
+  "antarabuku-buku": {
+    "w": "antarabuku-buku",
+    "g": "他把那封信夹在书丛中",
+    "p": 918,
+    "lvl": 2
+  },
+  "antarakondenya": {
+    "w": "antarakondenya",
+    "g": "她把花儿插在发馨上",
+    "p": 921,
+    "lvl": 2
+  },
+  "arsitektursbgsimfoni": {
+    "w": "arsitektursbgsimfoni",
+    "g": "他把设计工作类比为交响曲",
+    "p": 46,
+    "lvl": 2
+  },
+  "atasdirinyaitu": {
+    "w": "atasdirinyaitu",
+    "g": "他感到被解雇是对他的重大打击",
+    "p": 812,
+    "lvl": 2
+  },
+  "atkannya": {
+    "w": "atkannya",
+    "g": "我不知道他打算干什么",
+    "p": 723,
+    "lvl": 2
+  },
+  "ayahdannenek": {
+    "w": "ayahdannenek",
+    "g": "由于父亲和奶奶的生日本来就挨得很近，我们把他们俩的生日庆祝会合",
+    "p": 885,
+    "lvl": 2
+  },
+  "bagianhadiahitu": {
+    "w": "bagianhadiahitu",
+    "g": "他对奖金的分配方法似乎感到不满",
+    "p": 837,
+    "lvl": 2
+  },
+  "bantu-membantudan": {
+    "w": "bantu-membantudan",
+    "g": "我们在生活上应互相帮助互相提醒",
+    "p": 393,
+    "lvl": 2
+  },
+  "barangkedesa": {
+    "w": "barangkedesa",
+    "g": "老板叫他去乡下送货",
+    "p": 1111,
+    "lvl": 2
+  },
+  "barangmubiarkujaga": {
+    "w": "barangmubiarkujaga",
+    "g": "你去买票，你的行李我来看",
+    "p": 409,
+    "lvl": 2
+  },
+  "barnya": {
+    "w": "barnya",
+    "g": "请给那人打灯，我要给她照相",
+    "p": 590,
+    "lvl": 2
+  },
+  "bataitudngrapi": {
+    "w": "bataitudngrapi",
+    "g": "他把那些砖块码整齐",
+    "p": 1121,
+    "lvl": 2,
+    "ex": "pedagang yg bataitudngrapi beras akan dihukum",
+    "exc": "囤积大米的商人将受"
+  },
+  "batikini": {
+    "w": "batikini",
+    "g": "她喜欢这种花裙的花纹",
+    "p": 214,
+    "lvl": 2,
+    "ex": "kain itu dasarnya putih dan batikini nya merah",
+    "exc": "那块布是白"
+  },
+  "batukerikil": {
+    "w": "batukerikil",
+    "g": "他们给那条路垫上小石子",
+    "p": 592,
+    "lvl": 2
+  },
+  "bawahpohon": {
+    "w": "bawahpohon",
+    "g": "他们在树底下闲聊",
+    "p": 198,
+    "lvl": 2
+  },
+  "bawahsurat": {
+    "w": "bawahsurat",
+    "g": "他在信的末了签字",
+    "p": 164,
+    "lvl": 2
+  },
+  "bayinyakpdmaktetek": {
+    "w": "bayinyakpdmaktetek",
+    "g": "因奶水不够，她让自已的婴儿吃奶妈的奶鸡",
+    "p": 1083,
+    "lvl": 2
+  },
+  "beberapahal": {
+    "w": "beberapahal",
+    "g": "他们同我们在几件事上意见一致",
+    "p": 1114,
+    "lvl": 2
+  },
+  "belih": {
+    "w": "belih",
+    "g": "他给刚宰的鸡褪毛",
+    "p": 170,
+    "lvl": 2
+  },
+  "belimakanan": {
+    "w": "belimakanan",
+    "g": "他在等候去买食品的朋友",
+    "p": 1124,
+    "lvl": 2
+  },
+  "belumjugahilang": {
+    "w": "belumjugahilang",
+    "g": "尽管如此，我对他的怀疑仍未消除",
+    "p": 1162,
+    "lvl": 2
+  },
+  "berapabotolbir": {
+    "w": "berapabotolbir",
+    "g": "这次我要痛痛快地喝几瓶啤酒",
+    "p": 810,
+    "lvl": 2
+  },
+  "beratpduntanya": {
+    "w": "beratpduntanya",
+    "g": "他把两个重箱子驮在骆驼背上",
+    "p": 111,
+    "lvl": 2
+  },
+  "berdarahhidungnya": {
+    "w": "berdarahhidungnya",
+    "g": "他把那孩子打得鼻子流血",
+    "p": 1106,
+    "lvl": 2
+  },
+  "beruntungannya": {
+    "w": "beruntungannya",
+    "g": "我对他的走运不忌妒",
+    "p": 241,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "besaritu": {
+    "w": "besaritu",
+    "g": "他能把那粗藤条折弯",
+    "p": 116,
+    "lvl": 2
+  },
+  "biartinggal": {
+    "w": "biartinggal",
+    "g": "[成]无用的随它去，有用的留下来",
+    "p": 351,
+    "lvl": 2
+  },
+  "bilamasa": {
+    "w": "bilamasa",
+    "g": "[罕]何时，什么时候。，数",
+    "p": 145,
+    "lvl": 2,
+    "ex": "belumbisa bilamasa berhitung",
+    "exc": "还不会数数"
+  },
+  "bilnya": {
+    "w": "bilnya",
+    "g": "他把车速加快",
+    "p": 203,
+    "lvl": 2
+  },
+  "biri": {
+    "w": "biri",
+    "g": "他们正在剪羊毛",
+    "p": 217,
+    "lvl": 2
+  },
+  "buahan": {
+    "w": "buahan",
+    "g": "他是整批采购水果的人",
+    "p": 158,
+    "lvl": 1,
+    "pos": "名"
+  },
+  "buku-bukufilsafat": {
+    "w": "buku-bukufilsafat",
+    "g": "他在研究哲学著作",
+    "p": 1051,
+    "lvl": 2
+  },
+  "bulkan": {
+    "w": "bulkan",
+    "g": "他对记者发表的谈话使新闻界产",
+    "p": 141,
+    "lvl": 2
+  },
+  "bunyikanrasa": {
+    "w": "bunyikanrasa",
+    "g": "他不能掩盖羡慕之情",
+    "p": 452,
+    "lvl": 2
+  },
+  "cakanputusanbaginya": {
+    "w": "cakanputusanbaginya",
+    "g": "当法官宣读对他的判决时，他做出反应",
+    "p": 841,
+    "lvl": 2
+  },
+  "cepatkering": {
+    "w": "cepatkering",
+    "g": "他把他的沙笼布拿去晾晒，使它乾得快",
+    "p": 43,
+    "lvl": 2,
+    "ex": "ia cepatkering diripddinding",
+    "exc": "他把身体靠在墙上"
+  },
+  "cita-citanasional": {
+    "w": "cita-citanasional",
+    "g": "他们在实现民族理想方面观点一致",
+    "p": 244,
+    "lvl": 2
+  },
+  "dahdatang": {
+    "w": "dahdatang",
+    "g": "看他来了没有",
+    "p": 1067,
+    "lvl": 2
+  },
+  "dahku": {
+    "w": "dahku",
+    "g": "她做的菜味道很合我的口胃",
+    "p": 503,
+    "lvl": 2
+  },
+  "dahuluandlbukuini": {
+    "w": "dahuluandlbukuini",
+    "g": "我希望您乐意为这本书写序言",
+    "p": 995,
+    "lvl": 2
+  },
+  "danmaknakataitu": {
+    "w": "danmaknakataitu",
+    "g": "我们要弄明白这个词的念法和含义",
+    "p": 581,
+    "lvl": 2
+  },
+  "danya": {
+    "w": "danya",
+    "g": "他给父母带来了礼物",
+    "p": 108,
+    "lvl": 2,
+    "ex": "ia  danya belanjaannya ke rumah dng mobil",
+    "exc": "他把采"
+  },
+  "daranya": {
+    "w": "daranya",
+    "g": "他做买卖的本钱是从他兄弟那里借来的",
+    "p": 753,
+    "lvl": 2,
+    "pos": "名",
+    "ex": "si daranya helat",
+    "exc": "）（接待客人的)主人"
+  },
+  "datangmembawa": {
+    "w": "datangmembawa",
+    "g": "他来时带着礼物",
+    "p": 734,
+    "lvl": 2
+  },
+  "datangterlambat": {
+    "w": "datangterlambat",
+    "g": "对不起，我来迟了",
+    "p": 651,
+    "lvl": 2
+  },
+  "diaini": {
+    "w": "diaini",
+    "g": "她是我们班最漂亮的女同学公正女王",
+    "p": 839,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "diakan": {
+    "w": "diakan",
+    "g": "她正在准备早点",
+    "p": 898,
+    "lvl": 2,
+    "ex": "mereka sedang diakan",
+    "exc": "他们正在吃"
+  },
+  "diancampistol": {
+    "w": "diancampistol",
+    "g": "在手枪的威胁下他被迫听从",
+    "p": 259,
+    "lvl": 2
+  },
+  "diannyaygkhas": {
+    "w": "diannyaygkhas",
+    "g": "我对他独特的个性印象很深指示词指离说话人较远",
+    "p": 524,
+    "lvl": 2
+  },
+  "didalamhati": {
+    "w": "didalamhati",
+    "g": "她不哭，而是把悲痛埋在心里",
+    "p": 583,
+    "lvl": 2
+  },
+  "didalamnyakeluar": {
+    "w": "didalamnyakeluar",
+    "g": "他把瓶子翻过来使其中的残油流出来",
+    "p": 1126,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "didiaminyasaja": {
+    "w": "didiaminyasaja",
+    "g": "我不知道他为什么不理我",
+    "p": 248,
+    "lvl": 2
+  },
+  "diejekorang": {
+    "w": "diejekorang",
+    "g": "他不怕受人嘲笑",
+    "p": 265,
+    "lvl": 2
+  },
+  "dieksamien": {
+    "w": "dieksamien",
+    "g": "考试时他有点紧张",
+    "p": 266,
+    "lvl": 2
+  },
+  "digasakorang": {
+    "w": "digasakorang",
+    "g": "他被人打得鼻青脸肿",
+    "p": 304,
+    "lvl": 2
+  },
+  "dikampungnya": {
+    "w": "dikampungnya",
+    "g": "他是村里传播新观念的人",
+    "p": 1044,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "dilagi": {
+    "w": "dilagi",
+    "g": "他是个有修养而又慷概的人",
+    "p": 245,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "dimatanya": {
+    "w": "dimatanya",
+    "g": "在他眼里我们是废物",
+    "p": 898,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "dipekarangan": {
+    "w": "dipekarangan",
+    "g": "他在院子里和弟妹们嬉戏",
+    "p": 668,
+    "lvl": 2,
+    "pos": "动"
+  },
+  "dipengapdlkamarini": {
+    "w": "dipengapdlkamarini",
+    "g": "我不愿意被闷在这间房间里",
+    "p": 773,
+    "lvl": 2
+  },
+  "dipenurunanitu": {
+    "w": "dipenurunanitu",
+    "g": "在下坡路上他把车骑得飞快",
+    "p": 591,
+    "lvl": 2
+  },
+  "ditendanglawannya": {
+    "w": "ditendanglawannya",
+    "g": "当他对手突然踢他时，他躲闪开来",
+    "p": 269,
+    "lvl": 2
+  },
+  "dituduhtelah": {
+    "w": "dituduhtelah",
+    "g": "他被指控强奸幼女",
+    "p": 586,
+    "lvl": 2
+  },
+  "dl-penjelajahan": {
+    "w": "dl-penjelajahan",
+    "g": "在邀游太空中进行各种实验",
+    "p": 55,
+    "lvl": 2
+  },
+  "dlbelajar": {
+    "w": "dlbelajar",
+    "g": "他在学习上得到指引",
+    "p": 1126,
+    "lvl": 2
+  },
+  "dlhati": {
+    "w": "dlhati",
+    "g": "她把悲伤的心情埋在心里",
+    "p": 776,
+    "lvl": 2
+  },
+  "dlparlemen": {
+    "w": "dlparlemen",
+    "g": "他是反对派在议会里的传声筒［喻］鼓吹",
+    "p": 1109,
+    "lvl": 2
+  },
+  "dlpersengketaanitu": {
+    "w": "dlpersengketaanitu",
+    "g": "他在这场纠纷中充当调停者",
+    "p": 777,
+    "lvl": 2
+  },
+  "dngberjualbelijagung": {
+    "w": "dngberjualbelijagung",
+    "g": "他做玉米生意使那笔资金周转起来要（嘴皮子）",
+    "p": 819,
+    "lvl": 2
+  },
+  "dngkawatberduri": {
+    "w": "dngkawatberduri",
+    "g": "他把那地方用铁丝网围起来",
+    "p": 633,
+    "lvl": 2
+  },
+  "dngrapi": {
+    "w": "dngrapi",
+    "g": "他把劈柴码得整整齐齐",
+    "p": 620,
+    "lvl": 2
+  },
+  "dngtamu": {
+    "w": "dngtamu",
+    "g": "他们正在和客人交谈",
+    "p": 184,
+    "lvl": 2
+  },
+  "drkungkungan": {
+    "w": "drkungkungan",
+    "g": "他不断挣扎着力图摆脱柳锁",
+    "p": 136,
+    "lvl": 2,
+    "ex": "sekalipun hatinya  drkungkungan",
+    "exc": "他无法"
+  },
+  "dudukdirumah": {
+    "w": "dudukdirumah",
+    "g": "我不想出去郊游，呆在家里更舒服",
+    "p": 274,
+    "lvl": 2
+  },
+  "dugaanitu": {
+    "w": "dugaanitu",
+    "g": "听到那意外的消息她不知所措",
+    "p": 148,
+    "lvl": 2
+  },
+  "emasjadi": {
+    "w": "emasjadi",
+    "g": "他把金项链拿出来作抵押品",
+    "p": 1037,
+    "lvl": 2,
+    "ex": "tempat emasjadi  sepeda",
+    "exc": "存车处"
+  },
+  "engkaukpdibu": {
+    "w": "engkaukpdibu",
+    "g": "让我把你介绍给母亲认识一下",
+    "p": 505,
+    "lvl": 2
+  },
+  "formuliritu": {
+    "w": "formuliritu",
+    "g": "他把自已的名字和地址写在那张表格上",
+    "p": 1117,
+    "lvl": 2,
+    "ex": "saya terpaksa formuliritu pensil tumpulini",
+    "exc": "我只好用这支秃铅笔"
+  },
+  "gaiprasangka": {
+    "w": "gaiprasangka",
+    "g": "让我们不带任何偏见如实客观地分析研究这个问题",
+    "p": 644,
+    "lvl": 2
+  },
+  "gangan": {
+    "w": "gangan",
+    "g": "他在商界工作",
+    "p": 32,
+    "lvl": 2,
+    "ex": "gurubesar yg sudah tua itu masih gangan",
+    "pos": "名",
+    "exc": "那位老教授还"
+  },
+  "gartidakkusut": {
+    "w": "gartidakkusut",
+    "g": "他把绳子盘起来以免乱成一团",
+    "p": 633,
+    "lvl": 2,
+    "ex": "kalungmutiarayg gartidakkusut dilehernya",
+    "exc": "绕在她脖子上"
+  },
+  "gaskan": {
+    "w": "gaskan",
+    "g": "他们被派去拆除非法建筑物",
+    "p": 157,
+    "lvl": 2,
+    "ex": "mereka sudah selesai gaskan mesinitu",
+    "exc": "他们已把那部机器拆"
+  },
+  "gedungolahraga": {
+    "w": "gedungolahraga",
+    "g": "工作人员让我在体育馆内打羽毛球",
+    "p": 155,
+    "lvl": 2
+  },
+  "gilanpengadilan": {
+    "w": "gilanpengadilan",
+    "g": "他在等候法院的传讯",
+    "p": 1124,
+    "lvl": 2
+  },
+  "ginya": {
+    "w": "ginya",
+    "g": "你的问题对他来说是次要的",
+    "p": 887,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "habat": {
+    "w": "habat",
+    "g": "他来这里的目的是寻找朋友",
+    "p": 1114,
+    "lvl": 2
+  },
+  "hadapantemannya": {
+    "w": "hadapantemannya",
+    "g": "她在朋友面前掩盖自己的醋意",
+    "p": 429,
+    "lvl": 2
+  },
+  "halamanrumah": {
+    "w": "halamanrumah",
+    "g": "母亲叫我把家里院子扫干净",
+    "p": 1113,
+    "lvl": 2
+  },
+  "hambaraja": {
+    "w": "hambaraja",
+    "g": "他是全臣民中最受尊敬的",
+    "p": 706,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "hargaanmasyarakat": {
+    "w": "hargaanmasyarakat",
+    "g": "他做的每件事均受到社会的赞赏",
+    "p": 163,
+    "lvl": 2
+  },
+  "hartaitukpdanaknya": {
+    "w": "hartaitukpdanaknya",
+    "g": "他把那笔财产转到他儿子名下",
+    "p": 1107,
+    "lvl": 2
+  },
+  "hatannyamasihmuda": {
+    "w": "hatannyamasihmuda",
+    "g": "他会打扮自已，所以显得还年轻",
+    "p": 1021,
+    "lvl": 2
+  },
+  "hatikannya": {
+    "w": "hatikannya",
+    "g": "我说的话他都爱听不听，从不当一回事",
+    "p": 240,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "hatikukepadanya": {
+    "w": "hatikukepadanya",
+    "g": "他的态度使我对他感到失望",
+    "p": 1042,
+    "lvl": 2
+  },
+  "hatinyagundahdilanda": {
+    "w": "hatinyagundahdilanda",
+    "g": "他被爱情弄得神魂颠倒",
+    "p": 67,
+    "lvl": 2
+  },
+  "hendakpulang": {
+    "w": "hendakpulang",
+    "g": "我们给要回去的客人叫来一部出租车",
+    "p": 753,
+    "lvl": 2
+  },
+  "herandanmatanya": {
+    "w": "herandanmatanya",
+    "g": "他感到奇怪不断地眨巴眼睛",
+    "p": 488,
+    "lvl": 2
+  },
+  "hidupnyadr": {
+    "w": "hidupnyadr",
+    "g": "他在路边开小铺为生",
+    "p": 486,
+    "lvl": 2
+  },
+  "hidupnyaterjamin": {
+    "w": "hidupnyaterjamin",
+    "g": "当生活有保障时他感到安定",
+    "p": 938,
+    "lvl": 2
+  },
+  "ibu-ibudirumah": {
+    "w": "ibu-ibudirumah",
+    "g": "他是想减轻家庭主妇们的负担",
+    "p": 854,
+    "lvl": 2
+  },
+  "inibisaditerima": {
+    "w": "inibisaditerima",
+    "g": "我们希望这个建议会被接受",
+    "p": 355,
+    "lvl": 2
+  },
+  "inikeataskepalaku": {
+    "w": "inikeataskepalaku",
+    "g": "请你把这个筐子放在我头上",
+    "p": 445,
+    "lvl": 2
+  },
+  "itukepadaku": {
+    "w": "itukepadaku",
+    "g": "前些日子他把那个职位介绍给我",
+    "p": 1043,
+    "lvl": 2
+  },
+  "itukpdbawahannya": {
+    "w": "itukpdbawahannya",
+    "g": "他把工伤事故的责任推给他的部下",
+    "p": 1091,
+    "lvl": 2
+  },
+  "itukpdpolisi": {
+    "w": "itukpdpolisi",
+    "g": "他把那件事的来龙去脉讲给警察听",
+    "p": 636,
+    "lvl": 2,
+    "ex": "ia itukpdpolisi bait-bait sajakitu",
+    "exc": "他诵读那首诗"
+  },
+  "ituutkaku": {
+    "w": "ituutkaku",
+    "g": "他不愿意替我数那笔款",
+    "p": 373,
+    "lvl": 2
+  },
+  "jadimenteri": {
+    "w": "jadimenteri",
+    "g": "他被任命为部长",
+    "p": 597,
+    "lvl": 2
+  },
+  "jahatitu": {
+    "w": "jahatitu",
+    "g": "他把枪口指向那互徒",
+    "p": 349,
+    "lvl": 2
+  },
+  "jakaitu": {
+    "w": "jakaitu",
+    "g": "她在促成那姑娘和小伙子的婚事是有功的",
+    "p": 892,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "jakan": {
+    "w": "jakan",
+    "g": "他正在做什么都拿",
+    "p": 58,
+    "lvl": 2,
+    "ex": "saya akan menjelaskan  jakan yg saya ketahui",
+    "exc": "我将把我所知"
+  },
+  "jalah": {
+    "w": "jalah",
+    "g": "他把书籍和杂志同时寄去",
+    "p": 885,
+    "lvl": 2
+  },
+  "jalandlkegelapan": {
+    "w": "jalandlkegelapan",
+    "g": "他在黑暗中摸索着前进",
+    "p": 823,
+    "lvl": 2
+  },
+  "jalankeluarkpdkita": {
+    "w": "jalankeluarkpdkita",
+    "g": "他给我们指出一条出路",
+    "p": 1144,
+    "lvl": 2
+  },
+  "jualkanayamkuini": {
+    "w": "jualkanayamkuini",
+    "g": "去集市的话，请你替我把这只鸡卖掉",
+    "p": 441,
+    "lvl": 2
+  },
+  "juangkanhakkita": {
+    "w": "juangkanhakkita",
+    "g": "我们在争取自身权利时需要有战斗精神军人",
+    "p": 692,
+    "lvl": 2
+  },
+  "jurit-prajuritnya": {
+    "w": "jurit-prajuritnya",
+    "g": "每天早上他对战士们进行队列训练",
+    "p": 102,
+    "lvl": 2
+  },
+  "kalangandagang": {
+    "w": "kalangandagang",
+    "g": "他是商业界最有势力的人",
+    "p": 773,
+    "lvl": 2
+  },
+  "kalaukitatakhadir": {
+    "w": "kalaukitatakhadir",
+    "g": "我们不来的话，似乎不妥",
+    "p": 837,
+    "lvl": 2
+  },
+  "kalungygpanjang": {
+    "w": "kalungygpanjang",
+    "g": "她把花朵串成长长的花环",
+    "p": 601,
+    "lvl": 2
+  },
+  "kananjalan": {
+    "w": "kananjalan",
+    "g": "他把花盆摆列在路的两旁一",
+    "p": 96,
+    "lvl": 2
+  },
+  "kankamibayarkontan": {
+    "w": "kankamibayarkontan",
+    "g": "我们被要求执行新规定，必须付现款",
+    "p": 503,
+    "lvl": 2
+  },
+  "kankedlkalbuku": {
+    "w": "kankedlkalbuku",
+    "g": "我把他的一席话铭记在心",
+    "p": 855,
+    "lvl": 2
+  },
+  "kanyadisorot": {
+    "w": "kanyadisorot",
+    "g": "当照他脸时，他把眼睛眯起来",
+    "p": 969,
+    "lvl": 2
+  },
+  "kata-kataitu": {
+    "w": "kata-kataitu",
+    "g": "他对他的失言表示道歉",
+    "p": 1052,
+    "lvl": 2
+  },
+  "katamuitu": {
+    "w": "katamuitu",
+    "g": "你说的确实如此",
+    "p": 124,
+    "lvl": 2
+  },
+  "kauharusberusaha": {
+    "w": "kauharusberusaha",
+    "g": "你要设法影响她",
+    "p": 773,
+    "lvl": 2
+  },
+  "kayaitu": {
+    "w": "kayaitu",
+    "g": "他不愿让唯一的儿子当那富人的奴仆",
+    "p": 350,
+    "lvl": 2
+  },
+  "keadaananaknya": {
+    "w": "keadaananaknya",
+    "g": "看到自已孩子的状况她感到十分忧伤懊丧，懊恼，垂头",
+    "p": 341,
+    "lvl": 2
+  },
+  "kecenaan": {
+    "w": "kecenaan",
+    "g": "标上记号，已有证据。锁骨",
+    "p": 200,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "kedepannya": {
+    "w": "kedepannya",
+    "g": "他把花生搂到自已跟前",
+    "p": 479,
+    "lvl": 1,
+    "pos": "名"
+  },
+  "kehidupanmasyarakat": {
+    "w": "kehidupanmasyarakat",
+    "g": "使他们在社会生活中结合在一起的共同传统",
+    "p": 915,
+    "lvl": 2
+  },
+  "kejadianitu": {
+    "w": "kejadianitu",
+    "g": "他对那事件发生的可能性进行猜测",
+    "p": 979,
+    "lvl": 2,
+    "ex": "pasar goncang krn para pedagang kejadianitu",
+    "exc": "市场由于商人们"
+  },
+  "kekota": {
+    "w": "kekota",
+    "g": "他被撤职后，从这个城市漂泊到另个城市",
+    "p": 354,
+    "lvl": 2,
+    "pos": "名",
+    "ex": "jangan kaubiarkan perasaanmu kekota",
+    "exc": "别放纵自己的感"
+  },
+  "kekuranganmodal": {
+    "w": "kekuranganmodal",
+    "g": "他给我一些钱用来弥补资金的不足结束（讲话、文章、会议等）",
+    "p": 1130,
+    "lvl": 2
+  },
+  "kepeluarankota": {
+    "w": "kepeluarankota",
+    "g": "这礼拜天我们要去郊游",
+    "p": 790,
+    "lvl": 2
+  },
+  "kerjakandngbaik": {
+    "w": "kerjakandngbaik",
+    "g": "别急于求成，重要的是把它做好",
+    "p": 612,
+    "lvl": 2
+  },
+  "kerupukygdigoreng": {
+    "w": "kerupukygdigoreng",
+    "g": "她把油锅里炸的虾片翻来翻去",
+    "p": 90,
+    "lvl": 2
+  },
+  "ketanganku": {
+    "w": "ketanganku",
+    "g": "他把一张钞票塞在我手里",
+    "p": 921,
+    "lvl": 2
+  },
+  "kitabkunoitu": {
+    "w": "kitabkunoitu",
+    "g": "他把那本古书抄录下来",
+    "p": 1128,
+    "lvl": 2
+  },
+  "kitdisentri": {
+    "w": "kitdisentri",
+    "g": "注射这种药可使我们对痢疾有免疫力",
+    "p": 482,
+    "lvl": 2
+  },
+  "kpd-suaminya": {
+    "w": "kpd-suaminya",
+    "g": "忠实于丈夫的妻子",
+    "p": 954,
+    "lvl": 1
+  },
+  "kpdanda": {
+    "w": "kpdanda",
+    "g": "如何总结由您来定",
+    "p": 813,
+    "lvl": 2
+  },
+  "kpdmertuanya": {
+    "w": "kpdmertuanya",
+    "g": "他对岳父岳母确实很有礼貌",
+    "p": 977,
+    "lvl": 2
+  },
+  "kpdpengacara": {
+    "w": "kpdpengacara",
+    "g": "他把那案件交给律师办理",
+    "p": 798,
+    "lvl": 2
+  },
+  "krnlamarannyaditolak": {
+    "w": "krnlamarannyaditolak",
+    "g": "因求婚被拒绝他感到受耻辱",
+    "p": 820,
+    "lvl": 2
+  },
+  "krnnasi": {
+    "w": "krnnasi",
+    "g": "因为嘴里塞满饭，他说不出话来",
+    "p": 991,
+    "lvl": 2,
+    "pos": "连"
+  },
+  "kurangmendalam": {
+    "w": "kurangmendalam",
+    "g": "他对这个问题的剖析还不够透彻",
+    "p": 572,
+    "lvl": 2
+  },
+  "lagu-lagupop": {
+    "w": "lagu-lagupop",
+    "g": "他对流行歌曲有独特的见解",
+    "p": 399,
+    "lvl": 2
+  },
+  "lahanitukpdkami": {
+    "w": "lahanitukpdkami",
+    "g": "他把错误推卸给我们",
+    "p": 1101,
+    "lvl": 2,
+    "ex": "mereka berjuang mati-matian utk  lahanitukpdkami  kaum penjajah",
+    "exc": "他们"
+  },
+  "lahpendapatnya": {
+    "w": "lahpendapatnya",
+    "g": "发表意见后他感到很轻松",
+    "p": 582,
+    "lvl": 2,
+    "ex": "iatunanetra sejak lahpendapatnya",
+    "exc": "他生下来便是盲人"
+  },
+  "lajar": {
+    "w": "lajar",
+    "g": "他不喜欢学习",
+    "p": 525,
+    "lvl": 2
+  },
+  "laludimandikan": {
+    "w": "laludimandikan",
+    "g": "他把孩子的衣服脱光然后给孩子洗澡",
+    "p": 1052,
+    "lvl": 2
+  },
+  "landatopan": {
+    "w": "landatopan",
+    "g": "与其让台风刮走，他被迫使他的船搁浅",
+    "p": 464,
+    "lvl": 2
+  },
+  "langkematiannya": {
+    "w": "langkematiannya",
+    "g": "他去世前的几天里举动十分反常",
+    "p": 417,
+    "lvl": 2
+  },
+  "langkerjabadan": {
+    "w": "langkerjabadan",
+    "g": "下班回来，我感到腰酸背痛[量]串",
+    "p": 853,
+    "lvl": 2,
+    "ex": "se langkerjabadan mercon",
+    "exc": "一串爆竹"
+  },
+  "lebihdiahendakpergi": {
+    "w": "lebihdiahendakpergi",
+    "g": "越是不让他去，他越是要去",
+    "p": 574,
+    "lvl": 2
+  },
+  "lemaries": {
+    "w": "lemaries",
+    "g": "他把水在冰箱里冷冻起来",
+    "p": 116,
+    "lvl": 2
+  },
+  "lengandanjarinya": {
+    "w": "lengandanjarinya",
+    "g": "他把手表和戒指从腕上和指上脱下来",
+    "p": 644,
+    "lvl": 2
+  },
+  "liknyakpdempatanak": {
+    "w": "liknyakpdempatanak",
+    "g": "他把他的土地分给四个儿子",
+    "p": 24,
+    "lvl": 2
+  },
+  "lombamelukis": {
+    "w": "lombamelukis",
+    "g": "他在美术竞赛中再次显露头角",
+    "p": 215,
+    "lvl": 2
+  },
+  "luhanemaskedlacuan": {
+    "w": "luhanemaskedlacuan",
+    "g": "他把熔化的金子倒进模子里",
+    "p": 1111,
+    "lvl": 2
+  },
+  "lusi": {
+    "w": "lusi",
+    "g": "他在革命时期当过兵",
+    "p": 602,
+    "lvl": 2
+  },
+  "mainbulutangkisdunia": {
+    "w": "mainbulutangkisdunia",
+    "g": "如今他在世界羽毛球运动员排名中居第三位丧后第三天为死",
+    "p": 1086,
+    "lvl": 2
+  },
+  "makaiadatangkemari": {
+    "w": "makaiadatangkemari",
+    "g": "他来这里必有所求",
+    "p": 48,
+    "lvl": 2
+  },
+  "maksudku": {
+    "w": "maksudku",
+    "g": "咳，我不是这个意思",
+    "p": 627,
+    "lvl": 1
+  },
+  "maksudnyahendak": {
+    "w": "maksudnyahendak",
+    "g": "他是想使机关里的同事们",
+    "p": 868,
+    "lvl": 2,
+    "ex": "maksudnyahendak rekan-rekan sekantor",
+    "exc": "他是想使机"
+  },
+  "malasnya": {
+    "w": "malasnya",
+    "g": "他在躺椅上直打吨",
+    "p": 466,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "mangkukini": {
+    "w": "mangkukini",
+    "g": "让我来替他吃掉这碗饭",
+    "p": 658,
+    "lvl": 2
+  },
+  "mannyamendapathadiah": {
+    "w": "mannyamendapathadiah",
+    "g": "看到他的朋友获奖他不禁垂涎三尺",
+    "p": 723,
+    "lvl": 2
+  },
+  "manya": {
+    "w": "manya",
+    "g": "他感到奇怪，为什么也叫到他的名字",
+    "p": 370,
+    "lvl": 2,
+    "ex": "kepercayaannya itu dianggap orang manya belaka",
+    "exc": "他的信仰被"
+  },
+  "marnya": {
+    "w": "marnya",
+    "g": "她正在房间里梳妆",
+    "p": 226,
+    "lvl": 2
+  },
+  "masalahkoperasi": {
+    "w": "masalahkoperasi",
+    "g": "他把注意力集中在合作社问题上参加投人",
+    "p": 901,
+    "lvl": 2,
+    "ex": "masalahkoperasi diri dng gerakan nasional",
+    "exc": "投人民族运动"
+  },
+  "masihdiragukan": {
+    "w": "masihdiragukan",
+    "g": "他是否真心诚意还值得怀疑",
+    "p": 826,
+    "lvl": 2
+  },
+  "matannyake": {
+    "w": "matannyake",
+    "g": "他向真主祈祷平安",
+    "p": 347,
+    "lvl": 2
+  },
+  "melunasiutangnya": {
+    "w": "melunasiutangnya",
+    "g": "他要求宽期还债",
+    "p": 1159,
+    "lvl": 2,
+    "ex": "menyelesaikan pekerjaan ini minta  melunasiutangnya  2 minggu",
+    "exc": "完成这项"
+  },
+  "memangmeyakinkan": {
+    "w": "memangmeyakinkan",
+    "g": "他对经济问题所作的透彻评析确实令人信服",
+    "p": 1012,
+    "lvl": 2,
+    "ex": "sabun yg memangmeyakinkan akan membuat tangan terkelupas",
+    "exc": "常用苛性皂"
+  },
+  "membantuorangtuanya": {
+    "w": "membantuorangtuanya",
+    "g": "他去帮助自己的父母是理所当然的",
+    "p": 124,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "membelisatumobillagi": {
+    "w": "membelisatumobillagi",
+    "g": "他有钱再买一辆汽车",
+    "p": 663,
+    "lvl": 2
+  },
+  "membukarahasianya": {
+    "w": "membukarahasianya",
+    "g": "他不慎泄露了秘密",
+    "p": 1052,
+    "lvl": 2
+  },
+  "menahantangisnya": {
+    "w": "menahantangisnya",
+    "g": "他把脸压在枕头上，不让自已哭出来",
+    "p": 1032,
+    "lvl": 2,
+    "ex": "mangkukyg menahantangisnya di meja",
+    "exc": "扣在桌上的碗"
+  },
+  "menatapmataku": {
+    "w": "menatapmataku",
+    "g": "他把脸转过去不敢正视我的眼睛",
+    "p": 1101,
+    "lvl": 2
+  },
+  "mencurahkankasih": {
+    "w": "mencurahkankasih",
+    "g": "他向那姑娘倾注他的爱情",
+    "p": 903,
+    "lvl": 2,
+    "ex": "da ibu yg tak mencurahkankasih kpd anakkandungnya",
+    "exc": "没有母亲不爱自己"
+  },
+  "menempuhjalanygbenar": {
+    "w": "menempuhjalanygbenar",
+    "g": "我们有责任引导我们的青年走正道",
+    "p": 146,
+    "lvl": 2
+  },
+  "menemuiayahnya": {
+    "w": "menemuiayahnya",
+    "g": "他不肯马上见他父亲",
+    "p": 1029,
+    "lvl": 2
+  },
+  "menggantikerugianitu": {
+    "w": "menggantikerugianitu",
+    "g": "看来他不愿意赔偿损失",
+    "p": 988,
+    "lvl": 2
+  },
+  "mengheningkancipta": {
+    "w": "mengheningkancipta",
+    "g": "讲话结束前他要求与会者起立默哀",
+    "p": 1130,
+    "lvl": 2
+  },
+  "menghinaorangmiskin": {
+    "w": "menghinaorangmiskin",
+    "g": "就仗着你有钱，便喜欢侮辱穷人",
+    "p": 685,
+    "lvl": 2
+  },
+  "mengundurkandiri": {
+    "w": "mengundurkandiri",
+    "g": "流传关于他要引退的谣言",
+    "p": 245,
+    "lvl": 2
+  },
+  "menitu": {
+    "w": "menitu",
+    "g": "他在那个部里担任重要职务",
+    "p": 570,
+    "lvl": 2,
+    "ex": "maka terbukalah segala menitu hatinya",
+    "exc": "他心中的所有秘密都打"
+  },
+  "menjadimahasiswa": {
+    "w": "menjadimahasiswa",
+    "g": "当他被大学录取时，感到喜不自胜",
+    "p": 331,
+    "lvl": 2
+  },
+  "merekaitu": {
+    "w": "merekaitu",
+    "g": "他们是兄弟或兄妹，姐弟，姐妹",
+    "p": 21,
+    "lvl": 2
+  },
+  "merekakakakberadik": {
+    "w": "merekakakakberadik",
+    "g": "他们是连襟，因为他们俩的妻子是姐妹",
+    "p": 150,
+    "lvl": 2
+  },
+  "merekalahap": {
+    "w": "merekalahap",
+    "g": "他们把一桌子食品全部吃得精光",
+    "p": 345,
+    "lvl": 2,
+    "ex": "mendorong gerobak merekalahap tenaga",
+    "exc": "竭尽"
+  },
+  "miringletaknya": {
+    "w": "miringletaknya",
+    "g": "给柜脚垫上东西使它不倾斜，罕和风",
+    "p": 932,
+    "lvl": 2
+  },
+  "miskindisekitarnya": {
+    "w": "miskindisekitarnya",
+    "g": "他对周围贫民麻木不仁",
+    "p": 178,
+    "lvl": 2,
+    "ex": "ia miskindisekitarnya mata thdkebobrokan masyarakat",
+    "exc": "他对社会的"
+  },
+  "mitidakmenyediakan": {
+    "w": "mitidakmenyediakan",
+    "g": "我们不提供住宿的地方",
+    "p": 1120,
+    "lvl": 2
+  },
+  "mongkannyakepadamu": {
+    "w": "mongkannyakepadamu",
+    "g": "据说，他有话要跟你讲",
+    "p": 735,
+    "lvl": 2
+  },
+  "motorkekota": {
+    "w": "motorkekota",
+    "g": "起初他不敢骑摩托进城",
+    "p": 706,
+    "lvl": 2,
+    "ex": "motorkekota abad ke-20",
+    "exc": "二十世纪初"
+  },
+  "muanasehatgurunya": {
+    "w": "muanasehatgurunya",
+    "g": "他把老师的忠告铭记在心",
+    "p": 185,
+    "lvl": 2
+  },
+  "mudikkanorang": {
+    "w": "mudikkanorang",
+    "g": "他不愿任人摆布",
+    "p": 370,
+    "lvl": 2
+  },
+  "mudngdia": {
+    "w": "mudngdia",
+    "g": "我不愿意同他见面",
+    "p": 909,
+    "lvl": 2,
+    "ex": "ka amat mudngdia kpdbekas gurunya itu",
+    "exc": "他们很尊敬那位过去的"
+  },
+  "muhukum": {
+    "w": "muhukum",
+    "g": "他正在潜心研究法学",
+    "p": 341,
+    "lvl": 2
+  },
+  "mukacermin": {
+    "w": "mukacermin",
+    "g": "她正在镜子前打扮",
+    "p": 764,
+    "lvl": 2
+  },
+  "mumanitupddinding": {
+    "w": "mumanitupddinding",
+    "g": "他把通告贴在墙上弯曲，道路的弯儿，（走）",
+    "p": 120,
+    "lvl": 2
+  },
+  "mungkiniapunyateman": {
+    "w": "mungkiniapunyateman",
+    "g": "他不可能交上那种朋友爱斯基摩皮制独木舟",
+    "p": 481,
+    "lvl": 2
+  },
+  "muntah-": {
+    "w": "muntah-",
+    "g": "他把手指塞进喉头，使自己呕吐",
+    "p": 439,
+    "lvl": 1
+  },
+  "nahanoranglain": {
+    "w": "nahanoranglain",
+    "g": "对别人的中伤，他不会保持沉默",
+    "p": 173,
+    "lvl": 2
+  },
+  "nasiborang": {
+    "w": "nasiborang",
+    "g": "他能给人看相[喻]想人非非，胡思",
+    "p": 1075,
+    "lvl": 2
+  },
+  "ngahorangpentingitu": {
+    "w": "ngahorangpentingitu",
+    "g": "他在重要人物中间感到自卑极大耻辱",
+    "p": 662,
+    "lvl": 2
+  },
+  "ngakulah": {
+    "w": "ngakulah",
+    "g": "若是你做错事，就应该承认",
+    "p": 882,
+    "lvl": 2
+  },
+  "ngoreksikesalahan": {
+    "w": "ngoreksikesalahan",
+    "g": "我们要经常反省和纠正错误",
+    "p": 1163,
+    "lvl": 2
+  },
+  "ngunrumah": {
+    "w": "ngunrumah",
+    "g": "他有心和有能力盖房子",
+    "p": 1144,
+    "lvl": 2
+  },
+  "nomorteleponitu": {
+    "w": "nomorteleponitu",
+    "g": "他不仅知道而且记住这些电话号码",
+    "p": 347,
+    "lvl": 2,
+    "ex": "saya sudah nomorteleponitu isinya",
+    "exc": "我能背诵其内容"
+  },
+  "nuntuthak": {
+    "w": "nuntuthak",
+    "g": "他们要求对那个地区拥有主权",
+    "p": 1111,
+    "lvl": 2
+  },
+  "nyaitaktikyg": {
+    "w": "nyaitaktikyg",
+    "g": "他对付敌人有灵活的战术",
+    "p": 650,
+    "lvl": 2,
+    "ex": "ayah nyaitaktikyg dl mendidik anak-anaknya",
+    "exc": "父亲教育孩"
+  },
+  "nyamerekaberibadah": {
+    "w": "nyamerekaberibadah",
+    "g": "他们做礼拜极为虔诚",
+    "p": 531,
+    "lvl": 2
+  },
+  "olehpolisi": {
+    "w": "olehpolisi",
+    "g": "警察叫停车时，他把车停到路边",
+    "p": 792,
+    "lvl": 2
+  },
+  "olehrakyat": {
+    "w": "olehrakyat",
+    "g": "人民将永远记住他对国家的功勋",
+    "p": 421,
+    "lvl": 2,
+    "ex": "utk pembayar  olehrakyat  tenaga asing diperlukan devisa",
+    "exc": "为了支付"
+  },
+  "olehwanitalain": {
+    "w": "olehwanitalain",
+    "g": "她不愿意让别的女人成为丈夫的另一个妻子",
+    "p": 652,
+    "lvl": 2
+  },
+  "oranglanjutusia": {
+    "w": "oranglanjutusia",
+    "g": "我们要关心老人的困难",
+    "p": 767,
+    "lvl": 2
+  },
+  "pacarnyadibakarnya": {
+    "w": "pacarnyadibakarnya",
+    "g": "她把过去情人的信统统烧掉",
+    "p": 912,
+    "lvl": 2
+  },
+  "padaku": {
+    "w": "padaku",
+    "g": "你不同情我",
+    "p": 475,
+    "lvl": 0
+  },
+  "pandllemari": {
+    "w": "pandllemari",
+    "g": "他把衣服存放在柜子里",
+    "p": 963,
+    "lvl": 2
+  },
+  "patannya": {
+    "w": "patannya",
+    "g": "他把部分收入存人银行",
+    "p": 97,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "payannya": {
+    "w": "payannya",
+    "g": "我们把水装满她的水缸",
+    "p": 403,
+    "lvl": 2,
+    "ex": "payannya peluru ke dalam laras senapan",
+    "pos": "名",
+    "exc": "把子"
+  },
+  "pdkopi": {
+    "w": "pdkopi",
+    "g": "她给咖啡加糖",
+    "p": 134,
+    "lvl": 2
+  },
+  "pekaranganitu": {
+    "w": "pekaranganitu",
+    "g": "他在估算那院子有多大",
+    "p": 537,
+    "lvl": 2,
+    "ex": "iahanya pekaranganitu saja",
+    "exc": "其实他并不确切知道，他只是推"
+  },
+  "pembuatsate": {
+    "w": "pembuatsate",
+    "g": "他给母亲捣做烤肉串用的调料",
+    "p": 1119,
+    "lvl": 2
+  },
+  "pemimpinygsangatkuat": {
+    "w": "pemimpinygsangatkuat",
+    "g": "他是属于个性很强的领导人",
+    "p": 806,
+    "lvl": 2
+  },
+  "pendapatitu": {
+    "w": "pendapatitu",
+    "g": "他再次明确地说他不同意那个主张",
+    "p": 1047,
+    "lvl": 2
+  },
+  "penitiemasnya": {
+    "w": "penitiemasnya",
+    "g": "她把抽屉乱翻去找她的金别针",
+    "p": 157,
+    "lvl": 2
+  },
+  "pergikerumahtemannya": {
+    "w": "pergikerumahtemannya",
+    "g": "洗完澡之后，他去朋友家里，预言，预",
+    "p": 1052,
+    "lvl": 2
+  },
+  "perkaraitu": {
+    "w": "perkaraitu",
+    "g": "他们在处理那项案件上发生意见分歧",
+    "p": 129,
+    "lvl": 2,
+    "ex": "perkaraitu eratdng ilmujiwa",
+    "exc": "那个间题的确与心理学关系密切"
+  },
+  "permintaannyaditolak": {
+    "w": "permintaannyaditolak",
+    "g": "因提出的要求被拒绝，他感到很失望",
+    "p": 1036,
+    "lvl": 2
+  },
+  "perselisihanitu": {
+    "w": "perselisihanitu",
+    "g": "其实他不大知道争吵的原因",
+    "p": 744,
+    "lvl": 2,
+    "ex": "ia perselisihanitu bahasa Inggeris",
+    "exc": "他精通英语"
+  },
+  "perutnya": {
+    "w": "perutnya",
+    "g": "他不胖，但大腹便便",
+    "p": 579,
+    "lvl": 1
+  },
+  "pohonlaludilecut": {
+    "w": "pohonlaludilecut",
+    "g": "他被绑在树上然后被鞭打",
+    "p": 610,
+    "lvl": 2,
+    "ex": "pasaknya pohonlaludilecut keluar",
+    "exc": "一敲楔子就"
+  },
+  "produkbarunya": {
+    "w": "produkbarunya",
+    "g": "他们在报纸上登广告以推销新产品",
+    "p": 602,
+    "lvl": 2
+  },
+  "proyekitu": {
+    "w": "proyekitu",
+    "g": "我们不怀疑这项目的可行性",
+    "p": 582,
+    "lvl": 2
+  },
+  "puter": {
+    "w": "puter",
+    "g": "他已经精通使用电脑",
+    "p": 25,
+    "lvl": 2
+  },
+  "puteripaklurah": {
+    "w": "puteripaklurah",
+    "g": "这个月他要和村长的女儿结亲使两人结亲",
+    "p": 1062,
+    "lvl": 2
+  },
+  "putranya": {
+    "w": "putranya",
+    "g": "他对其子工作成绩感到自豪",
+    "p": 94,
+    "lvl": 1,
+    "pos": "名"
+  },
+  "rahkrn": {
+    "w": "rahkrn",
+    "g": "因有手枪对准他的胸膛，他不得不",
+    "p": 1099,
+    "lvl": 2,
+    "ex": "rahkrn pistoldi dadanya",
+    "exc": "因有手枪对准他的胸膛，他不"
+  },
+  "rak-gerakutk": {
+    "w": "rak-gerakutk",
+    "g": "他做出一些动作来分散我们的注意力",
+    "p": 619,
+    "lvl": 2
+  },
+  "rangdepan": {
+    "w": "rangdepan",
+    "g": "他把球传到前锋",
+    "p": 736,
+    "lvl": 2
+  },
+  "rangdibelakang": {
+    "w": "rangdibelakang",
+    "g": "他不喜欢背后议论别人",
+    "p": 1131,
+    "lvl": 2
+  },
+  "rangkatlebihdulu": {
+    "w": "rangkatlebihdulu",
+    "g": "她去赶先动身的父亲求得安生",
+    "p": 176,
+    "lvl": 2
+  },
+  "rangtuanya": {
+    "w": "rangtuanya",
+    "g": "他把父母遗留下来的房产作为抵押品用于涂在新娘新郎或",
+    "p": 158,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "rangvegetarisjg": {
+    "w": "rangvegetarisjg",
+    "g": "他是个不吃肉的素食者",
+    "p": 756,
+    "lvl": 2,
+    "ex": "tidak rangvegetarisjg lawan",
+    "exc": "不择对手"
+  },
+  "ranjangnya": {
+    "w": "ranjangnya",
+    "g": "他在床上直挺挺地躺着",
+    "p": 1145,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "rasaannya": {
+    "w": "rasaannya",
+    "g": "他不善于掩盖自已的感情",
+    "p": 927,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "rau": {
+    "w": "rau",
+    "g": "旱季期间他让耕地休闲雅(事情、工作等)麻烦",
+    "p": 130,
+    "lvl": 2
+  },
+  "raukannya": {
+    "w": "raukannya",
+    "g": "他不理一切嘲笑和讽刺",
+    "p": 200,
+    "lvl": 2
+  },
+  "rempuannya": {
+    "w": "rempuannya",
+    "g": "他给女儿的耳垂扎眼压压迫",
+    "p": 1092,
+    "lvl": 2,
+    "ex": "roda sepedanya  rempuannya kaki saya",
+    "exc": "他的"
+  },
+  "rimatugasitu": {
+    "w": "rimatugasitu",
+    "g": "他不太情愿接受那项任务",
+    "p": 732,
+    "lvl": 2
+  },
+  "rinya": {
+    "w": "rinya",
+    "g": "他对于有关他的流言感到不快",
+    "p": 952,
+    "lvl": 2,
+    "ex": "keselamatannya tak rinya",
+    "exc": "他的安全得不到"
+  },
+  "rombonganolahragaitu": {
+    "w": "rombonganolahragaitu",
+    "g": "他是体育代表团的接待者",
+    "p": 888,
+    "lvl": 2
+  },
+  "ruk": {
+    "w": "ruk",
+    "g": "由于品行恶劣他不受人喜欢[口]有销路",
+    "p": 412,
+    "lvl": 2,
+    "ex": "cincinini sedikitnya ruk satujutarupiah",
+    "exc": "这枚"
+  },
+  "rumahini": {
+    "w": "rumahini",
+    "g": "他对这座房子无(拥有)权",
+    "p": 562,
+    "lvl": 2
+  },
+  "rumahpamilinya": {
+    "w": "rumahpamilinya",
+    "g": "因找不到工作，他不得不寄住在亲戚家里行贿",
+    "p": 1060,
+    "lvl": 2,
+    "ex": "jangan rumahpamilinya para pejabat",
+    "exc": "不要向官员行贿"
+  },
+  "rumahsakititu": {
+    "w": "rumahsakititu",
+    "g": "在那家医院里，他被指定为称婴儿体重的人员",
+    "p": 1090,
+    "lvl": 2,
+    "ex": "iaditunjuksbg rumahsakititu dlkasusitu",
+    "exc": "在那项"
+  },
+  "rumahtemannya": {
+    "w": "rumahtemannya",
+    "g": "他们要到朋友家串门儿",
+    "p": 1026,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "rupanyaiatidak": {
+    "w": "rupanyaiatidak",
+    "g": "看来他对这位姑娘不中意",
+    "p": 1114,
+    "lvl": 2
+  },
+  "rutlawannya": {
+    "w": "rutlawannya",
+    "g": "他把刀刺向对手的腹部",
+    "p": 900,
+    "lvl": 2
+  },
+  "sahabatayahnya": {
+    "w": "sahabatayahnya",
+    "g": "他被他父亲的朋友收为义子耸耸肩表示不知道",
+    "p": 51,
+    "lvl": 2,
+    "ex": "takberani sahabatayahnya mata",
+    "exc": "不敢正眼看"
+  },
+  "salahitu": {
+    "w": "salahitu",
+    "g": "我们不必再辩论那个问题",
+    "p": 97,
+    "lvl": 2
+  },
+  "sampahkantor": {
+    "w": "sampahkantor",
+    "g": "每天他给办公室倒垃圾",
+    "p": 162,
+    "lvl": 2
+  },
+  "sandarankursi": {
+    "w": "sandarankursi",
+    "g": "他把头聋拉在椅背上",
+    "p": 567,
+    "lvl": 2
+  },
+  "sangatdingin": {
+    "w": "sangatdingin",
+    "g": "凛测的寒风使他感到全身刺骨的冷",
+    "p": 934,
+    "lvl": 2
+  },
+  "sarjanahukum": {
+    "w": "sarjanahukum",
+    "g": "他有法学士学位",
+    "p": 1097,
+    "lvl": 2
+  },
+  "satuketempatyglain": {
+    "w": "satuketempatyglain",
+    "g": "他喜欢从一个地方到另一个地方过漂泊生活",
+    "p": 1111,
+    "lvl": 2,
+    "ex": "rumahkrndia suka satuketempatyglain",
+    "exc": "在家很难找到他，因为他喜欢四处游"
+  },
+  "saudaradatang": {
+    "w": "saudaradatang",
+    "g": "他热切地盼望您来",
+    "p": 994,
+    "lvl": 2
+  },
+  "sawatjet": {
+    "w": "sawatjet",
+    "g": "他给弟弟画喷气式飞机",
+    "p": 295,
+    "lvl": 2
+  },
+  "sayakembali": {
+    "w": "sayakembali",
+    "g": "公司领导人要我来，也许他要重新雇用我",
+    "p": 871,
+    "lvl": 2
+  },
+  "sayakemukakan": {
+    "w": "sayakemukakan",
+    "g": "有几个问题我要提出来",
+    "p": 349,
+    "lvl": 2,
+    "ex": "menuturkan sayakemukakan ihwalyg terjadi dlperjalanan",
+    "exc": "我要说路途"
+  },
+  "sayarumahbaru": {
+    "w": "sayarumahbaru",
+    "g": "他问我要不要新房子",
+    "p": 1043,
+    "lvl": 2
+  },
+  "sayurnya": {
+    "w": "sayurnya",
+    "g": "他把菜园围起来",
+    "p": 463,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "sbglawanku": {
+    "w": "sbglawanku",
+    "g": "让我把你比作我的对手",
+    "p": 695,
+    "lvl": 2
+  },
+  "seangkatandngdia": {
+    "w": "seangkatandngdia",
+    "g": "他在同辈的语言学家中是出类拔萃的[口]伸长",
+    "p": 698,
+    "lvl": 2
+  },
+  "sebelumdisipakaian": {
+    "w": "sebelumdisipakaian",
+    "g": "他在放衣服以前，先在箱子里垫上白布",
+    "p": 898,
+    "lvl": 2
+  },
+  "sedangdisetelnya": {
+    "w": "sedangdisetelnya",
+    "g": "他正在安装那台机器",
+    "p": 954,
+    "lvl": 2,
+    "ex": "ada yg sedangdisetelnya nyadrbelakang",
+    "exc": "有人在后面操纵他"
+  },
+  "sekuik": {
+    "w": "sekuik",
+    "g": "妇女穿的腊染花裙布上的蛟龙图案（传说它能征服文夫的心）",
+    "p": 714,
+    "lvl": 2
+  },
+  "semacamini": {
+    "w": "semacamini",
+    "g": "我不愿意住在这种房子",
+    "p": 1059,
+    "lvl": 2
+  },
+  "semacamitu": {
+    "w": "semacamitu",
+    "g": "听到那般侮辱和漫骂，我感到很痛心",
+    "p": 725,
+    "lvl": 2
+  },
+  "sentakanlokomotif": {
+    "w": "sentakanlokomotif",
+    "g": "火车突然一启动，他被拽得往后仰罕非常吝啬，一",
+    "p": 487,
+    "lvl": 2
+  },
+  "sepatuinidng": {
+    "w": "sepatuinidng",
+    "g": "我们是根据商标持有人的许可生产这种鞋子",
+    "p": 636,
+    "lvl": 2
+  },
+  "seranganhebat": {
+    "w": "seranganhebat",
+    "g": "他们向对方球门连续不断地猛攻",
+    "p": 135,
+    "lvl": 2
+  },
+  "seumurhidup": {
+    "w": "seumurhidup",
+    "g": "他被判处终身流放",
+    "p": 162,
+    "lvl": 2
+  },
+  "sewaktumusimhujan": {
+    "w": "sewaktumusimhujan",
+    "g": "我父亲不准我在两季爬山",
+    "p": 417,
+    "lvl": 2
+  },
+  "sidangitu": {
+    "w": "sidangitu",
+    "g": "在会上他是唯一的发言者",
+    "p": 143,
+    "lvl": 2
+  },
+  "sikan": {
+    "w": "sikan",
+    "g": "我不愿意观看低级的演出",
+    "p": 1018,
+    "lvl": 2,
+    "ex": "sikan di waktu malam",
+    "exc": "夜景"
+  },
+  "simpanannya": {
+    "w": "simpanannya",
+    "g": "他把存款数一数",
+    "p": 145,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "sptburung": {
+    "w": "sptburung",
+    "g": "我不愿像鸟一样被关在笼里",
+    "p": 513,
+    "lvl": 2
+  },
+  "spytidak": {
+    "w": "spytidak",
+    "g": "大火迅速被扑灭，使它不致蔓延",
+    "p": 418,
+    "lvl": 2
+  },
+  "suaminya": {
+    "w": "suaminya",
+    "g": "他是她的前夫",
+    "p": 115,
+    "lvl": 0,
+    "pos": "名"
+  },
+  "sudahmenjadi": {
+    "w": "sudahmenjadi",
+    "g": "他在家已烧成灰烟",
+    "p": 17,
+    "lvl": 2,
+    "ex": "sudahmenjadi beterbangan di sepanjangjalan",
+    "exc": "一路上尘土飞扬"
+  },
+  "sudahtak": {
+    "w": "sudahtak",
+    "g": "他已经断气了",
+    "p": 272,
+    "lvl": 2
+  },
+  "suktak": {
+    "w": "suktak",
+    "g": "[成]有他不多，无他不少，喻",
+    "p": 318,
+    "lvl": 2
+  },
+  "taanygdialaminya": {
+    "w": "taanygdialaminya",
+    "g": "我们能体会到他所忍受的苦难",
+    "p": 837,
+    "lvl": 2,
+    "ex": "tidak taanygdialaminya kritikorang",
+    "exc": "不理会别人的批评"
+  },
+  "tadiunggulkan": {
+    "w": "tadiunggulkan",
+    "g": "我们有两个选手被推选为种子选手",
+    "p": 1143,
+    "lvl": 2
+  },
+  "tah": {
+    "w": "tah",
+    "g": "他不反对政府",
+    "p": 94,
+    "lvl": 2
+  },
+  "tahukemanabarubisa": {
+    "w": "tahukemanabarubisa",
+    "g": "我不知道到哪儿才能弄到钱",
+    "p": 384,
+    "lvl": 2
+  },
+  "tainya": {
+    "w": "tainya",
+    "g": "在党主席的选举中他被提为主要候选人",
+    "p": 409,
+    "lvl": 2,
+    "ex": "tainya  benar dan bergoyang ketika dilalui orang",
+    "exc": "当有人走过"
+  },
+  "takdisentuh": {
+    "w": "takdisentuh",
+    "g": "你不去触动它，含羞草的叶子就不会合拢",
+    "p": 571,
+    "lvl": 2,
+    "ex": "hatinya takdisentuh melihat lawan yg sebesar itu",
+    "exc": "看到块头"
+  },
+  "takmauberbicara": {
+    "w": "takmauberbicara",
+    "g": "他不愿跟我说话",
+    "p": 885,
+    "lvl": 2,
+    "ex": "ia takut takmauberbicara ayahnya",
+    "exc": "他怕他爸爸"
+  },
+  "tamasyakeluarkota": {
+    "w": "tamasyakeluarkota",
+    "g": "看来他不想去郊游",
+    "p": 359,
+    "lvl": 2
+  },
+  "tamudihotelitu": {
+    "w": "tamudihotelitu",
+    "g": "他在那家饭店当客人接待员",
+    "p": 1077,
+    "lvl": 2
+  },
+  "tangiorangberlalu": {
+    "w": "tangiorangberlalu",
+    "g": "他把腿伸出去想挡住行人",
+    "p": 1139,
+    "lvl": 2
+  },
+  "tangradio": {
+    "w": "tangradio",
+    "g": "他是一位足球明星，同时也是电台歌星",
+    "p": 458,
+    "lvl": 2
+  },
+  "tembusaniturendah": {
+    "w": "tembusaniturendah",
+    "g": "那隧道很低，我们不得不弯着腰走",
+    "p": 683,
+    "lvl": 2
+  },
+  "tepidanau": {
+    "w": "tepidanau",
+    "g": "他们在湖边兜风",
+    "p": 819,
+    "lvl": 2
+  },
+  "tetapimenasihati": {
+    "w": "tetapimenasihati",
+    "g": "他不是指手画脚而是劝告",
+    "p": 568,
+    "lvl": 2
+  },
+  "tetapitakbisaterbang": {
+    "w": "tetapitakbisaterbang",
+    "g": "那个动物样子像只鸟，但它不会飞",
+    "p": 871,
+    "lvl": 2
+  },
+  "tiangpagar": {
+    "w": "tiangpagar",
+    "g": "他正在立篱笆桩子",
+    "p": 750,
+    "lvl": 2
+  },
+  "tiberandal": {
+    "w": "tiberandal",
+    "g": "他受到流氓的围攻。大花草属植物",
+    "p": 523,
+    "lvl": 2
+  },
+  "tidakberani": {
+    "w": "tidakberani",
+    "g": "他们不敢下到深井里去",
+    "p": 1127,
+    "lvl": 2,
+    "ex": "genangan air masih belum  tidakberani",
+    "exc": "积水未退"
+  },
+  "tidakbersama-sama": {
+    "w": "tidakbersama-sama",
+    "g": "他们是一个一个来的，不是一起来的",
+    "p": 933,
+    "lvl": 2,
+    "pos": "形"
+  },
+  "tidaksenang": {
+    "w": "tidaksenang",
+    "g": "老愁眉苦脸表示她不高兴",
+    "p": 1025,
+    "lvl": 2
+  },
+  "tidurdiganggu": {
+    "w": "tidurdiganggu",
+    "g": "混蛋，人家在睡觉你来捣乱",
+    "p": 976,
+    "lvl": 2
+  },
+  "tikan": {
+    "w": "tikan",
+    "g": "已证明她有当",
+    "p": 606,
+    "lvl": 2,
+    "ex": "tikan nya utk menjadi pramugari",
+    "exc": "已证明她有当空中小姐"
+  },
+  "tindakankeras": {
+    "w": "tindakankeras",
+    "g": "如有必要，他不惜采取严厉措施",
+    "p": 276,
+    "lvl": 2
+  },
+  "tinggaldisini": {
+    "w": "tinggaldisini",
+    "g": "他在这里住不惯",
+    "p": 514,
+    "lvl": 2
+  },
+  "tingkahnyaitu": {
+    "w": "tingkahnyaitu",
+    "g": "他的举止使我不快",
+    "p": 931,
+    "lvl": 2
+  },
+  "tinya": {
+    "w": "tinya",
+    "g": "我说的话使他非常高兴",
+    "p": 476,
+    "lvl": 2,
+    "ex": "dng tinya lain",
+    "exc": "换句话说"
+  },
+  "tiupnya": {
+    "w": "tiupnya",
+    "g": "他把气球吹得很大",
+    "p": 617,
+    "lvl": 2,
+    "pos": "名"
+  },
+  "tombaknyapddinding": {
+    "w": "tombaknyapddinding",
+    "g": "他把长矛斜靠在墙上",
+    "p": 877,
+    "lvl": 2
+  },
+  "tombolini": {
+    "w": "tombolini",
+    "g": "我不知道这个按扭作什么用",
+    "p": 341,
+    "lvl": 2
+  },
+  "tuannyaitu": {
+    "w": "tuannyaitu",
+    "g": "其援助对他们来说很有价值",
+    "p": 64,
+    "lvl": 2
+  },
+  "tuanyatak": {
+    "w": "tuanyatak",
+    "g": "他父母亲的劝告对他不起任何作用",
+    "p": 524,
+    "lvl": 2,
+    "ex": "perasaan hatinya tidak  tuanyatak  di mukanya",
+    "exc": "他内心的感觉在脸"
+  },
+  "tuk": {
+    "w": "tuk",
+    "g": "他们在国会里建立",
+    "p": 287,
+    "lvl": 1,
+    "ex": "tuk PartaiBuruh dl parlemen",
+    "exc": "他们在国会里建立了工党"
+  },
+  "tunya": {
+    "w": "tunya",
+    "g": "他把鞋上的脏东西刮掉",
+    "p": 517,
+    "lvl": 2
+  },
+  "turunanbangsawan": {
+    "w": "turunanbangsawan",
+    "g": "从他的家世来看，他是位贵族后裔",
+    "p": 963,
+    "lvl": 2
+  },
+  "uangitukekantongku": {
+    "w": "uangitukekantongku",
+    "g": "他把钱硬塞到我的口袋里",
+    "p": 736,
+    "lvl": 2
+  },
+  "uangkpdistrinya": {
+    "w": "uangkpdistrinya",
+    "g": "他把钱交给他的妻子",
+    "p": 134,
+    "lvl": 2
+  },
+  "universitasitu": {
+    "w": "universitasitu",
+    "g": "他是那所大学的监护人",
+    "p": 896,
+    "lvl": 2
+  },
+  "usahterlalu": {
+    "w": "usahterlalu",
+    "g": "你不用太卖力气",
+    "p": 765,
+    "lvl": 2
+  },
+  "utangputranya": {
+    "w": "utangputranya",
+    "g": "他不得不一一偿还儿子的债务",
+    "p": 110,
+    "lvl": 2,
+    "ex": "yg utangputranya ongkos perjalanan saya",
+    "exc": "是他为我支付了旅费"
+  },
+  "wakilrakyatiawajib": {
+    "w": "wakilrakyatiawajib",
+    "g": "作为人民代表他有责任反映人民的愿望",
+    "p": 985,
+    "lvl": 2
+  },
+  "waktubeberapatahun": {
+    "w": "waktubeberapatahun",
+    "g": "几年间他把父亲留下的遗产花个精光",
+    "p": 644,
+    "lvl": 2
+  },
+  "ygpesatdinegeriini": {
+    "w": "ygpesatdinegeriini",
+    "g": "他们对这个国家的经济快速发展感到钦佩",
+    "p": 1014,
+    "lvl": 2
   }
 }
