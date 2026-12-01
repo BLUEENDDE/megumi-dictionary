@@ -2262,12 +2262,6 @@
       "old": "半，半个，一对中的-个"
     },
     {
-      "w": "negara",
-      "g": "国家",
-      "why": "用户指定（2026-11-27）",
-      "old": "国有企业"
-    },
-    {
       "w": "tarik",
       "g": "拉",
       "why": "用户指定（2026-11-27）",
@@ -2344,14 +2338,6 @@
       "g": "经过，通过",
       "why": "用户指定（2026-11-29）",
       "old": "他与过路人肩碰肩",
-      "ex": "",
-      "exc": ""
-    },
-    {
-      "w": "negeri",
-      "g": "国家",
-      "why": "用户指定（2026-11-29）",
-      "old": "他打算出国留学暴卒，非自然死亡",
       "ex": "",
       "exc": ""
     },
@@ -2442,6 +2428,54 @@
       "old": "适合工作年龄的人",
       "ex": "",
       "exc": ""
+    },
+    {
+      "w": "dulu",
+      "g": "先；以前（祈使/建议句里放动词后，表示「咱们先……吧」）",
+      "why": "用户指定（2026-12-01）：原释义是 OCR 例句「哟，怎么不先通知」",
+      "old": "哟，怎么不先通知",
+      "ex": "Kita berkenalan dulu.",
+      "exc": "咱们先认识一下吧。"
+    },
+    {
+      "w": "kepada",
+      "g": "向，给（把东西或话传达给具体的人／组织；与 pada 分工，标准语法不用 pada 代替）",
+      "why": "用户指定（2026-12-01）：与 pada 的区别",
+      "old": "（前置词）致，给",
+      "ex": "Saya memberikan buku itu kepada teman saya.",
+      "exc": "我把那本书给了我朋友。"
+    },
+    {
+      "w": "negeri",
+      "g": "国土，地方（指地理上的乡土，如 luar negeri 国外、dalam negeri 国内）",
+      "why": "用户指定（2026-12-01）：与 negara「政治实体」区分",
+      "old": "国家",
+      "ex": "Dia belajar di luar negeri.",
+      "exc": "他在国外留学。"
+    },
+    {
+      "w": "negara",
+      "g": "国家（政治实体：政权、主权；如 warga negara 公民、negara hukum 法治国家）",
+      "why": "用户指定（2026-12-01）：与 negeri「国土」区分",
+      "old": "国家",
+      "ex": "Dia warga negara Indonesia.",
+      "exc": "他是印度尼西亚公民。"
+    },
+    {
+      "w": "bangsa",
+      "g": "民族，人民（历史文化共同体）；也指国家",
+      "why": "用户指定（2026-12-01）：原释义是 OCR 例句",
+      "old": "报效(印度尼西亚)祖国和民族",
+      "ex": "Bangsa Indonesia terdiri dari banyak suku.",
+      "exc": "印尼民族由许多部族组成。"
+    },
+    {
+      "w": "umum",
+      "g": "一般的，公共的，普遍的",
+      "why": "用户指定（2026-12-01）：原释义「奥论」是 OCR 误识",
+      "old": "奥论",
+      "ex": "Ini untuk kepentingan umum.",
+      "exc": "这是为了公众利益。"
     }
   ],
   "deletes": [
@@ -4868,6 +4902,15 @@
       "lvl": 2,
       "ex": "Dia pekerja keras yang tidak pernah mengeluh.",
       "exc": "他是个从不抱怨的勤奋工作者。"
+    },
+    {
+      "w": "pada",
+      "g": "在……上；对……（表附着点、时间或对象，如 pada hari Minggu 在星期天）",
+      "pos": "介词",
+      "p": 0,
+      "lvl": 0,
+      "ex": "Tertulis pada kertas.",
+      "exc": "写在纸上。"
     }
   ]
 }
